@@ -1,1 +1,5 @@
-Welcome to the Shine wiki!
+Shine is a modular administration mod for Natural Selection 2.
+
+It is currently unreleased and a work in progress, so I do not recommend using it on a server that's played on just yet.
+
+If you want to test it and report bugs, please do.
