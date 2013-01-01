@@ -31,7 +31,7 @@ Valid types are:
 - "string"
 - "team"
 
-All types can have a custom error message if not set to optional. This is done by adding an *Error = "Your error here"* into the parameter table. You can set a parameter to optional with *Optional = true*. You can then set a default value or a function that returns the default value with *Default = Value*.
+All types can have a custom error message if not set to optional. This is done by adding an *Error = ErrorString* into the parameter table. You can set a parameter to optional with *Optional = true*. You can then set a default value or a function that returns the default value with *Default = Value*.
 
 Numbers can have a minimum (*Min = Value*), maximum (*Max = Value*) and be set to round off (*Round = true*). Strings can be set to take from the entire line as one string (*TakeRestOfLine = true*) and have a max length (*MaxLength = Value*).
 
