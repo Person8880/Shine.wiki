@@ -47,3 +47,12 @@ The default config looks something like this:
 |MaxRevotes|If both TieFails and ChooseRandomOnTie are false, then a revote is called on a tied vote. This controls how many revotes are allowed before giving up.|
 |ChangeDelay|Time in seconds after a map vote before changing the map.|
 |VoteDelay|Time in minutes after a map change or failed vote before allowing another vote.|
+
+** Commands
+|Command|Chat Command|Arguments|Description|
+|-------+------------+---------+-----------|
+|sh_nominate|!nominate|<map>|Nominates the given map for the next map vote.|
+|sh_votemap|!rtv or !votemap or !mapvote|N/A|Votes to begin a map vote.|
+|sh_vote|!vote|<map>|Votes for the given map in the current map vote.|
+|sh_veto|!veto|N/A|Cancels a map change from a successful map vote.|
+
