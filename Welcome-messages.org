@@ -1,0 +1,20 @@
+** Overview
+The welcome messages plugin displays custom messages when certain players join the server. It can also display custom messages when certain players leave the server.
+
+** Config
+The default config should look something like this:
+
+#+BEGIN_EXAMPLE
+{
+    "Users": {
+      "90000001": {
+        "Leave": "Bob is off to fight more important battles.",
+        "Welcome": "Bob has joined the party!"
+      }
+    },
+    "MessageDelay": 5
+  }
+#+END_EXAMPLE
+
+- "MessageDelay" sets how many seconds to wait after a client connects before displaying their welcome message.
+- "Users" is a table that should be indexed by the Steam IDs of the players you want to add messages for. "Welcome" is displayed when they connect, "Leave" is displayed when they disconnect.
