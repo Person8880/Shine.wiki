@@ -35,6 +35,18 @@ The default Shine user config file will look something like this:
 If you are getting this file locally, it should be called "UserConfig.json" and be under config://shine/UserConfig.json. If you are getting it remotely, the name is not important.
 
 ** Group setup
+The groups table is indexed by group names, so if you wish to make a new group called "Member", then you would add:
+
+#+BEGIN_EXAMPLE
+"Member": {
+    "IsBlacklist": false,
+    "Immunity": 5,
+    "Commands": [ "sh_kick" ]
+  }
+#+END_EXAMPLE
+
+to the "Groups" table.
+
 |Option|Description|
 |------+-----------|
 |IsBlacklist|Sets whether the commands list is a list of commands the group *cannot* run.|
@@ -42,6 +54,17 @@ If you are getting this file locally, it should be called "UserConfig.json" and 
 |Immunity|Sets the groups immunity level. Higher immunity levels are immune to lower levels.|
 
 ** User setup
+The users table is indexed by Steam ID (the ingame Steam ID number, not STEAM_0:0:X).
+
+To add a user with Steam ID "123456" to the admin group, you would add:
+#+BEGIN_EXAMPLE
+"123456": {
+    "Group": "Admin"
+  }
+#+END_EXAMPLE
+
+to the "Users" table.
+
 |Option|Description|
 |------+-----------|
 |Group|Sets the user's group.|
