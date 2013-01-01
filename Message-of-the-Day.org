@@ -16,6 +16,8 @@ The default config file should look something like this:
   }
 #+END_EXAMPLE
 
+The file should be called "MotD.json" and should be placed in the directory defined as your plugin config directory (default is config://shine/plugins).
+
 - "Delay" determines how many seconds to wait after the player connects before displaying the MotD to them.
 - "MessageText" contains the lines of text you wish to display to the client. This should not exceed 5 lines, otherwise some of it may be cut off.
 - "Accepted" is a list of all players that have accepted the MotD. You can manually add players to it if you want.
