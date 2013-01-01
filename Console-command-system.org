@@ -1,0 +1,62 @@
+The console and chat command system in Shine was made to make defining commands very easy. Instead of parsing the command string in each individual function you make, you just tell the command system what you want to get from each command argument and Shine will pass them along for you.
+
+** Defining a command
+First of all, you need to make a function that you want to run whenever the command is issued. The first argument is always the client who entered the command.
+
+*** Registering the command
+Once you have your function, register it as a Shine command with *Shine:RegisterCommand()*. This takes up to 5 arguments.
+
+#+BEGIN_EXAMPLE
+local CommandObj = Shine:RegisterCommand( CommandName, ChatCommand, Function, AllowEveryone, ForceSilent )
+#+END_EXAMPLE
+
+First argument should be the console command you want to bind to this function. The second argument should be a single string or a table of strings which, when typed into chat as a command, will trigger this function. The third argument is the function to run.
+
+The last two arguments are optional. Setting AllowEveryone to true will mean anyone can run the command regardless of permissions. Setting ForceSilent to true will force anyone using it through the chat to have their message hidden, i.e typing !example ^ Bleh with ForceSilent set would never show anyone that they typed that into chat.
+
+*** Assigning parameters
+Once your command is registered, you need to tell Shine what parameters to expect from the command. So if you want a command that takes client then string, you need to add two paramaters to the command of type "client" and "string". 
+
+You can customise parameters to have limits imposed, be optional with a set default or have an error message.
+
+To add a parameter, use *CommandObj:AddParam()*.
+
+#+BEGIN_EXAMPLE
+CommandObj:AddParam{ Type = TypeName, ... }
+#+END_EXAMPLE
+
+Valid types are:
+- "boolean"
+- "client"
+- "clients"
+- "number"
+- "string"
+- "team"
+
+All types can have a custom error message if not set to optional. This is done by adding an *Error = "Your error here" *into the parameter table. You can set a parameter to optional with *Optional = true*. You can then set a default value or a function that returns the default value with *Default = Value*.
+
+Numbers can have a minimum (*Min = Value*), maximum (*Max = Value*) and be set to round off (*Round = true*). Strings can be set to take from the entire line as one string (*TakeRestOfLine = true*) and have a max length (*MaxLength = Value*).
+
+Here's a few examples.
+
+#+BEGIN_EXAMPLE
+local function PrintToSomeone( Client, TargetClient, String )
+    Shine:AdminPrint( Client, String )
+end
+local Example = Shine:RegisterCommand( "sh_print", "print", PrintToSomeone )
+Example:AddParam{ Type = "client" }
+Example:AddParam{ Type = "string", Optional = true, TakeRestOfLine = true, Default = "Hello there!", MaxLength = 100 }
+
+local function NumberExample( Client, Number )
+    Shine:AdminPrint( Client, tostring( math.sqrt( Number ) ) )
+end
+local Example = Shine:RegisterCommand( "sh_number", { "number", "squareroot" }, NumberExample )
+Example:AddParam{ Type = "number", Min = 0, Error = "Please specify a number to square root." }
+
+local function NotifyPeople( Client, Targets, String )
+    Shine:Notify( Targets, String )
+end
+local Example = Shine:RegisterCommand( "sh_sayto", "sayto", NotifyPeople )
+Example:AddParam{ Type = "clients" }
+Example:AddParam{ Type = "string", TakeRestOfLine = true, MaxLength = kMaxChatLength }
+#+END_EXAMPLE
