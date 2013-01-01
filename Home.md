@@ -16,3 +16,4 @@ If you want to test it and report bugs, please do.
 * [Map vote](https://github.com/Person8880/Shine/wiki/Map-Vote)
 * [Message of the day](https://github.com/Person8880/Shine/wiki/Message-of-the-Day)
 * [Unstuck](https://github.com/Person8880/Shine/wiki/Unstuck)
+* [Vote Scramble](https://github.com/Person8880/Shine/wiki/Vote-Scramble)
