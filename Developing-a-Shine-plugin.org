@@ -1,7 +1,111 @@
 ** Overview
 One of my design goals with Shine was to make it easy to extend. To this end, I'll document how to make a plugin with Shine.
 
+** Plugin loading
+Shine's plugin loading process goes like this:
+1. Load plugin's Lua file.
+2. Check to make sure the plugin registered itself with Shine:RegisterExtension().
+3. If it's defined HasConfig = true, run Plugin:LoadConfig().
+4. Run Plugin:Initialise(), if this returns true, the plugin is assumed to have loaded successfully.
+
 ** Important variables
 At the top of the plugin's file, you need to make the plugin's table. I call it 'Plugin' in all my plugins but it can be called whatever you like.
 
 Following this, you can define the plugin's version for when people use sh_listplugins. This is optional, it will default to "1.0".
+
+Next you need to decide if the plugin is going to have a config file or not. If it will, you need to define Plugin.HasConfig = true.
+
+#+BEGIN_EXAMPLE
+local Plugin = {}
+Plugin.Version = "1.0"
+
+Plugin.HasConfig = true
+Plugin.ConfigName = "Example.json"
+#+END_EXAMPLE
+
+** Required functions
+Once you have the variables above set, you need to define a few mandatory functions. 
+
+*** Plugin:Initialise() 
+In this you should set up the plugin and clear out any values you may have. Once you have set up, set your plugin to enabled and return true. If you have a condition to meet in order for the plugin to be enabled, then you can return false, ErrorString if the condition isn't met. Shine will then print this error in the load process.
+
+#+BEGIN_EXAMPLE
+function Plugin:Initialise()
+    if not Shine.Config.EnableLogging then return false, "logging must be enabled." end --Example of how to assert a condition when loading a plugin.
+
+    self.Count = 0
+    self.Enabled = true
+
+    return true
+end
+#+END_EXAMPLE
+
+*** Plugin:LoadConfig()
+In this, you need to setup loading the config file and handle creating a default if one does not exist. You /should/ store plugin configs in the set directory Shine.Config.ExtensionDir, but you don't have to.
+
+You can also load configs from the web or some other method.
+
+#+BEGIN_EXAMPLE
+function Plugin:LoadConfig()
+    local PluginConfig = io.open( Shine.Config.ExtensionDir..self.ConfigName, "r" )
+
+    if not PluginConfig then
+        self:GenerateDefaultConfig( true ) --See the default Shine plugins for how to create a default config.
+        return
+    end
+
+    self.Config = json.decode( PluginConfig:read( "*all" ) )
+
+    PluginConfig:close()
+end
+#+END_EXAMPLE
+
+*** Plugin:Cleanup()
+This function is called when the plugin is unloaded. This should be where you remove any registered console commands and cleanup any running tasks from your plugin. There's no need to worry about hooks, Shine won't run hooks from disabled plugins.
+
+#+BEGIN_EXAMPLE
+function Plugin:Cleanup()
+    for _, Command in pairs( self.Commands ) do
+        Shine:RemoveCommand( Command.ConCmd, Command.ChatCmd )
+    end
+
+    self.Enabled = false
+end
+#+END_EXAMPLE
+
+*** Shine:RegisterExtension()
+Finally, at the very bottom of the file after defining everything, you need to register the extension.
+
+#+BEGIN_EXAMPLE
+Shine:RegisterExtension( "example", Plugin )
+#+END_EXAMPLE
+
+With these functions defined, the rest is up to you. I'd recommend making commands in a function and storing them in Plugin.Commands so you can remove them easily on cleanup.
+
+** Hooking with plugins
+Although you can use Shine.Hook.Add() to hook, there's a much nicer way to hook with plugins. Simply take the Shine hook name you want to hook into, and make a method with the same name on the plugin's table.
+
+#+BEGIN_EXAMPLE
+function Plugin:Think( DeltaTime )
+    self.Count = self.Count + 1
+end
+#+END_EXAMPLE
+
+This will automatically be hooked to Shine's 'Think' hook, which is NS2's 'UpdateServer' hook. When the plugin is defined as enabled, this hook is ran. When the plugin is defined as disabled, it is not. There's no need to remove or add hooks in Initialise or Cleanup, it's all handled for you.
+
+** Adding console/chat commands
+Console and chat commands are a breeze to add. The way I like to do it is create them in a Plugin:CreateCommands() function, but feel free to make them how you want. Just be sure to have a record of them and to remove them in the Plugin:Cleanup() function, otherwise your plugin won't unload correctly when a player uses sh_unloadplugin.
+
+#+BEGIN_EXAMPLE
+function Plugin:CreateCommands()
+    self.Commands = {}
+    local Commands = self.Commands
+
+    local function PrintCount( Client )
+        Shine:AdminPrint( Client, tostring( self.Count ) )
+    end
+    Commands.PrintCount = Shine:RegisterCommand( "sh_printcount", "printcount", PrintCount )
+end
+#+END_EXAMPLE
+
+I cover the console/chat command system in greater detail here.
