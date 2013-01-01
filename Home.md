@@ -23,6 +23,7 @@ For information on configuring Shine and its plugins, see the links below.
 * [AFK Kick](https://github.com/Person8880/Shine/wiki/AFK-Kick)
 * [Bans](https://github.com/Person8880/Shine/wiki/Bans)
 * [Base commands](https://github.com/Person8880/Shine/wiki/Base-Commands)
+* [Logging](https://github.com/Person8880/Shine/wiki/Logging)
 * [Map vote](https://github.com/Person8880/Shine/wiki/Map-Vote)
 * [Message of the day](https://github.com/Person8880/Shine/wiki/Message-of-the-Day)
 * [Unstuck](https://github.com/Person8880/Shine/wiki/Unstuck)
