@@ -5,7 +5,7 @@ It is currently unreleased and a work in progress, so I do not recommend using i
 If you want to test it and report bugs, please do.
 
 ## Overview
-Commands in Shine are prefixed by *sh_*. This sets them apart from other mods and the builtin commands of NS2.
+Commands in Shine are prefixed by **sh_**. This sets them apart from other mods and the builtin commands of NS2.
 
 Shine's user system works on an immunity system. Players are given an immunity number, guests have immunity 0 and can be targeted by anyone with a named rank. Ranks can target only those with immunity lower (or equal if you set it) to their own.
 
