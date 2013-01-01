@@ -1,0 +1,15 @@
+** Overview
+The adverts plugin displays short messages in a defined interval.
+
+** Config
+The default config looks something like this:
+
+#+BEGIN_EXAMPLE
+{
+    "Interval": 60,
+    "Adverts": [ "Welcome to Natural Selection 2.", "This server is running the Shine administration mod." ]
+  }
+#+END_EXAMPLE
+
+- "Interval" determines how much time (in seconds) between messages.
+- "Adverts" is a list of messages. These will be displayed one at a time, in order.
