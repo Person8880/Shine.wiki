@@ -1,0 +1,32 @@
+** Overview
+The bans plugin provides an alternative to the default banning system. Bans are stored in the JSON file associated with the plugin. By default, this file is located in config://shine/plugins/Bans.json.
+
+** Adding bans for players not currently playing
+To add a ban for a player that's not in your server, you can either use the ingame command *sh_banid*, or add it to the file manually. A typical ban will look like this:
+
+#+BEGIN_EXAMPLE
+{
+    "DefaultBanTime": 60,
+    "Banned": {
+      "123456": {
+        "UnbanTime": 1357055089,
+        "Name": "Someone",
+        "BannedBy": "Person8880",
+        "Duration": 3600,
+        "Reason": "Griefing."
+      }
+    }
+  }
+#+END_EXAMPLE
+
+If you place bans in the "Banned" table in the same way as "123456" is, you can add bans without touching the game console. Note that the important parts are "UnbanTime" and "Duration". The rest of it is just extra information for you to see what the ban was for and who did it.
+
+** Commands
+|Command|Chat Command|Arguments|Description|
+|-------+------------+---------+-----------|
+|sh_ban|!ban|<player> <duration> <reason>|Bans the given player for the given duration and reason. Both duration and reason are optional.|
+|sh_unban|!unban|<steamid>|Unbans the given Steam ID.|
+|sh_banid|!banid|<steamid> <duration> <reason>|Bans the given Steam ID for the given duration and reason. Player does not have to be in the server.|
+|sh_listbans|N/A|N/A|Lists all stored bans to your console.|
+
+
