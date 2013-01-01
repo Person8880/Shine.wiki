@@ -11,5 +11,7 @@ The default config looks something like this:
   }
 #+END_EXAMPLE
 
+The file should be called "Adverts.json" and should be placed in the directory defined as your plugin config directory (default is config://shine/plugins).
+
 - "Interval" determines how much time (in seconds) between messages.
 - "Adverts" is a list of messages. These will be displayed one at a time, in order.
