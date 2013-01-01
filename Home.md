@@ -6,3 +6,6 @@ If you want to test it and report bugs, please do.
 
 ## General information
 * [Command syntax](https://github.com/Person8880/Shine/wiki/Command-syntax)
+
+## Plugin information
+* [Base Commands](https://github.com/Person8880/Shine/wiki/Base-Commands)
