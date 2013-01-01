@@ -1,0 +1,7 @@
+** Overview
+One of my design goals with Shine was to make it easy to extend. To this end, I'll document how to make a plugin with Shine.
+
+** Important variables
+At the top of the plugin's file, you need to make the plugin's table. I call it 'Plugin' in all my plugins but it can be called whatever you like.
+
+Following this, you can define the plugin's version for when people use sh_listplugins. This is optional, it will default to "1.0".
