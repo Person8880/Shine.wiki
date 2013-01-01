@@ -1,0 +1,49 @@
+** Overview
+Shine's user system can be configured to either take users from a local file or from a remote URL. See the [[https://github.com/Person8880/Shine/wiki/The-Base-Config][base config]] page for information on how to set up web users.
+
+** Config
+The default Shine user config file will look something like this:
+
+#+BEGIN_EXAMPLE
+{
+    "Groups": {
+      "SuperAdmin": {
+        "IsBlacklist": true,
+        "Immunity": 100,
+        "Commands": [  ]
+      },
+      "Admin": {
+        "IsBlacklist": false,
+        "Immunity": 50,
+        "Commands": [ "sh_kick", "sh_ban" ]
+      },
+      "Mod": {
+        "IsBlacklist": false,
+        "Immunity": 10,
+        "Commands": [ "sh_kick" ]
+      }
+    },
+    "Users": {
+      "90000000000001": {
+        "Group": "Mod",
+        "Immunity": 2
+      }
+    }
+  }
+#+END_EXAMPLE
+
+If you are getting this file locally, it should be called "UserConfig.json" and be under config://shine/UserConfig.json. If you are getting it remotely, the name is not important.
+
+** Group setup
+|Option|Description|
+|------+-----------|
+|IsBlacklist|Sets whether the commands list be a list of commands the group *cannot* run.|
+|Commands|Adding commands here will either allow or disallow the group from using them, depending on the IsBlacklist setting.|
+|Immunity|Sets the groups immunity level. Higher immunity levels are immune to lower levels.|
+
+** User setup
+|Option|Description|
+|------+-----------|
+|Group|Sets the user's group.|
+|Immunity|Overrides the groups immunity level for this user.|
+
