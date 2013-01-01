@@ -32,5 +32,5 @@ The base config file will be stored in config://shine/BaseConfig.json. The defau
 |ExtensionDir|This determines where to save the config files for Shine's plugins.|
 |GetUsersFromWeb|This determines whether the users file should be loaded from a URL instead of locally.|
 |UsersURL|If GetUsersFromWeb is enabled, then this is where Shine will attempt to retrieve the users file from.|
-|SilentChatCommands|This determines whether to globally silence chat commands, i.e type !kick <player> will not show "!kick <player>" in the chat. If this is disabled, then you can still run a command silently by starting it with /.|
+|SilentChatCommands|This determines whether to globally silence chat commands, i.e typing !kick <player> will not show "!kick <player>" in the chat. If this is disabled, then you can still run a command silently by starting it with /.|
 |EqualsCanTarget|Determines whether two players of equal immunity can target each other or not.|
