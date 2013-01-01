@@ -12,12 +12,10 @@ local CommandObj = Shine:RegisterCommand( CommandName, ChatCommand, Function, Al
 
 First argument should be the console command you want to bind to this function. The second argument should be a single string or a table of strings which, when typed into chat as a command, will trigger this function. The third argument is the function to run.
 
-The last two arguments are optional. Setting AllowEveryone to true will mean anyone can run the command regardless of permissions. Setting ForceSilent to true will force anyone using it through the chat to have their message hidden, i.e typing !example ^ Bleh with ForceSilent set would never show anyone that they typed that into chat.
+The last two arguments are optional. Setting *AllowEveryone* to true will mean anyone can run the command regardless of permissions. Setting *ForceSilent* to true will force anyone using it through the chat to have their message hidden, i.e typing *!example ^ Bleh* with *ForceSilent* set would never show anyone that they typed that into chat.
 
 *** Assigning parameters
 Once your command is registered, you need to tell Shine what parameters to expect from the command. So if you want a command that takes client then string, you need to add two paramaters to the command of type "client" and "string". 
-
-You can customise parameters to have limits imposed, be optional with a set default or have an error message.
 
 To add a parameter, use *CommandObj:AddParam()*.
 
