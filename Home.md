@@ -5,6 +5,7 @@ It is currently unreleased and a work in progress, so I do not recommend using i
 If you want to test it and report bugs, please do.
 
 ## General information
+* [The base config](https://github.com/Person8880/Shine/wiki/The-Base-Config)
 * [Command syntax](https://github.com/Person8880/Shine/wiki/Command-syntax)
 
 ## Plugin information
