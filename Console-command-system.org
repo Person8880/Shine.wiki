@@ -37,25 +37,46 @@ Numbers can have a minimum (*Min = Value*), maximum (*Max = Value*) and be set t
 
 Here's a few examples.
 
+This command will print a string into another player's console. It has the form:
+#+BEGIN_QUOTE
+sh_print Bob I'm in your console, printing stuff.
+Bob's console: I'm in your console, printing stuff.
+#+END_QUOTE
+
 #+BEGIN_EXAMPLE
---This command would have the form: "sh_print Bob I'm in your console, printing stuff."
 local function PrintToSomeone( Client, TargetClient, String )
     Shine:AdminPrint( TargetClient, String )
 end
 local Example = Shine:RegisterCommand( "sh_print", "print", PrintToSomeone )
 Example:AddParam{ Type = "client" }
 Example:AddParam{ Type = "string", Optional = true, TakeRestOfLine = true, Default = "Hello there!", MaxLength = 100 }
+#+END_EXAMPLE
 
---This command would have the form: "sh_number 100"
+This command will print the square root of whatever number you give it. It will not accept numbers less than, inputting a negative number will clamp it up to 0.
+#+BEGIN_QUOTE
+sh_number 100
+10
+#+END_QUOTE
+
+#+BEGIN_EXAMPLE
 local function NumberExample( Client, Number )
     Shine:AdminPrint( Client, tostring( math.sqrt( Number ) ) )
 end
 local Example = Shine:RegisterCommand( "sh_number", { "number", "squareroot" }, NumberExample )
 Example:AddParam{ Type = "number", Min = 0, Error = "Please specify a number to square root." }
+#+END_EXAMPLE
 
---This command would have the form: "sh_sayto bob,joe,@spectate Hello there!"
+This command will display a message to the given client's chat box from you.
+#+BEGIN_QUOTE
+sh_sayto bob,joe,@spectate I appear to be privately messaging you.
+Bob, joe's and all the spectator's chat: (PM) YourName: I appear to be privately messaging you.
+#+END_QUOTE
+
+#+BEGIN_EXAMPLE
 local function NotifyPeople( Client, Targets, String )
-    Shine:Notify( Targets, String )
+    local Player = Client:GetControllingPlayer()
+    local PlayerName = Player and Player:GetName() or "Console"
+    Shine:Notify( Targets, "PM", PlayerName, String )
 end
 local Example = Shine:RegisterCommand( "sh_sayto", "sayto", NotifyPeople )
 Example:AddParam{ Type = "clients" }
