@@ -1,0 +1,25 @@
+** Overview
+This plugin will kick out players that remain AFK for more than the set amount of time.
+
+** Configuration
+The default config file should look something like this:
+
+#+BEGIN_EXAMPLE
+{
+    "KickTime": 15,
+    "MinPlayers": 10,
+    "Warn": true,
+    "WarnTime": 5,
+    "Delay": 1
+  }
+#+END_EXAMPLE
+
+There are a few options available to tune the plugin to your liking. 
+- "KickTime" controls how long (in minutes) a player has to be AFK before being kicked out. 
+- "MinPlayers" controls how many players should be present in the server before starting to kick AFK players. 
+- "Warn" controls whether players should be warned about being kicked. 
+- "WarnTime" controls how long (in minutes) a player has to be AFK before being warned.
+- "Delay" controls how long (in minutes) after a player joins the server should the plugin wait before starting to check them.
+
+** Immunity
+If you wish to provide immunity to certain players, then give them access to the "sh_afk" command. This is not a console command, but if a user has permission to it they are immune to the AFK check.
