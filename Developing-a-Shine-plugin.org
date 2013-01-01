@@ -108,4 +108,4 @@ function Plugin:CreateCommands()
 end
 #+END_EXAMPLE
 
-I cover the console/chat command system in greater detail here.
+I cover the console/chat command system in [[https://github.com/Person8880/Shine/wiki/Console-command-system][greater detail here.]]
