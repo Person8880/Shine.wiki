@@ -29,6 +29,7 @@ For information on configuring Shine and its plugins, see the links below.
 * [Unstuck](https://github.com/Person8880/Shine/wiki/Unstuck)
 * [Vote scramble](https://github.com/Person8880/Shine/wiki/Vote-Scramble)
 * [Vote surrender](https://github.com/Person8880/Shine/wiki/Vote-Surrender)
+* [Welcome messages](https://github.com/Person8880/Shine/wiki/Welcome-messages)
 
 ## For developers
 If you want to create plugins for Shine, see these pages.
