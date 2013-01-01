@@ -38,10 +38,9 @@ Numbers can have a minimum (*Min = Value*), maximum (*Max = Value*) and be set t
 Here's a few examples.
 
 This command will print a string into another player's console. It has the form:
-#+BEGIN_QUOTE
+
 sh_print Bob I'm in your console, printing stuff.
 Bob's console: I'm in your console, printing stuff.
-#+END_QUOTE
 
 #+BEGIN_EXAMPLE
 local function PrintToSomeone( Client, TargetClient, String )
@@ -53,10 +52,9 @@ Example:AddParam{ Type = "string", Optional = true, TakeRestOfLine = true, Defau
 #+END_EXAMPLE
 
 This command will print the square root of whatever number you give it. It will not accept numbers less than, inputting a negative number will clamp it up to 0.
-#+BEGIN_QUOTE
+
 sh_number 100
-10
-#+END_QUOTE
+Output: 10
 
 #+BEGIN_EXAMPLE
 local function NumberExample( Client, Number )
@@ -67,10 +65,9 @@ Example:AddParam{ Type = "number", Min = 0, Error = "Please specify a number to 
 #+END_EXAMPLE
 
 This command will display a message to the given client's chat box from you.
-#+BEGIN_QUOTE
+
 sh_sayto bob,joe,@spectate I appear to be privately messaging you.
 Bob, joe's and all the spectator's chat: (PM) YourName: I appear to be privately messaging you.
-#+END_QUOTE
 
 #+BEGIN_EXAMPLE
 local function NotifyPeople( Client, Targets, String )
