@@ -31,9 +31,18 @@ It doesn't stop at multiple player names though. Shine lets you target an entire
 
 For example,
 
-    sh_forcerandom @spectate
+    sh_forcerandom @readyroom
 
 will force everyone in the ready room to a random team.
+
+## Selecting multiple teams
+You can even select multiple teams. As with selecting multiple individuals, just separate the values with commas.
+
+For example,
+
+    sh_forcerandom @readyroom,@spectate
+
+will force everyone in the ready room and everyone in spectate onto a random team.
 
 ## Selecting everyone
 Finally, if you really want to, you can select the entire server population at once. This is done with *.
