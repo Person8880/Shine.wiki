@@ -9,3 +9,4 @@ If you want to test it and report bugs, please do.
 
 ## Plugin information
 * [Base Commands](https://github.com/Person8880/Shine/wiki/Base-Commands)
+* [Bans](https://github.com/Person8880/Shine/wiki/Bans)
