@@ -14,3 +14,4 @@ If you want to test it and report bugs, please do.
 * [AFK Kick](https://github.com/Person8880/Shine/wiki/AFK-Kick)
 * [Adverts](https://github.com/Person8880/Shine/wiki/Adverts)
 * [Map vote](https://github.com/Person8880/Shine/wiki/Map-Vote)
+* [Message of the day](https://github.com/Person8880/Shine/wiki/Message-of-the-Day)
