@@ -38,6 +38,7 @@ Numbers can have a minimum (*Min = Value*), maximum (*Max = Value*) and be set t
 Here's a few examples.
 
 #+BEGIN_EXAMPLE
+--This command would have the form: "sh_print Bob I'm in your console, printing stuff."
 local function PrintToSomeone( Client, TargetClient, String )
     Shine:AdminPrint( TargetClient, String )
 end
@@ -45,12 +46,14 @@ local Example = Shine:RegisterCommand( "sh_print", "print", PrintToSomeone )
 Example:AddParam{ Type = "client" }
 Example:AddParam{ Type = "string", Optional = true, TakeRestOfLine = true, Default = "Hello there!", MaxLength = 100 }
 
+--This command would have the form: "sh_number 100"
 local function NumberExample( Client, Number )
     Shine:AdminPrint( Client, tostring( math.sqrt( Number ) ) )
 end
 local Example = Shine:RegisterCommand( "sh_number", { "number", "squareroot" }, NumberExample )
 Example:AddParam{ Type = "number", Min = 0, Error = "Please specify a number to square root." }
 
+--This command would have the form: "sh_sayto bob,joe,@spectate Hello there!"
 local function NotifyPeople( Client, Targets, String )
     Shine:Notify( Targets, String )
 end
