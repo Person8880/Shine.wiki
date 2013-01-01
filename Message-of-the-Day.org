@@ -1,0 +1,29 @@
+** Overview
+Provides a basic message of the day when a player joins your server. Players can accept it to no longer see it which will be saved between sessions.
+
+Players with access to *sh_showmotd* will not be shown the MotD on connect.
+
+** Config
+The default config file should look something like this:
+
+#+BEGIN_EXAMPLE
+{
+    "Delay": 5,
+    "MessageText": [ "Welcome to my awesome server!", "Admins can be reached @ mywebsite.com", "Have a pleasant stay!" ],
+    "Accepted": {
+      "123456": true
+    }
+  }
+#+END_EXAMPLE
+
+- "Delay" determines how many seconds to wait after the player connects before displaying the MotD to them.
+- "MessageText" contains the lines of text you wish to display to the client. This should not exceed 5 lines, otherwise some of it may be cut off.
+- "Accepted" is a list of all players that have accepted the MotD. You can manually add players to it if you want.
+
+** Commands
+|Command|Chat Command|Arguments|Description|
+|-------+------------+---------+-----------|
+|sh_motd|!motd|N/A|Shows the MotD to yourself.|
+|sh_acceptmotd|!acceptmotd|N/A|Accepts the MotD so you no longer get shown it on join.|
+|sh_showmotd|!showmotd|<player>|Shows the MotD to the given player.|
+
