@@ -1,0 +1,49 @@
+** Overview
+The map vote plugin allows for voting to change the map, similar to "rock the vote" from SourceMod. Players vote to change the map. Once enough have voted, the plugin provides a set of maps as options and players vote for the one they want. Players can nominate maps before the vote has started.
+
+Once the vote completes, the map with the most votes wins. Ties can be configured to fail the vote, choose randomly between them, or revote.
+
+** Default Config
+The default config looks something like this:
+
+#+BEGIN_EXAMPLE
+{
+    "NotifyInterval": 30,
+    "Maps": {
+      "ns2_mineshaft": true,
+      "ns2_summit": true,
+      "ns2_tram": true,
+      "ns2_veil": true,
+      "ns2_refinery": true,
+      "ns2_docking": true
+    },
+    "AllowExtend": true,
+    "PercentToStart": 0.6,
+    "MaxRevotes": 1,
+    "ChooseRandomOnTie": true,
+    "TieFails": false,
+    "VoteDelay": 10,
+    "ShowVoteChoices": true,
+    "MaxOptions": 4,
+    "VoteLength": 2,
+    "ChangeDelay": 10,
+    "MinPlayers": 10
+  }
+#+END_EXAMPLE
+
+** Config Options
+|Option|Description|
+|------+-----------|
+|Maps|List of maps that can be voted for.|
+|MinPlayers|Minimum number of players needed on the server before map voting is enabled.|
+|PercentToStart|Percentage of the server population needing to vote for a map vote before one begins.|
+|MaxOptions|Maximum number of maps to provide as voting options per vote.|
+|AllowExtend|Sets whether to allow the current map into the vote or not.|
+|VoteLength|Time in minutes a map vote should last before determining the winner.|
+|NotifyInterval|Determines how long in seconds there should be between notifications about the current vote.|
+|ShowVoteChoices|Determines whether to broadcast when a player makes a choice in the vote.|
+|TieFails|Determines whether a tied result should fail the vote.|
+|ChooseRandomOnTie|If TieFails is false and this is true, then a random map out of those that tied will be chosen as the winner.|
+|MaxRevotes|If both TieFails and ChooseRandomOnTie are false, then a revote is called on a tied vote. This controls how many revotes are allowed before giving up.|
+|ChangeDelay|Time in seconds after a map vote before changing the map.|
+|VoteDelay|Time in minutes after a map change or failed vote before allowing another vote.|
