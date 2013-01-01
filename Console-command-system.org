@@ -35,8 +35,8 @@ All types can have a custom error message if not set to optional. This is done b
 
 Numbers can have a minimum (*Min = Value*), maximum (*Max = Value*) and be set to round off (*Round = true*). Strings can be set to take from the entire line as one string (*TakeRestOfLine = true*) and have a max length (*MaxLength = Value*).
 
-Here's a few examples.
-
+** Examples
+*** Print to another player's console.
 This command will print a string into another player's console. It has the form:
 
 sh_print Bob I'm in your console, printing stuff.
@@ -52,6 +52,7 @@ Example:AddParam{ Type = "client" }
 Example:AddParam{ Type = "string", Optional = true, TakeRestOfLine = true, Default = "Hello there!", MaxLength = 100 }
 #+END_EXAMPLE
 
+*** Print the square root of a number
 This command will print the square root of whatever number you give it. It will not accept numbers less than, inputting a negative number will clamp it up to 0.
 
 sh_number 100
@@ -66,6 +67,7 @@ local Example = Shine:RegisterCommand( "sh_number", { "number", "squareroot" }, 
 Example:AddParam{ Type = "number", Min = 0, Error = "Please specify a number to square root." }
 #+END_EXAMPLE
 
+*** Send a PM to multiple people at once
 This command will display a message to the given client's chat box from you.
 
 sh_sayto bob,joe,@spectate I appear to be privately messaging you.
