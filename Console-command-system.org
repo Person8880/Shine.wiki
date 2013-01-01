@@ -39,7 +39,7 @@ Here's a few examples.
 
 #+BEGIN_EXAMPLE
 local function PrintToSomeone( Client, TargetClient, String )
-    Shine:AdminPrint( Client, String )
+    Shine:AdminPrint( TargetClient, String )
 end
 local Example = Shine:RegisterCommand( "sh_print", "print", PrintToSomeone )
 Example:AddParam{ Type = "client" }
