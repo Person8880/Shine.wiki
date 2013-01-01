@@ -9,7 +9,7 @@ If you want to test it and report bugs, please do.
 * [Command syntax](https://github.com/Person8880/Shine/wiki/Command-syntax)
 
 ## Plugin information
-* [Base Commands](https://github.com/Person8880/Shine/wiki/Base-Commands)
+* [Base commands](https://github.com/Person8880/Shine/wiki/Base-Commands)
 * [Bans](https://github.com/Person8880/Shine/wiki/Bans)
 * [AFK Kick](https://github.com/Person8880/Shine/wiki/AFK-Kick)
 * [Adverts](https://github.com/Person8880/Shine/wiki/Adverts)
