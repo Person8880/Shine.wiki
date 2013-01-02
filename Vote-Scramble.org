@@ -31,3 +31,4 @@ The file should be called “VoteScramble.json” and should be placed in the di
 |Command|Chat Command|Arguments|Description|
 |-------+------------+---------+-----------|
 |sh_votescramble|!votescramble or !scramble or !scrambleteams or !scramblevote|N/A|Votes to scramble the teams.|
+|sh_scrambleimmune|N/A|N/A|Not a command, but grants immunity from being switched by a scramble vote.|
