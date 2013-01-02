@@ -8,7 +8,9 @@ The default config file should look something like this:
 
 #+BEGIN_EXAMPLE
 {
+    "URL": "http://www.unknownworlds.com/ns2/",
     "Delay": 5,
+    "Mode": 1,
     "MessageText": [ "Welcome to my awesome server!", "Admins can be reached @ mywebsite.com", "Have a pleasant stay!" ],
     "Accepted": {
       "123456": true
@@ -18,9 +20,13 @@ The default config file should look something like this:
 
 The file should be called "MotD.json" and should be placed in the directory defined as your plugin config directory (default is config://shine/plugins).
 
-- "Delay" determines how many seconds to wait after the player connects before displaying the MotD to them.
-- "MessageText" contains the lines of text you wish to display to the client. This should not exceed 5 lines, otherwise some of it may be cut off.
-- "Accepted" is a list of all players that have accepted the MotD. You can manually add players to it if you want.
+|Option|Description|
+|------+-----------|
+|Delay|Determines how many seconds to wait after the player connects before displaying the MotD to them.|
+|Mode|Determines whether to display text messages or load a web page. Uses text messages by default. Set it to 2 to use a web page as a MotD instead.|
+|URL|If Mode is set to 2, this is the URL that will be loaded as the MotD.|
+|MessageText|Contains the lines of text you wish to display to the client. This should not exceed 5 lines, otherwise some of it may be cut off.|
+|Accepted|A list of all players that have accepted the MotD. You can manually add players to it if you want.|
 
 ** Commands
 |Command|Chat Command|Arguments|Description|
