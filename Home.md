@@ -20,6 +20,7 @@ For information on configuring Shine and its plugins, see the links below.
 * [Command syntax](https://github.com/Person8880/Shine/wiki/Command-syntax)
 
 ## Plugin information
+These are all the plugins that are shipped with Shine.
 * [Adverts](https://github.com/Person8880/Shine/wiki/Adverts)
 * [AFK Kick](https://github.com/Person8880/Shine/wiki/AFK-Kick)
 * [Bans](https://github.com/Person8880/Shine/wiki/Bans)
