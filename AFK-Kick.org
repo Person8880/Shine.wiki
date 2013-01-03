@@ -23,7 +23,7 @@ There are a few options available to tune the plugin to your liking.
 |MinPlayers|Controls how many players should be present in the server before starting to kick AFK players.|
 |Warn|Controls whether players should be warned about being kicked.|
 |WarnTime|Controls how long (in minutes) a player has to be AFK before being warned.|
-|Delay|Controls how long (in minutes) after a player joins the server should the plugin wait before starting to check them.|
+|Delay|Controls how long (in minutes) after a player joins the plugin should wait before starting to check them.|
 
 ** Immunity
 If you wish to provide immunity to certain players, then give them access to the *sh_afk* command. This is not a console command, but if a user has permission to it they are immune to the AFK check.
