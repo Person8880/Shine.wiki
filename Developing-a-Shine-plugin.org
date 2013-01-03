@@ -29,6 +29,8 @@ Once you have the variables above set, you need to define a few mandatory functi
 *** Plugin:Initialise() 
 In this you should set up the plugin and clear out any values you may have. Once you have set up, set your plugin to enabled and return true. If you have a condition to meet in order for the plugin to be enabled, then you can return false, ErrorString if the condition isn't met. Shine will then print this error in the load process.
 
+Initialise is called after loading the plugin's config, so you can freely access the config from it.
+
 #+BEGIN_EXAMPLE
 function Plugin:Initialise()
     if not Shine.Config.EnableLogging then return false, "logging must be enabled." end --Example of how to assert a condition when loading a plugin.
@@ -44,6 +46,8 @@ end
 In this, you need to setup loading the config file and handle creating a default if one does not exist. You /should/ store plugin configs in the set directory Shine.Config.ExtensionDir, but you don't have to.
 
 You can also load configs from the web or some other method.
+
+This function is called before Initialise and should not depend on anything other than the file it is loading from.
 
 #+BEGIN_EXAMPLE
 function Plugin:LoadConfig()
@@ -80,7 +84,7 @@ Finally, at the very bottom of the file after defining everything, you need to r
 Shine:RegisterExtension( "example", Plugin )
 #+END_EXAMPLE
 
-With these functions defined, the rest is up to you. I'd recommend making commands in a function and storing them in Plugin.Commands so you can remove them easily on cleanup.
+With these functions defined, the rest is up to you.
 
 ** Hooking with plugins
 Although you can use Shine.Hook.Add() to hook, there's a much nicer way to hook with plugins. Simply take the Shine hook name you want to hook into, and make a method with the same name on the plugin's table.
@@ -92,6 +96,8 @@ end
 #+END_EXAMPLE
 
 This will automatically be hooked to Shine's 'Think' hook, which is NS2's 'UpdateServer' hook. When the plugin is defined as enabled, this hook is ran. When the plugin is defined as disabled, it is not. There's no need to remove or add hooks in Initialise or Cleanup, it's all handled for you.
+
+Plugin hooks take priority over hooks registered with Shine.Hook.Add().
 
 ** Adding console/chat commands
 Console and chat commands are a breeze to add. The way I like to do it is create them in a Plugin:CreateCommands() function, but feel free to make them how you want. Just be sure to have a record of them and to remove them in the Plugin:Cleanup() function, otherwise your plugin won't unload correctly when a player uses sh_unloadplugin.
