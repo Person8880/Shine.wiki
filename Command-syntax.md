@@ -36,7 +36,7 @@ For example,
 will force everyone in the ready room to a random team.
 
 ## Selecting entire user groups
-You can select everyone in a certain user group with %groupname (not case sensitive). To select all those who aren't in a set user group, use %Guest.
+You can select everyone in a certain user group with %groupname. To select all those who aren't in a set user group, use %Guest.
 
 For example,
 
