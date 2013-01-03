@@ -17,11 +17,13 @@ The default config file should look something like this:
 The file should be called "AFKKick.json" and should be placed in the directory defined as your plugin config directory (default is config://shine/plugins).
 
 There are a few options available to tune the plugin to your liking. 
-- "KickTime" controls how long (in minutes) a player has to be AFK before being kicked out. 
-- "MinPlayers" controls how many players should be present in the server before starting to kick AFK players. 
-- "Warn" controls whether players should be warned about being kicked. 
-- "WarnTime" controls how long (in minutes) a player has to be AFK before being warned.
-- "Delay" controls how long (in minutes) after a player joins the server should the plugin wait before starting to check them.
+|Option|Description|
+|------+-----------|
+|KickTime|Controls how long (in minutes) a player has to be AFK before being kicked out.|
+|MinPlayers|Controls how many players should be present in the server before starting to kick AFK players.|
+|Warn|Controls whether players should be warned about being kicked.|
+|WarnTime|Controls how long (in minutes) a player has to be AFK before being warned.|
+|Delay|Controls how long (in minutes) after a player joins the server should the plugin wait before starting to check them.|
 
 ** Immunity
 If you wish to provide immunity to certain players, then give them access to the *sh_afk* command. This is not a console command, but if a user has permission to it they are immune to the AFK check.
