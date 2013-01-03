@@ -14,9 +14,11 @@ The default config file should look something like this:
 
 The file should be called "Unstuck.json" and should be placed in the directory defined as your plugin config directory (default is config://shine/plugins).
 
-- "TimeBetweenUse" determines how long (in seconds) a player must wait between successful uses of the unstuck command before being able to use it again.
-- "DistanceToCheck" determines how far around the player to look for a spawn location.
-- "MinTime" determines how long (in seconds) a player must wait between failed unstuck attempts.
+|Option|Description|
+|------+-----------|
+|TimeBetweenUse|Determines how long (in seconds) a player must wait between successful uses of the unstuck command before being able to use it again.|
+|DistanceToCheck|Determines how far around the player to look for a spawn location.|
+|MinTime|Determines how long (in seconds) a player must wait between failed unstuck attempts.|
 
 ** Commands
 |Command|Chat Command|Arguments|Description|
