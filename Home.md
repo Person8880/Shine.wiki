@@ -15,6 +15,7 @@ For information on configuring Shine and its plugins, see the links below.
 
 ## General information
 * [The base config](https://github.com/Person8880/Shine/wiki/The-Base-Config)
+* [Plugin configs](https://github.com/Person8880/Shine/wiki/Plugin-configs)
 * [Configuring users](https://github.com/Person8880/Shine/wiki/Configuring-Users)
 * [Command syntax](https://github.com/Person8880/Shine/wiki/Command-syntax)
 
