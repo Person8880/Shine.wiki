@@ -4,7 +4,7 @@ The logging plugin hooks into many events and logs them into Shine's daily log f
 It has no config or commands associated with it, just enable it and you will have detailed logging.
 
 ** Log files
-The log files are stored in config://shine/logs and will be made one per day. The name will correspond to the date they represent and will respect your date format given in the Shine base config.
+The log files are stored in *config://shine/logs* and will be made one per day. The name will correspond to the date they represent and will respect your date format given in the Shine base config.
 
 Logs also have a timestamp and provide detailed information about each player.
 
