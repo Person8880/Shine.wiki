@@ -70,3 +70,9 @@ to the "Users" table.
 |Group|Sets the user's group.|
 |Immunity|Overrides the groups immunity level for this user.|
 
+** Special access commands
+Some plugins specify commands that aren't actually commands but instead grant access or immunity to features. These should be added in the same way as normal commands to groups.
+
+|Command|Description|
+|-------+-----------|
+|sh_seelogechos|Sets whether a group can see when others use commands (printed to their console).|
