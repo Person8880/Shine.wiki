@@ -35,6 +35,15 @@ For example,
 
 will force everyone in the ready room to a random team.
 
+## Selecting entire user groups
+You can select everyone in a certain user group with %groupname. To select all those who aren't in a set user group, use %Guest.
+
+For example,
+
+    sh_forcerandom %Guest
+
+will force every user without a set user group onto a random team.
+
 ## Selecting multiple teams
 You can even select multiple teams. As with selecting multiple individuals, just separate the values with commas.
 
