@@ -1,7 +1,7 @@
 ** Overview
 Shine's user system can be configured to either take users from a local file or from a remote URL. See the [[https://github.com/Person8880/Shine/wiki/The-Base-Config][base config]] page for information on how to set up web users.
 
-If you have a user config file from *DAK* or the *default NS2* users format, *Shine will automatically convert it on first run*. Just copy/move it to config://shine/UserConfig.json. There's no need to remake the file if you are switching to Shine. Obviously you'll have to adjust the command names to match the ones in Shine.
+If you have a user config file from *DAK* or the *default NS2* users format, *Shine will automatically convert it on first run*. Just copy/move it to config://shine/UserConfig.json and Shine will recognise the different format. There's no need to remake the file if you are switching to Shine. Obviously you'll have to adjust the command names to match the ones in Shine.
 
 ** Config
 The default Shine user config file will look something like this:
