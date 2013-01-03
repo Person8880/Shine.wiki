@@ -3,6 +3,8 @@ The map vote plugin allows for voting to change the map, similar to "rock the vo
 
 Once the vote completes, the map with the most votes wins. Ties can be configured to fail the vote, choose randomly between them, or revote.
 
+The plugin also now facilitates a mid map vote for the next map. The vote can also be configured to allow extending the duration of the current map. If the map is extended, another vote is called later to determine the next map again.
+
 ** Default Config
 The default config looks something like this:
 
@@ -18,6 +20,7 @@ The default config looks something like this:
       "ns2_docking": true
     },
     "AllowExtend": true,
+    "ExtendTime": 15,
     "PercentToStart": 0.6,
     "MaxRevotes": 1,
     "ChooseRandomOnTie": true,
@@ -27,7 +30,11 @@ The default config looks something like this:
     "MaxOptions": 4,
     "VoteLength": 2,
     "ChangeDelay": 10,
-    "MinPlayers": 10
+    "MinPlayers": 10,
+    "EnableNextMapVote": true,
+    "NextMapVote": 0.5,
+    "MaxExtends": 1,
+    "GetMapsFromMapCycle": true,
   }
 #+END_EXAMPLE
 
@@ -36,11 +43,16 @@ The file should be called "MapVote.json" and should be placed in the directory d
 ** Config Options
 |Option|Description|
 |------+-----------|
-|Maps|List of maps that can be voted for.|
-|MinPlayers|Minimum number of players needed on the server before map voting is enabled.|
-|PercentToStart|Percentage of the server population needing to vote for a map vote before one begins.|
+|GetMapsFromMapCycle|If true, then the votemaps are taken from the map cycle list directly.|
+|Maps|If GetMapsFromMapCycle is false, then this is the list of maps that can be voted for.|
+|EnableNextMapVote|Decides whether to hold a vote for the next map.|
+|NextMapVote|The percentage of the way through the current map the next map vote should be held. For example, the default value of 0.5 with a 30 minute map time would display the vote after 15 minutes.|
+|MinPlayers|Minimum number of players needed on the server before map change voting is enabled.|
+|PercentToStart|Percentage of the server population needing to vote for a map change vote before one begins.|
 |MaxOptions|Maximum number of maps to provide as voting options per vote.|
 |AllowExtend|Sets whether to allow the current map into the vote or not.|
+|ExtendTime|Time in minutes to extend the current map if it is chosen as the next map.|
+|MaxExtends|Maximum number of times the current map can be extended before it is no longer an option.|
 |VoteLength|Time in minutes a map vote should last before determining the winner.|
 |NotifyInterval|Determines how long in seconds there should be between notifications about the current vote.|
 |ShowVoteChoices|Determines whether to broadcast when a player makes a choice in the vote.|
