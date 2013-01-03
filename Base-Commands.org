@@ -24,7 +24,7 @@ The base commands plugin provides quite a few generic and useful commands and sh
 |sh_setteam|!team|<players> <team>|Moves the given player(s) onto the given team.|
 |sh_autobalance|!autobalance|<true/false> <player amount> <delay>|Enables or disables auto balance. Player amount defaults to 2, delay defaults to 10 seconds.|
 |sh_eject|!eject|<player>|Forces the given player out of the command chair.|
-|sh_say|!say|<message>|Says the given message to all players from 'Admin'.|
-|sh_teamsay|!teamsay|<team> <message>|Says the given message to all players on the given team from 'Admin'.|
-|sh_pm|!pm|<player> <message>|Sends a private message to the given player from 'Admin'.|
+|sh_say|!say|<message>|Says the given message to all players from the name given in the config value ChatName.|
+|sh_teamsay|!teamsay|<team> <message>|Says the given message to all players on the given team from the name given in the config value ChatName.|
+|sh_pm|!pm|<player> <message>|Sends a private message to the given player from the name given in the config value ChatName.|
 
