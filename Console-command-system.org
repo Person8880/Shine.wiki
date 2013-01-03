@@ -53,7 +53,7 @@ Example:AddParam{ Type = "string", Optional = true, TakeRestOfLine = true, Defau
 #+END_EXAMPLE
 
 *** Print the square root of a number
-This command will print the square root of whatever number you give it. It will not accept numbers less than, inputting a negative number will clamp it up to 0.
+This command will print the square root of whatever number you give it. It will not accept numbers less than 0, inputting a negative number will clamp it up to 0.
 
 sh_number 100
 
