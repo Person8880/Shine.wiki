@@ -1,6 +1,8 @@
 ** Overview
 The bans plugin provides an alternative to the default banning system. Bans are stored in the JSON file associated with the plugin. By default, this file is located in config://shine/plugins/Bans.json.
 
+If you have a bans file from the *default NS2* bans system or from *DAK*, *Shine will automatically convert it* on first run, just place it as *Bans.json* in the plugin config directory.
+
 ** Adding bans for players not currently playing
 To add a ban for a player that's not in your server, you can either use the ingame command *sh_banid*, or add it to the file manually. A typical ban will look like this:
 
