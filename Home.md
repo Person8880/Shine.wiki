@@ -1,6 +1,6 @@
 Shine is a modular administration mod for Natural Selection 2.
 
-The Steam Workshop mod ID for this is: **706d242**
+The Steam Workshop mod ID for Shine is: **706d242**
 
 It's pretty much ready for prime time, but hasn't been put on a server with lots of players to really be tested yet.
 
