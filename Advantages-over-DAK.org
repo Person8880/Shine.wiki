@@ -16,6 +16,16 @@ Shine's commands are much more versatile than DAK. For instance, DAK has a comma
 Have a look at this page to see all the easy to use targeting directives available:
 https://github.com/Person8880/Shine/wiki/Command-syntax
 
+** Logging
+Shine's logging is handled independently of the default NS2 log file. Although Shine messages will make it into the default log file (this is a limitation of the way messages are printed into console), Shine keeps its own logs in the folder *config://shine/logs*. These logs are created *one per day* and each log file represents one days worth of server uptime.
+
+This orderly storage of logs allows you to quickly find relevant information for a given day and time.
+
+** Configuration
+This point is debate-able, but in my opinion the way Shine handles configuration is better than the way DAK does. DAK stores everything in *one* config file. This includes configuration options for plugins you may never want to use and creates a massive, monstrous file filled to the brim with options.
+
+Shine on the other hand, creates a base config, then *one config file for each plugin* separately. By default, the plugin configs are in *config://shine/plugins*. Creating these separately means you can have files only for the plugins you use, and finding the settings for a particular plugin is as easy as opening its own config.
+
 ** Codebase
 Not necessarily of interest to a server owner that wants a working admin mod and doesn't care how it was made, but Shine's code base is logical and clean. Plugins are self containing, loading is handled with care and in an efficient manner and it's pretty easy to make new plugins. Commands are also handled in a much nicer way, allowing for easy addition of new commands without having to think about how you're going to get a player from a string, or how to clamp a number within a certain range.
 
