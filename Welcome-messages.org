@@ -1,6 +1,10 @@
 ** Overview
 The welcome messages plugin displays custom messages when certain players join the server. It can also display custom messages when certain players leave the server.
 
+Welcome messages will look something like this:
+
+[[https://dl.dropbox.com/u/93261/shinemessage.png]]
+
 ** Config
 The default config should look something like this:
 
