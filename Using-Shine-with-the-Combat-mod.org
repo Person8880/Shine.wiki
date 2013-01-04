@@ -1,4 +1,6 @@
 ** Overview
 Due to some strange happenings with mod load order, Shine does not get loaded when Combat mod is also loaded. In order to fix this, I've had to be a little hacky.
 
+You'll need to set "CombatMode": true in the base config file. This must be done otherwise chat commands will not function.
+
 Shine loads correctly and as far as I can tell, doesn't break anything with Combat or vice versa. If you encounter any problems, let me know.
