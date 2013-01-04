@@ -14,7 +14,7 @@ Another way in which Shine's presentation is more slick is the message of the da
 Shine's commands are much more versatile than DAK. For instance, DAK has a command that forces everyone onto a random team. Now, what if you just want to move the ready room slackers into a random team and not disrupt everyone else who's already on a team? With DAK, you're pretty much out of luck. With Shine, you just do sh_forcerandom @readyroom and it's done.
 
 Have a look at this page to see all the easy to use targeting directives available:
-https://github.com/Person8880/Shine/wiki/Command-syntax
+[[https://github.com/Person8880/Shine/wiki/Command-syntax][https://github.com/Person8880/Shine/wiki/Command-syntax]]
 
 ** Logging
 Shine's logging is handled independently of the default NS2 log file. Although Shine messages will make it into the default log file (this is a limitation of the way messages are printed into console), Shine keeps its own logs in the folder *config://shine/logs*. These logs are created *one per day* and each log file represents one days worth of server uptime.
