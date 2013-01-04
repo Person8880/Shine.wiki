@@ -28,6 +28,7 @@ The base config file will be stored in config://shine/BaseConfig.json. The defau
     "EqualsCanTarget": false,
     "LegacyMode": false,
     "ChatName": "Admin",
+    "CombatMode": false,
   }
 #+END_EXAMPLE
 
@@ -45,3 +46,4 @@ The base config file will be stored in config://shine/BaseConfig.json. The defau
 |EqualsCanTarget|Determines whether two players of equal immunity can target each other or not.|
 |LegacyMode|When enabled, the custom chat system is disabled. Also, the MotD can't use HTML mode and the server switch plugin cannot function. This should only be used if the client side files are unavailable.|
 |ChatName|Determines the name applied to all notifications from Shine that use a name.|
+|CombatMode|Set this to true if you're running the NS2 Combat mod. Without it, chat commands will not function.|
