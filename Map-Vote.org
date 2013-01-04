@@ -5,6 +5,8 @@ Once the vote completes, the map with the most votes wins. Ties can be configure
 
 The plugin also now facilitates a mid map vote for the next map. The vote can also be configured to allow extending the duration of the current map. If the map is extended, another vote is called later to determine the next map again.
 
+*All players* are given access to *sh_nominate, sh_votemap and sh_vote* automatically. If you want a rank to be able to cancel a map change vote (not the vote for next map) then you'll need to give them access to *sh_veto*.
+
 ** Default Config
 The default config looks something like this:
 
