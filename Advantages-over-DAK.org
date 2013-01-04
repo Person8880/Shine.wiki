@@ -1,0 +1,22 @@
+** Overview
+DAK has been the admin mod of choice for a while now. You may be wondering (and rightly so), why should I use Shine instead of DAK?
+
+This page attempts to give you reasons why you should use Shine instead. Note that I have every respect for xDragon and his efforts with DAK and this in no way is meant to diminish his work or have any negative feelings towards him.
+
+** Presentation
+DAK's messages often present themselves in an ugly and odd way. For instance, map votes spam the choices as a separate messages and the voting is not very intuitive. You may often think "what number was <mapname> again?" and have to wait for the next message spam wave to hit.
+
+Shine's messages are designed to be minimalist and non-intrusive. Map votes simply present the fact a vote is running, the map choices in one message line and then tell you how to vote and how long the vote has left. Voting is also far more intuitive. If you want to vote for ns2_summit for instance, you just type "!vote summit". Adverts also do not contain a chat name, they simply present the message in clear, easy to read white text that stands out from the standard chat.
+
+Another way in which Shine's presentation is more slick is the message of the day. DAK only allows for a list of messages to be displayed on connect. I've been on servers where they have over 10 messages that spam you when you join and don't really offer any useful information. Shine offers a HTML message of the day, allowing you to present a neat and tidy webpage that can display rules, commands and their usage and perhaps get a person interested in your community much more than a few ugly messages can.
+
+** Usability
+Shine's commands are much more versatile than DAK. For instance, DAK has a command that forces everyone onto a random team. Now, what if you just want to move the ready room slackers into a random team and not disrupt everyone else who's already on a team? With DAK, you're pretty much out of luck. With Shine, you just do sh_forcerandom @readyroom and it's done.
+
+Have a look at this page to see all the easy to use targeting directives available:
+https://github.com/Person8880/Shine/wiki/Command-syntax
+
+** Codebase
+Not necessarily of interest to a server owner that wants a working admin mod and doesn't care how it was made, but Shine's code base is logical and clean. Plugins are self containing, loading is handled with care and in an efficient manner and it's pretty easy to make new plugins. Commands are also handled in a much nicer way, allowing for easy addition of new commands without having to think about how you're going to get a player from a string, or how to clamp a number within a certain range.
+
+The user data and ban data formats are also more efficient. Instead of looping through the entire lists every time to get a user, Shine indexes users and bans by their Steam ID. This allows it to instantly get the values it wants, thus there is no slowdown for larger ban or user data tables.
