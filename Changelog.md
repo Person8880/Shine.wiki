@@ -1,0 +1,17 @@
+## Workshop addon changelog
+### Revision 6
+- Overhauled map votes. The current vote is displayed in the top right of the screen along with a countdown until its completion.
+- A voting radial menu like the standard voice menu has been added. Bind sh_votemenu to a key (e.g bind N sh_votemenu) and you will be able to vote in any active map votes using it. Note that the chat commands still exist and work so if you prefer that, they're still there.
+
+### Revision 5
+- Added game ID based targeting. You can get a player's game ID from sh_status. 
+
+### Revision 4
+- Fixed the map cycle file not being read correctly when loading with the Combat mod.
+
+### Revision 3
+- Made Shine compatible with the combat mod. See here for details: https://github.com/Person8880/Shine/wiki/Using-Shine-with-the-Combat-mod
+
+### Revision 2
+- Added !revote command to allow for changing of your vote option in a map vote.
+- Vote commands are now smarter and can handle typing partial map names (e.g summit instead of ns2_summit).
