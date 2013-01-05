@@ -6,7 +6,7 @@ This page attempts to give you reasons why you should use Shine instead. Note th
 ** Presentation
 DAK's messages often present themselves in an ugly and odd way. For instance, map votes spam the choices as a separate messages and the voting is not very intuitive. You may often think "what number was <mapname> again?" and have to wait for the next message spam wave to hit.
 
-Shine's messages are designed to be minimalist and non-intrusive. Adverts do not contain a chat name, they simply present the message in clear, easy to read white text that stands out from the standard chat. Map votes simply present the fact a vote has started, the map choices in one message line. Text is added to the top right of the screen reminding players of vote choices and counting down towards the vote's end. 
+Shine's messages are designed to be minimalist and non-intrusive. Map votes simply present the fact a vote has started, the map choices in one message line. Text is added to the top right of the screen reminding players of vote choices and counting down towards the vote's end.
 
 Voting is also far more intuitive. If you want to vote for ns2_summit for instance, you just type "!vote summit". Or, even better, a player can bind "sh_votemenu" to a key and then just press the key, click the option and they've voted.
 
