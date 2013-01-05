@@ -1,5 +1,5 @@
 ## Workshop addon changelog
-### Revision 6
+### Revision 6/7 (publisher tool bugged out)
 - Overhauled map votes. The current vote is displayed in the top right of the screen along with a countdown until its completion.
 - A voting radial menu like the standard voice menu has been added. Bind sh_votemenu to a key (e.g bind N sh_votemenu) and you will be able to vote in any active map votes using it. Note that the chat commands still exist and work so if you prefer that, they're still there.
 
