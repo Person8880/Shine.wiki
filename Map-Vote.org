@@ -18,7 +18,6 @@ The default config looks something like this:
 
 #+BEGIN_EXAMPLE
 {
-    "NotifyInterval": 30,
     "Maps": {
       "ns2_mineshaft": true,
       "ns2_summit": true,
@@ -62,7 +61,6 @@ The file should be called "MapVote.json" and should be placed in the directory d
 |ExtendTime|Time in minutes to extend the current map if it is chosen as the next map.|
 |MaxExtends|Maximum number of times the current map can be extended before it is no longer an option.|
 |VoteLength|Time in minutes a map vote should last before determining the winner.|
-|NotifyInterval|Determines how long in seconds there should be between notifications about the current vote.|
 |ShowVoteChoices|Determines whether to broadcast when a player makes a choice in the vote.|
 |TieFails|Determines whether a tied result should fail the vote.|
 |ChooseRandomOnTie|If TieFails is false and this is true, then a random map out of those that tied will be chosen as the winner.|
