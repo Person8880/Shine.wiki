@@ -31,7 +31,11 @@ The default Shine user config file will look something like this:
       "90000000000001": {
         "Group": "Mod",
         "Immunity": 2
-      }
+      },
+      "123456": {
+         "Group": "Admin",
+         "Immunity": 2
+      },
     }
   }
 #+END_EXAMPLE
