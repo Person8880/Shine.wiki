@@ -7,7 +7,7 @@ The plugin also now facilitates a mid map vote for the next map. The vote can al
 
 *All players* are given access to *sh_nominate, sh_votemap, sh_vote and sh_revote* automatically. If you want a rank to be able to cancel a map change vote (not the vote for next map) then you'll need to give them access to *sh_veto*.
 
-All players are also given access to the vote menu. If you bind a key to *sh_votemenu* (e.g type "bind N sh_votemenu" without the " into your console), you can use it to vote and revote in the currently running map vote. When a player joins, if they do not have anything bound to *M*, then the vote menu will bind itself to that (unless they've already bound the votemenu to another key).
+All players are also given access to the vote menu. If you bind a key to *sh_votemenu* (e.g type "bind N sh_votemenu" without the " into your console), you can use it to vote and revote in the currently running map vote. When a player joins, if they do not have anything bound to *M*, then the vote menu will bind itself to that (unless they've already bound the vote menu to another key).
 
 Vote menu:
 
