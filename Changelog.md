@@ -1,4 +1,9 @@
 ## Workshop addon changelog
+### Revision 12
+- Fixed vote scramble immunities.
+- Made the bans plugin check for the default bans file and read from it if Shine's ban file does not exist.
+- Added a secondary location for the users config file. If you cannot store configs in **config://shine** then it will look for **config://Shine_UserConfig.json** instead.
+
 ### Revision 11
 - Made sh_timeleft usable by everyone.
 
