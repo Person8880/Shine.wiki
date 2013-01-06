@@ -1,4 +1,8 @@
 ## Workshop addon changelog
+### Revision 13
+- Fixed map votes that failed and started a revote not actually starting a revote.
+- Made vote failures say why they failed.
+
 ### Revision 12
 - Fixed vote scramble immunities.
 - Made the bans plugin check for the default bans file and read from it if Shine's ban file does not exist.
