@@ -4,7 +4,7 @@ DAK has been the admin mod of choice for a while now. You may be wondering (and 
 This page attempts to give you reasons why you should use Shine instead. Note that I have every respect for xDragon and his efforts with DAK and this in no way is meant to diminish his work or have any negative feelings towards him.
 
 ** Presentation
-DAK's messages often present themselves in an ugly and odd way. For instance, map votes spam the choices as a separate messages and the voting is not very intuitive. You may often think "what number was <mapname> again?" and have to wait for the next message spam wave to hit.
+DAK's messages often present themselves in an ugly and odd way. For instance, map votes spam the choices as separate messages and the voting is not very intuitive. You may often think "what number was <mapname> again?" and have to wait for the next message spam wave to hit.
 
 Shine's messages are designed to be minimalist and non-intrusive. Map votes simply present the fact a vote has started. Text is added to the top right of the screen telling them what key to press to open the vote menu (or to type !vote <map> if they don't have it bound) and counting down towards the vote's end.
 
