@@ -5,7 +5,7 @@ Once the vote completes, the map with the most votes wins. Ties can be configure
 
 The plugin also now facilitates a mid map vote for the next map. The vote can also be configured to allow extending the duration of the current map. If the map is extended, another vote is called later to determine the next map again.
 
-*All players* are given access to *sh_nominate, sh_votemap, sh_vote and sh_revote* automatically. If you want a rank to be able to cancel a map change vote (not the vote for next map) then you'll need to give them access to *sh_veto*.
+*All players* are given access to *sh_timeleft, sh_nominate, sh_votemap, sh_vote and sh_revote* automatically. If you want a rank to be able to cancel a map change vote (not the vote for next map) then you'll need to give them access to *sh_veto*.
 
 All players are also given access to the vote menu. If you bind a key to *sh_votemenu* (e.g type "bind N sh_votemenu" without the " into your console), you can use it to vote and revote in the currently running map vote. When a player joins, if they do not have anything bound to *M*, then the vote menu will bind itself to that (unless they've already bound the vote menu to another key).
 
@@ -71,6 +71,7 @@ The file should be called "MapVote.json" and should be placed in the directory d
 ** Commands
 |Command|Chat Command|Arguments|Description|
 |-------+------------+---------+-----------|
+|sh_timeleft|!timeleft|N/A|Displays the remaining map time.|
 |sh_nominate|!nominate|<map>|Nominates the given map for the next map vote.|
 |sh_votemap|!rtv or !votemap or !mapvote|N/A|Votes to begin a map vote.|
 |sh_vote|!vote|<map>|Votes for the given map in the current map vote. Map name does not need the ns2_ bit.|
