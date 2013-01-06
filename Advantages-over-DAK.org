@@ -8,7 +8,7 @@ DAK's messages often present themselves in an ugly and odd way. For instance, ma
 
 Shine's messages are designed to be minimalist and non-intrusive. Map votes simply present the fact a vote has started. Text is added to the top right of the screen telling them what key to press to open the vote menu (or to type !vote <map> if they don't have it bound) and counting down towards the vote's end.
 
-Voting is also far more intuitive. If you want to vote for ns2_summit for instance, you just type "!vote summit". Or, even better, players get the vote menu bound to M on join, providing the key isn't already bound. Then the can just press M, click the vote option and they've voted.
+Voting is also far more intuitive. If you want to vote for ns2_summit for instance, you just type "!vote summit". Or, even better, players get the vote menu bound to M on join, providing the key isn't already bound. Then they can just press M, click the vote option and they've voted.
 
 Another way in which Shine's presentation is more slick is the message of the day. DAK only allows for a list of messages to be displayed on connect. I've been on servers where they have over 10 messages that spam you when you join and don't really offer any useful information. Shine offers a HTML message of the day, allowing you to present a neat and tidy webpage that can display rules, commands and their usage and perhaps get a person interested in your community much more than a few ugly messages can.
 
