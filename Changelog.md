@@ -7,8 +7,8 @@
 - Map vote text no longer obstructs the kill feed.
 - Surrender votes only show to the team calling them instead of everyone.
 - Fixed sh_status showing the game ID of the player using it for everyone on the list instead of their respective game IDs.
-- Added a timeleft command, !timeleft in chat.
-- Added a time left notification every time a round ends, informing players of the remaining map time.
+- Added a timeleft command, !timeleft in chat. This is part of the map vote plugin.
+- Added a time left notification every time a round ends, informing players of the remaining map time. This is also part of the map vote plugin.
 - Fixed a client side bug where editing already created text would cause an error.
 
 ### Revision 9
