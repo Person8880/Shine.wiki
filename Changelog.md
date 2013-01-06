@@ -1,4 +1,7 @@
 ## Workshop addon changelog
+### Revision 11
+- Made sh_timeleft usable by everyone.
+
 ### Revision 10
 - Fixed loads of bugs with map voting. Thank you for the report dePARA!
 - Map vote text no longer obstructs the kill feed.
