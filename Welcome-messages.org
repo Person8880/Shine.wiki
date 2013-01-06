@@ -14,7 +14,11 @@ The default config should look something like this:
       "90000001": {
         "Leave": "Bob is off to fight more important battles.",
         "Welcome": "Bob has joined the party!"
-      }
+      },
+      "123456": {
+        "Leave": "Joe says goodbye!",
+        "Welcome": "Have no fear, Joe is here!"
+      },
     },
     "MessageDelay": 5
   }
