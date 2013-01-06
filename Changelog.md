@@ -1,4 +1,11 @@
 ## Workshop addon changelog
+### Revision 9
+- Further improved the map vote. The vote menu will now be automatically bound to M as long as you do not have something bound to it already.
+- If the map vote menu is bound, the text in the top right will be much shorter and simply direct you to press your bound key.
+- If the vote menu could not be bound, the text in the top right will be similar to that of Revision 8.
+- Also fixed new players joining not seeing that a map vote is underway.
+- Added a secondary location to look for the base config file. If you cannot store configs in **config://shine** then it will look for **config://Shine_BaseConfig.json** instead.
+
 ### Revision 8
 - Added sh_helplist to display all available commands and their usage into your console.
 
