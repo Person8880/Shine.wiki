@@ -1,4 +1,13 @@
 ## Workshop addon changelog
+### Revision 10
+- Fixed loads of bugs with map voting. Thank you for the report dePARA!
+- Map vote text no longer obstructs the kill feed.
+- Surrender votes only show to the team calling them instead of everyone.
+- Fixed sh_status showing the game ID of the player using it for everyone on the list instead of their respective game IDs.
+- Added a timeleft command, !timeleft in chat.
+- Added a time left notification every time a round ends, informing players of the remaining map time.
+- Fixed a client side bug where editing already created text would cause an error.
+
 ### Revision 9
 - Further improved the map vote. The vote menu will now be automatically bound to M as long as you do not have something bound to it already.
 - If the map vote menu is bound, the text in the top right will be much shorter and simply direct you to press your bound key.
