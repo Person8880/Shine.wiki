@@ -1,4 +1,7 @@
 ## Workshop addon changelog
+### Revision 16
+- Fixed scramble votes being usable when there is no active round.
+
 ### Revision 15
 - The notification at the end of a round will now say what the next map is when the map is going to switch.
 - Fixed a bug where a map vote ending right as the round ended with no time left on the map would delay the map switch by another round.
