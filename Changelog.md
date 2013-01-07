@@ -1,4 +1,9 @@
 ## Workshop addon changelog
+### Revision 15
+- The notification at the end of a round will now say what the next map is when the map is going to switch.
+- Fixed a bug where a map vote ending right as the round ended with no time left on the map would delay the map switch by another round.
+- Fixed a bug for when a ban entry does not have an unban time. Shine will assume any bans without a ban time are permanent.
+
 ### Revision 14
 - Improved the vote menu. It now offers the 4 available votes when you open it (or less if you do not have all the vote plugins enabled). If a map vote is running, it offers a voting sub-menu that lets you vote in the map vote.
 - [Added random vote plugin.](https://github.com/Person8880/Shine/wiki/Vote-Random)
