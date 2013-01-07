@@ -1,6 +1,6 @@
 ## Workshop addon changelog
 ### Revision 14
-- Improved the vote menu. It now offers the 4 available votes when you open it. If a map vote is running, it offers a voting sub-menu that lets you vote in the map vote.
+- Improved the vote menu. It now offers the 4 available votes when you open it (or less if you do not have all the vote plugins enabled). If a map vote is running, it offers a voting sub-menu that lets you vote in the map vote.
 - [Added random vote plugin.](https://github.com/Person8880/Shine/wiki/Vote-Random)
 
 ### Revision 13
