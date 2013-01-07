@@ -1,0 +1,31 @@
+** Overview
+The vote random plugin offers a vote to force random teams either for a set duration or for the next round. Whilst random teams are in effect, players will be unable to switch teams and new players will be forced onto a random team.
+
+If you wish to make a player immune to being forced onto a random team, give them access to *sh_randomimmune*.
+
+** Config
+The default config file should look like this:
+
+#+BEGIN_EXAMPLE
+{
+    "RandomOnNextRound": true,
+    "Duration": 15,
+    "MinPlayers": 10,
+    "PercentNeeded": 0.75
+  }
+#+END_EXAMPLE
+
+The file should be called “VoteRandom.json” and should be placed in the directory defined as your plugin config directory (default is config://shine/plugins).
+
+|Option|Description|
+|------+-----------|
+|RandomOnNextRound|If true, then a vote for random teams will mean that players will be forced onto random teams next round.|
+|Duration|If RandomOnNextRound is false, then a vote for random teams will last this many minutes.|
+|MinPlayers|Minimum number of players needed on the server for random vote to be enabled.|
+|PercentNeeded|Percentage of players needing to vote for random teams for it to pass.|
+
+** Commands
+|Command|Chat Command|Arguments|Description|
+|-------+------------+---------+-----------|
+|sh_voterandom|!random or !voterandom or !randomvote|N/A|Votes to force random teams.|
+|sh_enablerandom|!enablerandom|<true/false>|Forces random teams (or disables them) without a vote.|
