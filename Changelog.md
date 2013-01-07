@@ -1,4 +1,8 @@
 ## Workshop addon changelog
+### Revision 14
+- Improved the vote menu. It now offers the 4 available votes when you open it. If a map vote is running, it offers a voting sub-menu that lets you vote in the map vote.
+- Added random vote plugin.
+
 ### Revision 13
 - Fixed map votes that failed and started a revote not actually starting a revote.
 - Made vote failures say why they failed.
