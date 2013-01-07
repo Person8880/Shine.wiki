@@ -39,6 +39,7 @@ These are all the plugins that are shipped with Shine.
 * [Message of the day](https://github.com/Person8880/Shine/wiki/Message-of-the-Day)
 * [Server switch](https://github.com/Person8880/Shine/wiki/Server-switch)
 * [Unstuck](https://github.com/Person8880/Shine/wiki/Unstuck)
+* [Vote random](https://github.com/Person8880/Shine/wiki/Vote-Random)
 * [Vote scramble](https://github.com/Person8880/Shine/wiki/Vote-Scramble)
 * [Vote surrender](https://github.com/Person8880/Shine/wiki/Vote-Surrender)
 * [Welcome messages](https://github.com/Person8880/Shine/wiki/Welcome-messages)
