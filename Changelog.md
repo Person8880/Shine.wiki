@@ -1,4 +1,8 @@
 ## Workshop addon changelog
+### Revision 19
+- Improved vote random. You now have the option to instantly randomise the teams when the vote passes and you're using time based random forcing using the config option "InstantForce". This is defaulted to true.
+- For round based random forcing, the teams will be shuffled at the start of the next round and then random teams will be enforced for the remainder of it.
+
 ### Revision 18
 - Fixed chat when using the combat mod not working.
 
