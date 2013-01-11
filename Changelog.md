@@ -1,4 +1,7 @@
 ## Workshop addon changelog
+### Revision 18
+- Fixed chat when using the combat mod not working.
+
 ### Revision 17
 - Fixed HTML message of the day sometimes not removing the mouse cursor when the window is closed.
 
