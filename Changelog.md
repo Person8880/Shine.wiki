@@ -1,4 +1,8 @@
 ## Workshop addon changelog
+### Revision 20/21
+- Random votes that are set to last a certain time and to instantly shuffle the teams now also reset the round if called mid-round.
+- Fixed the random forcing being disabled if the round ended whilst the timer was still running.
+
 ### Revision 19
 - Improved vote random. You now have the option to instantly randomise the teams when the vote passes and you're using time based random forcing using the config option "InstantForce". This is defaulted to true.
 - For round based random forcing, the teams will be shuffled at the start of the next round and then random teams will be enforced for the remainder of it.
