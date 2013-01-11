@@ -1,4 +1,7 @@
 ## Workshop addon changelog
+### Revision 17
+- Fixed HTML message of the day sometimes not removing the mouse cursor when the window is closed.
+
 ### Revision 16
 - Fixed scramble votes being usable when there is no active round.
 
