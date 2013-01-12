@@ -1,4 +1,7 @@
 ## Workshop addon changelog
+### Revision 23
+- Fixed a 404 or non-JSON data when requesting users from the web causing Shine to create random errors and generally break everything.
+
 ### Revision 22
 - Added badges plugin to make the player badges mod read from Shine's user data instead of the default.
 
