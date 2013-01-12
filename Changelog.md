@@ -1,4 +1,7 @@
 ## Workshop addon changelog
+### Revision 26
+- Added config option to the map vote plugin to force the current map to be an option in map votes (providing it's not past the maximum map extensions).
+
 ### Revision 25
 - Removed game_setup.xml that was causing Combat not to load.
 - Shine now loads completely from MedPack.lua as a fun but odd workaround to the problem of multiple game_setup.xml files preventing each other from loading.
