@@ -1,4 +1,7 @@
 ## Workshop addon changelog
+### Revision 22
+- Added badges plugin to make the player badges mod read from Shine's user data instead of the default.
+
 ### Revision 20/21
 - Random votes that are set to last a certain time and to instantly shuffle the teams now also reset the round if called mid-round.
 - Fixed the random forcing being disabled if the round ended whilst the timer was still running.
