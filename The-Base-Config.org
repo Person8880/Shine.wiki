@@ -30,7 +30,6 @@ The base config file will be stored in *config://shine/BaseConfig.json* or *conf
     "EqualsCanTarget": false,
     "LegacyMode": false,
     "ChatName": "Admin",
-    "CombatMode": false,
   }
 #+END_EXAMPLE
 
