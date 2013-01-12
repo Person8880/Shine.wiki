@@ -31,6 +31,7 @@ For information on configuring Shine and its plugins, see the links below.
 These are all the plugins that are shipped with Shine.
 * [Adverts](https://github.com/Person8880/Shine/wiki/Adverts)
 * [AFK Kick](https://github.com/Person8880/Shine/wiki/AFK-Kick)
+* [Badges](https://github.com/Person8880/Shine/wiki/Badges)
 * [Bans](https://github.com/Person8880/Shine/wiki/Bans)
 * [Base commands](https://github.com/Person8880/Shine/wiki/Base-Commands)
 * [Fun commands](https://github.com/Person8880/Shine/wiki/Fun-Commands)
