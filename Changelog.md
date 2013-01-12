@@ -1,4 +1,9 @@
 ## Workshop addon changelog
+### Revision 24
+- Fixed a crash on startup when using the combat mod and loading users from the web. Web users are now loaded when the first client connects, so there may be a few seconds where user permissions are incorrect.
+- Implemented a better override to the chat system. As far as I have tested it works fine, please let me know if chat commands no longer work.
+- Using the combat mod no longer requires a config option.
+
 ### Revision 23
 - Fixed a 404 or non-JSON data when requesting users from the web causing Shine to create random errors and generally break everything.
 
