@@ -1,4 +1,8 @@
 ## Workshop addon changelog
+### Revision 25
+- Removed game_setup.xml that was causing Combat not to load.
+- Shine now loads completely from MedPack.lua as a fun but odd workaround to the problem of multiple game_setup.xml files preventing each other from loading.
+
 ### Revision 24
 - Fixed a crash on startup when using the combat mod and loading users from the web. Web users are now loaded when the first client connects, so there may be a few seconds where user permissions are incorrect.
 - Implemented a better override to the chat system. As far as I have tested it works fine, please let me know if chat commands no longer work.
