@@ -1,4 +1,8 @@
 ## Workshop addon changelog
+### Revision 27
+- Fixed users loading every time a client connected when getting them from the web. (That was quite a big bug, sorry if that caused any issues for anyone!)
+- Fixed random votes not shuffling the teams if using time based random forcing and a round ends partway through the random time.
+
 ### Revision 26
 - Added config option "AlwaysExtend" to the map vote plugin to force the current map to be an option in map votes (providing it's not past the maximum map extensions).
 
