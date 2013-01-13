@@ -1,4 +1,8 @@
 ## Workshop addon changelog
+### Revision 28
+- Fixed the random vote telling you "you can't switch teams" when a round ends with random teams still enforced.
+- Fixed an error in the hook system.
+
 ### Revision 27
 - Fixed users loading every time a client connected when getting them from the web. (That was quite a big bug, sorry if that caused any issues for anyone!)
 - Fixed random votes not shuffling the teams if using time based random forcing and a round ends partway through the random time.
