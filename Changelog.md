@@ -4,7 +4,7 @@
 - Fixed an error in the hook system.
 
 ### Revision 27
-- Fixed users loading every time a client connected when getting them from the web. (That was quite a big bug, sorry if that caused any issues for anyone!)
+- Fixed users loading every time a client connected when getting them from the web which was introduced in revision 24. (That was quite a big bug, sorry if that caused any issues for anyone!)
 - Fixed random votes not shuffling the teams if using time based random forcing and a round ends partway through the random time.
 
 ### Revision 26
