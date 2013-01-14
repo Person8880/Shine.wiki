@@ -1,6 +1,6 @@
 ## Workshop addon changelog
 ### Revision 29
-- Fixed some major bugs in the hook system that prevented key hooks from running (such as one to assign game IDs).
+- Fixed a major bug in the hook system that prevented key hooks from running (such as one to assign game IDs).
 - Fixed the OnEntityKilled event not being hooked when running with NS2Stats, causing the logging plugin to not log kills.
 
 ### Revision 28
