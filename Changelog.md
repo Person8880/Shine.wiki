@@ -1,6 +1,6 @@
 ## Workshop addon changelog
 ### Revision 30
-- Fixed a server crash on disconnect caused by an infinite loop when using NS2Stats.
+- Fixed a server crash on disconnect caused by an infinite loop when using NS2Stats. (I should not commit late in the night...)
 
 ### Revision 29
 - Fixed a major bug in the hook system that prevented key hooks from running (such as one to assign game IDs).
