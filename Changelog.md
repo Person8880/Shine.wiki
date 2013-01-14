@@ -1,4 +1,8 @@
 ## Workshop addon changelog
+### Revision 29
+- Fixed some major bugs in the hook system that prevented key hooks from running (such as one to assign game IDs).
+- Fixed the OnEntityKilled event not being hooked when running with NS2Stats, causing the logging plugin to not log kills.
+
 ### Revision 28
 - Fixed the random vote telling you "you can't switch teams" when a round ends with random teams still enforced.
 - Fixed an error in the hook system.
