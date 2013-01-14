@@ -1,4 +1,7 @@
 ## Workshop addon changelog
+### Revision 30
+- Fixed a server crash on disconnect caused by an infinite loop when using NS2Stats.
+
 ### Revision 29
 - Fixed a major bug in the hook system that prevented key hooks from running (such as one to assign game IDs).
 - Fixed the OnEntityKilled event not being hooked when running with NS2Stats, causing the logging plugin to not log kills.
