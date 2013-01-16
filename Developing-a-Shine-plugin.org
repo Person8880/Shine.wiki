@@ -51,16 +51,14 @@ This function is called before Initialise and should not depend on anything othe
 
 #+BEGIN_EXAMPLE
 function Plugin:LoadConfig()
-    local PluginConfig = io.open( Shine.Config.ExtensionDir..self.ConfigName, "r" )
+    local PluginConfig = Shine.LoadJSONFile( Shine.Config.ExtensionDir..self.ConfigName )
 
     if not PluginConfig then
         self:GenerateDefaultConfig( true ) --See the default Shine plugins for how to create a default config.
         return
     end
 
-    self.Config = json.decode( PluginConfig:read( "*all" ) )
-
-    PluginConfig:close()
+    self.Config = PluginConfig
 end
 #+END_EXAMPLE
 
