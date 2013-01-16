@@ -63,7 +63,7 @@ end
 #+END_EXAMPLE
 
 *** Plugin:Cleanup()
-This function is called when the plugin is unloaded. This should be where you remove any registered console commands and cleanup any running tasks from your plugin. There's no need to worry about hooks, Shine won't run hooks from disabled plugins.
+This function is called when the plugin is unloaded. This should be where you remove any registered console commands and cleanup any running tasks from your plugin. There's no need to worry about hooks unless you used Shine.Hook.Add(), Shine won't run hooks from disabled plugins.
 
 #+BEGIN_EXAMPLE
 function Plugin:Cleanup()
