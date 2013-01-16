@@ -1,4 +1,11 @@
 ## Workshop addon changelog
+### Revision 31
+- Made random teams even more random. The plugin gets the players in a random order then assigns them to teams in a random order too.
+- Fixed scramble votes not switching players whilst random teams is enforced.
+- Fixed scramble votes causing team imbalance when users with scramble immunity are present.
+- Fixed sh_setteam, sh_forcerandom and sh_rr not working when random teams is enforced.
+- Made some backend changes to the way configs are loaded. This won't affect anything visibly.
+
 ### Revision 30
 - Fixed a server crash on disconnect caused by an infinite loop when using NS2Stats. (I should not commit late in the night...)
 
