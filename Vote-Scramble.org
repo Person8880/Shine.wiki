@@ -1,7 +1,7 @@
 ** Overview
 The vote scramble plugin provides a vote to scramble the teams in a similar way to Team Fortress 2. If enough players vote to scramble, the teams will be shuffled either randomly or based on player score.
 
-Unlike vote random, this is an instantaneous, one time shuffle of the teams. It does not block team switching afterwards. Unlike vote random however, it can sort the teams based on player score, not just randomly.
+Unlike vote random, this is an instantaneous, one time shuffle of the teams. It does not block team switching afterwards. However, it can sort the teams based on player score, not just randomly.
 
 ** Config
 The default config file should look something like this:
