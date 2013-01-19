@@ -14,9 +14,11 @@ The default config file should look something like this:
 
 The file should be called “VoteSurrender.json” and should be placed in the directory defined as your plugin config directory (default is config://shine/plugins).
 
-- "VoteDelay" determines how long after a round start (in minutes) players must wait before being able to start a surrender vote.
-- "MinPlayers" determines how many players must be on a team in order for player to start a surrender vote.
-- "PercentNeeded" determines the percentage of players on a team needing to vote to surrender for it to pass.
+|Option|Description|
+|------+-----------|
+|VoteDelay|Determines how long after a round start (in minutes) players must wait before being able to start a surrender vote.|
+|MinPlayers|Determines how many players must be on a team in order for player to start a surrender vote.|
+|PercentNeeded|Determines the percentage of players on a team needing to vote to surrender for it to pass.|
 
 ** Commands
 |Command|Chat Command|Arguments|Description|
