@@ -1,6 +1,6 @@
 ## Workshop addon changelog
 ### Revision 32
-- Fixed the vote menu needing 2 presses to open when clicking the mouse to exit it.
+- Fixed the vote menu needing 2 presses to open after clicking the mouse to exit it.
 - Fixed some problems with the bans plugin and its config format.
 - Hopefully fixed random votes not always applying when reaching 0 votes needed.
 - Improved the output of sh_status and hopefully made it more reliable.
