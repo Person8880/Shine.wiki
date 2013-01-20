@@ -5,6 +5,7 @@
 - Hopefully fixed random votes not always applying when reaching 0 votes needed.
 - Improved the output of sh_status and hopefully made it more reliable.
 - Removed logging of notifications. This was very old code back when I was making sure they were firing correctly and I forgot to remove it when I released Shine.
+- Removed the LegacyMode config option. Loading from the Server.lua file seriously restricts any creativity with the mod so I won't be supporting it.
 
 ### Revision 31
 - Made random teams even more random. The plugin gets the players in a random order then assigns them to teams in a random order too.
