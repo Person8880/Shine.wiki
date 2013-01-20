@@ -1,4 +1,11 @@
 ## Workshop addon changelog
+### Revision 32
+- Fixed the vote menu needing 2 presses to open when clicking the mouse to exit it.
+- Fixed some problems with the bans plugin and its config format.
+- Hopefully fixed random votes not always applying when reaching 0 votes needed.
+- Improved the output of sh_status and hopefully made it more reliable.
+- Removed logging of notifications. This was very old code back when I was making sure they were firing correctly and I forgot to remove it when I released Shine.
+
 ### Revision 31
 - Made random teams even more random. The plugin gets the players in a random order then assigns them to teams in a random order too.
 - Fixed scramble votes not switching players whilst random teams is enforced.
