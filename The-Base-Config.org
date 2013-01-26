@@ -19,6 +19,7 @@ The base config file will be stored in *config://shine/BaseConfig.json* or *conf
       "afkkick": false,
       "voterandom": false,
       "badges": false,
+      "pregame": false,
     },
     "EnableLogging": true,
     "LogDir": "config://shine\\logs\\",
