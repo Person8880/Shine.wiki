@@ -36,6 +36,7 @@ These are all the plugins that are shipped with Shine.
 * [Logging](https://github.com/Person8880/Shine/wiki/Logging)
 * [Map vote](https://github.com/Person8880/Shine/wiki/Map-Vote)
 * [Message of the day](https://github.com/Person8880/Shine/wiki/Message-of-the-Day)
+* [Pregame](https://github.com/Person8880/Shine/wiki/Pregame)
 * [Server switch](https://github.com/Person8880/Shine/wiki/Server-switch)
 * [Unstuck](https://github.com/Person8880/Shine/wiki/Unstuck)
 * [Vote random](https://github.com/Person8880/Shine/wiki/Vote-Random)
