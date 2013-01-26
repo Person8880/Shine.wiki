@@ -1,4 +1,9 @@
 ## Workshop addon changelog
+### Revision 34
+- Changed the way the pregame countdown is faded in/out so it is a consistent 5 second countdown.
+- Fixed a potential bug in the pregame plugin where the countdown would remain active after a change of gamestate.
+- Changed screen text fading to fade objects out for 1 second after they've expired rather than for the last second of their duration.
+
 ### Revision 33
 - Added the 'pregame' plugin. This allows you to set a custom pregame length and show a countdown in the middle of player's screens.
 - Improved the screen text library to fade text objects in and out.
