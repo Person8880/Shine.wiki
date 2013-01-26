@@ -1,0 +1,17 @@
+** Overview
+The pregame plugin provides a way to customise how long the pregame should last and to display a countdown on player's screens.
+
+** Config
+The default config looks something like this:
+
+#+BEGIN_EXAMPLE
+{
+    "ShowCountdown": true,
+    "PreGameTime": 45
+  }
+#+END_EXAMPLE
+
+The file should be called "PreGame.json" and should be placed in the directory defined as your plugin config directory (default is config://shine/plugins).
+
+- "ShowCountdown" determines whether to display a countdown on player's screens for when the round will start.
+- "PreGameTime" determines how long in seconds the pregame should last.
