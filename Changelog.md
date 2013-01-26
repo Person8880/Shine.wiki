@@ -1,4 +1,9 @@
 ## Workshop addon changelog
+### Revision 33
+- Added the 'pregame' plugin. This allows you to set a custom pregame length and show a countdown in the middle of player's screens.
+- Improved the screen text library to fade text objects in and out.
+- Added buttons for displaying the MotD and for using the unstuck plugin to the vote menu.
+
 ### Revision 32
 - Fixed the vote menu needing 2 presses to open after clicking the mouse to exit it.
 - Fixed some problems with the bans plugin and its config format.
