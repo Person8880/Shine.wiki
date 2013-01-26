@@ -45,5 +45,4 @@ The base config file will be stored in *config://shine/BaseConfig.json* or *conf
 |UsersURL|If GetUsersFromWeb is enabled, then this is where Shine will attempt to retrieve the users file from.|
 |SilentChatCommands|This determines whether to globally silence chat commands, i.e typing !kick <player> will not show "!kick <player>" in the chat. If this is disabled, then you can still run a command silently by starting it with /.|
 |EqualsCanTarget|Determines whether two players of equal immunity can target each other or not.|
-|LegacyMode|When enabled, the custom chat system is disabled. Also, the MotD can't use HTML mode and the server switch plugin cannot function. This should only be used if the client side files are unavailable.|
 |ChatName|Determines the name applied to all notifications from Shine that use a name.|
