@@ -29,7 +29,6 @@ The base config file will be stored in *config://shine/BaseConfig.json* or *conf
     "UsersURL": "http://www.yoursite.com/users.json",
     "SilentChatCommands": true,
     "EqualsCanTarget": false,
-    "LegacyMode": false,
     "ChatName": "Admin",
   }
 #+END_EXAMPLE
