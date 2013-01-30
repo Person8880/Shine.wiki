@@ -1,4 +1,13 @@
 ## Workshop addon changelog
+### Revision 35
+- Added target negation for commands. See the explanation at the bottom of this page:
+https://github.com/Person8880/Shine/wiki/Command-syntax
+- Fixed the pregame 5 second countdown from being sent multiple times to clients thus causing it to go out of sync with the server countdown.
+- Added sh_reloadusers, which allows you to reload user data mid-game.
+- Added sh_csay, which displays a message in the top centre of all player's screens.
+- Fixed targetting using %guest causing a script error.
+- Fixed command errors causing a script error when the command was run through the server console.
+
 ### Revision 34
 - Changed the way the pregame countdown is faded in/out so it is a consistent 5 second countdown.
 - Fixed a potential bug in the pregame plugin where the countdown would remain active after a change of gamestate.
