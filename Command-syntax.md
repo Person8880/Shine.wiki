@@ -61,3 +61,14 @@ For example,
     sh_forcerandom *
 
 will force everyone on the server into a random team.
+
+## Negating a target (New in Revision 35)
+If you wish to select all players except a given player/group, or you wish to trim a target group down, you can add '!' before your target directive. This will remove the given target from the target list. For example,
+
+    sh_forcerandom !^
+
+will force everyone except you onto a random team. You could also do something like:
+
+    sh_rr @alien,!^
+
+which would force the entire alien team except yourself into the ready room.
