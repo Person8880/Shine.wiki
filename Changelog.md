@@ -3,7 +3,7 @@
 - Fixed chat hiding text starting with any non-alphanumeric character. Instead, only chat starting with ! or / is hidden. This is intended to hide misspelt chat commands.
 - Fixed an annoyance/bug where reloading users mid-game from the web would wipe the user data if the web request failed.
 - Added two new config options, "RefreshUsers" and "RefreshInterval". Set "RefreshUsers" to true to enable automatic refreshing of the user data from the web. The time between refreshes is controlled by "RefreshInterval", which is in seconds. This is disabled by default.
-- Added an option to the map vote plugin, "PercentToFinish". After this percentage of the server population have voted in an RTV vote, the vote will end, even if there is still time left.
+- Added an option to the map vote plugin, "PercentToFinish". After this percentage of the server population have voted in an RTV vote, the vote will end, even if there is still time left. This defaults to 0.8, which is 80%.
 
 ### Revision 35
 - Added target negation for commands. See the explanation at the bottom of this page:
