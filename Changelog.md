@@ -1,4 +1,7 @@
 ## Workshop addon changelog
+### Revision 37
+- Fixed a bug from revision 36 where next map votes were being treated as RTV votes when processing the vote results.
+
 ### Revision 36
 - Fixed chat hiding text starting with any non-alphanumeric character. Instead, only chat starting with ! or / is hidden. This is intended to hide misspelt chat commands.
 - Fixed an annoyance/bug where reloading users mid-game from the web would wipe the user data if the web request failed.
