@@ -1,5 +1,5 @@
 ** Overview
-The pregame plugin provides a way to customise how long the pregame should last and to display a countdown on player's screens.
+The pregame plugin provides a way to customise how long the pregame should last and to display a countdown on player's screens. Note that this overrides the "game will start when both teams have a commander" feature added in 238, so the pregame will be a fixed time with this plugin enabled.
 
 ** Config
 The default config looks something like this:
