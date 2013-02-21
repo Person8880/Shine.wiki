@@ -1,4 +1,9 @@
 ## Workshop addon changelog
+### Revision 38
+- Fixed a potential bug where clients would not receive the active plugins list from the server and thus never be able to open the vote menu. Clients with an empty plugins table now request the list when attempting to open the menu.
+- Potentially improved the reliability of the MotD.
+- Some other small fixes.
+
 ### Revision 37
 - Fixed a bug from revision 36 where next map votes were being treated as RTV votes when processing the vote results.
 
