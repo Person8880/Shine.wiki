@@ -3,7 +3,7 @@
 Apologies for releasing three updates in fairly quick succession, there won't be any more today.
 - Fixed pregame allowing the game to start with empty team(s).
 - Added the option to cancel the pregame timer if a commander leaves the chair.
-- Improved the message for the default mode of the pregame plugin. It now says, for example, "Marines have a commander. Aliens have <time> to choose a commander."
+- Improved the message for the default mode of the pregame plugin. It now says, for example, "Marines have a commander. Aliens have (your time here) to choose a commander."
 
 ### Revision 39/40
 - Overhauled the pregame plugin. There is now a second mode available, which is now the default. In this mode, you have the standard NS2 pregame time waiting for 2 commanders until a set time has passed. Once that time has passed, the game will start when 1 team has a commander, rather than needing both. If it gets 2 commanders before this time, it will start a countdown and then start the game. See the wiki page for this plugin for the config settings: https://github.com/Person8880/Shine/wiki/Pregame
