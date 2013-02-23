@@ -24,5 +24,11 @@ The file should be called "PreGame.json" and should be placed in the directory d
 |------+-----------|
 |RequireComs|Set it to 0 to get the first mode described above. 1 is the second mode, 2 is the third mode.|
 |ShowCountdown|Determines whether to display a countdown on player's screens for when the round will start.|
-|PreGameTime|Determines how long in seconds the pregame should last. When "RequireComs" is 0, the pregame lasts exactly this long. When "RequireComs" is set to 1, this is how long the pregame will last once one team has a commander. When "RequireComs" is set to 2, this is how long to wait before dropping the starting requirement to 1 commander. |
+|PreGameTime|Determines how long in seconds the pregame should last. 
+
+When "RequireComs" is 0, the pregame lasts exactly this long. 
+
+When "RequireComs" is set to 1, this is how long the pregame will last once one team has a commander. 
+
+When "RequireComs" is set to 2, this is how long to wait before dropping the starting requirement to 1 commander. |
 |CountdownTime|If you are using the plugin with "RequireComs" set to 1 or 2, then once two commanders are present, the game will start after this amount of time.|
