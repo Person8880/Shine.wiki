@@ -1,5 +1,8 @@
 ** Overview
-The pregame plugin provides a way to customise how long the pregame should last and to display a countdown on player's screens. Note that this overrides the "game will start when both teams have a commander" feature added in 238, so the pregame will be a fixed time with this plugin enabled.
+The pregame plugin provides a way to customise the pregame time. It offers two modes:
+
+1. The old mode where you set a fixed pregame length and once that time is up, the game starts. This does not require any commanders to start the game.
+2. A new mode, a mid point between the default NS2 mode where you must have 2 commanders, and the old time limited pregame. In this mode, you set a timeout. If the pregame reaches this timeout with 1 team having a commander and the other not, the game is started. If both teams do not have a commander still, it will still wait until at least 1 team has a commander. If both teams have a commander before the timeout, the game can be given a fixed countdown time after which it starts.
 
 ** Config
 The default config looks something like this:
@@ -7,11 +10,17 @@ The default config looks something like this:
 #+BEGIN_EXAMPLE
 {
     "ShowCountdown": true,
-    "PreGameTime": 45
+    "PreGameTime": 45,
+    "CountdownTime": 15,
+    "RequireComs": 1,
   }
 #+END_EXAMPLE
 
 The file should be called "PreGame.json" and should be placed in the directory defined as your plugin config directory (default is config://shine/plugins).
 
-- "ShowCountdown" determines whether to display a countdown on player's screens for when the round will start.
-- "PreGameTime" determines how long in seconds the pregame should last.
+|Option|Description|
+|------+-----------|
+|RequireComs|If set to 0, no commanders are needed to start the game, only a fixed amount of time needs to pass. If set to 1, then after your set time, the commander requirement is dropped to just 1 commander to start the game.|
+|ShowCountdown|Determines whether to display a countdown on player's screens for when the round will start.|
+|PreGameTime|Determines how long in seconds the pregame should last. When "RequireComs" is 0, the pregame lasts exactly this long. Otherwise, this is how long before the commander requirement is dropped to 1 commander.|
+|CountdownTime|If you are using the plugin with "RequireComs" set to 1, then once two commanders are present, the game will start after this amount of time.|
