@@ -8,7 +8,8 @@ The default config file should look something like this:
 {
     "VoteDelay": 10,
     "MinPlayers": 6,
-    "PercentNeeded": 0.75
+    "PercentNeeded": 0.75,
+    "VoteTimeout": 120,
   }
 #+END_EXAMPLE
 
@@ -19,6 +20,7 @@ The file should be called “VoteSurrender.json” and should be placed in the d
 |VoteDelay|Determines how long after a round start (in minutes) players must wait before being able to start a surrender vote.|
 |MinPlayers|Determines how many players must be on a team in order for a player to start a surrender vote.|
 |PercentNeeded|Determines the percentage of players on a team needing to vote to surrender for it to pass.|
+|VoteTimeout|After this many seconds with no votes, the vote count is reset to 0 if it never passed.|
 
 ** Commands
 |Command|Chat Command|Arguments|Description|
