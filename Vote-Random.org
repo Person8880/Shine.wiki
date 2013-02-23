@@ -12,7 +12,8 @@ The default config file should look like this:
     "Duration": 15,
     "MinPlayers": 10,
     "PercentNeeded": 0.75,
-    "InstantForce": true
+    "InstantForce": true,
+    "VoteTimeout": 60,
   }
 #+END_EXAMPLE
 
@@ -25,6 +26,7 @@ The file should be called “VoteRandom.json” and should be placed in the dire
 |MinPlayers|Minimum number of players needed on the server for random vote to be enabled.|
 |PercentNeeded|Percentage of players needing to vote for random teams for it to pass.|
 |InstantForce|For time based random forcing, this will instantly shuffle the teams when a vote for random teams passes.|
+|VoteTimeout|After this long with no votes, the vote count is reset to 0 if it never passed.|
 
 ** Commands
 |Command|Chat Command|Arguments|Description|
