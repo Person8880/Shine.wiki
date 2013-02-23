@@ -1,6 +1,6 @@
 ## Workshop addon changelog
 ### Revision 39
-- Rehauled the pregame plugin. There is now a second mode available, which is now the default. In this mode, you have the standard NS2 pregame time waiting for 2 commanders until a set time has passed. Once that time has passed, the game will start when 1 team has a commander, rather than needing both. If it gets 2 commanders before this time, it will start a countdown and then start the game. See the wiki page for this plugin for the config settings: https://github.com/Person8880/Shine/wiki/Pregame
+- Overhauled the pregame plugin. There is now a second mode available, which is now the default. In this mode, you have the standard NS2 pregame time waiting for 2 commanders until a set time has passed. Once that time has passed, the game will start when 1 team has a commander, rather than needing both. If it gets 2 commanders before this time, it will start a countdown and then start the game. See the wiki page for this plugin for the config settings: https://github.com/Person8880/Shine/wiki/Pregame
 - Added timeouts to the random, surrender and scramble votes. Set the "VoteTimeout" config option in each of these plugins to set a time out for the vote. If the set amount of seconds have passed since the last person voted, the vote count is reset to 0.
 - Added a few more networking reliability tweaks.
 - Clients now check for the vote menu bind every time they receive vote data from the server so the bounded button is correctly detected and shown if it was bound after the map start.
