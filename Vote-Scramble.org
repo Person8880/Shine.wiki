@@ -13,7 +13,8 @@ The default config file should look something like this:
     "IgnoreCommanders": true,
     "ScrambleType": 2,
     "VoteDelay": 5,
-    "PercentNeeded": 0.75
+    "PercentNeeded": 0.75,
+    "VoteTimeout": 120,
   }
 #+END_EXAMPLE
 
@@ -28,6 +29,7 @@ The file should be called “VoteScramble.json” and should be placed in the di
 |ScrambleType|Sets the type of the scramble. Currently there are 2 options, 1 will scramble at random with no method. 2 will scramble based on player score.|
 |PercentNeeded|Percentage of the server population needed for a vote to succeed.|
 |VoteDelay|Time in minutes after a successful vote before a new scramble vote is allowed.|
+|VoteTimeout|After this many seconds with no votes, the vote count is reset to 0 if it never passed.|
 
 ** Commands
 |Command|Chat Command|Arguments|Description|
