@@ -6,7 +6,7 @@ Apologies for releasing three updates in fairly quick succession, there won't be
 - Improved the message for the default mode of the pregame plugin. It now says, for example, "Marines have a commander. Aliens have (your time here) to choose a commander."
 
 ### Revision 39/40
-- Overhauled the pregame plugin. There is now a second mode available, which is now the default. In this mode, you have the standard NS2 pregame time waiting for 2 commanders until a set time has passed. Once that time has passed, the game will start when 1 team has a commander, rather than needing both. If it gets 2 commanders before this time, it will start a countdown and then start the game. See the wiki page for this plugin for the config settings: https://github.com/Person8880/Shine/wiki/Pregame
+- Overhauled the pregame plugin. There is now a second mode available. In this mode, you have the standard NS2 pregame time waiting for 2 commanders until a set time has passed. Once that time has passed, the game will start when 1 team has a commander, rather than needing both. If it gets 2 commanders before this time, it will start a countdown and then start the game. See the wiki page for this plugin for the config settings: https://github.com/Person8880/Shine/wiki/Pregame
 - Added a third mode to the pregame plugin. Slightly closer to the default NS2 mode, this one starts the timer once one team has a commander rather than straight away.
 - Added timeouts to the random, surrender and scramble votes. Set the "VoteTimeout" config option in each of these plugins to set a time out for the vote. If the set amount of seconds have passed since the last person voted, the vote count is reset to 0.
 - Added a few more networking reliability tweaks.
