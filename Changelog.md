@@ -1,4 +1,9 @@
 ## Workshop addon changelog
+### Revision 43 - 07/03/2013
+- Fixed vote random not applying when set to immediately force random teams since build 241.
+- Fixed commanders losing their mouse when closing the MotD window if they opened it.
+- Added a gag command, sh_gag. Mutes a player's text chat for either the given duration or the rest of the round.
+
 ### Revision 42 - 24/02/2013
 - Fixed timer issues in the pregame plugin which allowed the 1 commander timer to be reset if a commander dropped out when the game was starting with 2.
 - Pre-emptively fixed an issue where the game would start with no warning when the 2 commander timer was cancelled but the 1 commander timer had finished in the meantime.
