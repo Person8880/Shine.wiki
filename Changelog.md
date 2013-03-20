@@ -1,7 +1,7 @@
 ## Workshop addon changelog
 ### Revision 44 - 20/03/2013
 - Fixed screen text network messages not always being sent to clients. (Fixes messages from the pregame plugin not always showing).
-- Fixed the pregame and voterandom plugins not resetting player's scores when starting or restarting a round.
+- Fixed the pregame and voterandom plugins not resetting player's scores when starting or restarting a round (from build 242).
 - Fixed a script error in the commander logout hook where the old function's return value was not being returned.
 - Added a server tag, "shine", which is automatically applied. You can disable it if you really want by setting "AddTag": false in the main config.
 - Restructured the core folder's layout.
