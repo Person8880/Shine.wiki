@@ -1,0 +1,10 @@
+** Combat
+Due to some strange happenings with mod load order, Shine does not get loaded properly when Combat mod is also loaded. In order to fix this, I've had to be a little hacky.
+
+Shine loads correctly and as far as I can tell, doesn't break anything with Combat or vice versa. If you encounter any problems, let me know.
+
+** NS2 Stats
+No conflicts that I am aware of.
+
+** Marine vs Marine
+Not currently working, the Marine vs Marine mod is not compatible with any other mods. Once it's been rewritten to use hooks, I will endeavour to make Shine compatible with it (including team names being blue and orange instead of alien and marine, etc.)
