@@ -23,7 +23,7 @@ For information on configuring Shine and its plugins, see the links below.
 * [Plugin configs](https://github.com/Person8880/Shine/wiki/Plugin-configs)
 * [Configuring users](https://github.com/Person8880/Shine/wiki/Configuring-Users)
 * [Command syntax](https://github.com/Person8880/Shine/wiki/Command-syntax)
-* [Using Shine with the Combat mod](https://github.com/Person8880/Shine/wiki/Using-Shine-with-the-Combat-mod)
+* [Using Shine with other mods](https://github.com/Person8880/Shine/wiki/Using-Shine-with-other-mods)
 
 ## Plugin information
 These are all the plugins that are shipped with Shine.
