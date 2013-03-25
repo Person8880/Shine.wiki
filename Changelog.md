@@ -1,4 +1,7 @@
 ## Workshop addon changelog
+### Revision 45 - 25/03/2013
+- Vote menu will now attempt to bind M, then N and finally C before giving up. This is because UWE silently changed the default map button to M, which was the vote button I used.
+
 ### Revision 44 - 20/03/2013
 - Fixed screen text network messages not always being sent to clients. (Fixes messages from the pregame plugin not always showing).
 - Fixed the pregame and voterandom plugins not resetting player's scores when starting or restarting a round (from build 242).
