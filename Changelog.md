@@ -1,4 +1,7 @@
 ## Workshop addon changelog
+### Revision 46 - 30/03/2013
+- Changed the way the MotD is sent to clients. Instead of a fixed delay, clients tell the server when they first press a key and then the server sends them the MotD. This should hopefully fix it not showing in some cases.
+
 ### Revision 45 - 25/03/2013
 - Vote menu will now attempt to bind M, then N and finally C before giving up. This is because UWE silently changed the default map button to M, which was the vote button I used.
 
