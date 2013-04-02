@@ -1,4 +1,7 @@
 ## Workshop addon changelog
+### Revision 47 - 02/04/2013
+- Fixed a script error with screen text.
+
 ### Revision 46 - 30/03/2013
 - Changed the way the MotD is sent to clients. Instead of a fixed delay, clients tell the server when they first press a key and then the server sends them the MotD. This should hopefully fix it not showing in some cases.
 
