@@ -1,4 +1,7 @@
 ## Workshop addon changelog
+### Revision 48 - 06/04/2013
+- Small update for build 244. There may be more to come.
+
 ### Revision 47 - 02/04/2013
 - Fixed a script error with screen text.
 
