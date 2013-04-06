@@ -1,4 +1,7 @@
 ## Workshop addon changelog
+### Revision 49 - 06/04/2013
+- Reworked the sh_status command. Should now be more readable and displays the classic Steam ID (STEAM_0:X:YYYYYYYY) alongside the NS2 one.
+
 ### Revision 48 - 06/04/2013
 - Small update for build 244. There may be more to come.
 
