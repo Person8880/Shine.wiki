@@ -1,7 +1,7 @@
 ## Workshop addon changelog
 ### Revision 50 - 11/04/2013
 - RTV votes that extended the map would overwrite the current cycle time left and leave only the extension time left, rather than extending the cycle time. They now extend the cycle time properly.
-- RTV votes that finished early would not remove the vote option from the vote menu until their full time was up.
+- RTV votes that finish early now remove the vote option from the vote menu rather than leaving it until the full time passes.
 - Next map votes taken part way through a map would also replace the remaining cycle time with the extension time, they now extend the remaining cycle time properly.
 
 ### Revision 49 - 06/04/2013
