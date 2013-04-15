@@ -1,4 +1,10 @@
 ## Workshop addon changelog
+### Revision 51 - 15/04/2013
+- You can now target players by the classic Steam ID (STEAM_0:X:YYYYYYY).
+- Added time remaining on the current map to the next map vote display.
+- Added a new config option to the mapvote plugin, "ForceChange". This determines the time in seconds left of the map when a game ends that should force a map change. The default is 60, so if a round ends with 1 minute left, the map will change instead of continuing.
+- Logging is now periodic instead of instant. Every 5 minutes, on round end and on map change the log file will be saved.
+
 ### Revision 50 - 11/04/2013
 - RTV votes that extended the map would overwrite the current cycle time left and leave only the extension time left, rather than extending the cycle time. They now extend the cycle time properly.
 - RTV votes that finish early now remove the vote option from the vote menu rather than leaving it until the full time passes.
