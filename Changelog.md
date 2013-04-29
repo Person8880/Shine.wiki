@@ -1,4 +1,9 @@
 ## Workshop addon changelog
+### Revision 52 - 29/04/2013
+- Changed vote surrender's behaviour. It now uses the game's built in concede vote, but overrides its settings with the ones in its config. When a player uses the concede button, vote surrender's vote will be triggered instead.
+- Added the 'readyroom' plugin. This plugin allows you to set a maximum time a player can spend in the ready room whilst a game is in progress before they are forced onto a random team. It can also disable the spectator mode.
+- See here for further information on the ready room plugin: https://github.com/Person8880/Shine/wiki/Ready-Room
+
 ### Revision 51 - 15/04/2013
 - You can now target players by the classic Steam ID (STEAM_0:X:YYYYYYY).
 - Added time remaining on the current map to the next map vote display.
