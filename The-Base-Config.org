@@ -20,6 +20,7 @@ The base config file will be stored in *config://shine/BaseConfig.json* or *conf
       "voterandom": false,
       "badges": false,
       "pregame": false,
+      "readyroom": false,
     },
     "EnableLogging": true,
     "LogDir": "config://shine\\logs\\",
