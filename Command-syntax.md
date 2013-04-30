@@ -1,4 +1,7 @@
 One of Shine's design goals is to be easy to use. Thus I've created an easy to use targeting system that lets you fine tune exactly who you want to target.
+
+Player names are always completed, you do not need to type the full name.
+
 ## Targeting yourself
 If you have a strange name or part (or all) of it is shared with another player, it can often be annoying to try and apply a command to yourself without applying it to them instead. Shine allows you to target yourself with ^.
 
