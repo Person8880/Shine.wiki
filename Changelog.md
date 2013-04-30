@@ -1,4 +1,8 @@
 ## Workshop addon changelog
+### Revision 53 - 30/04/2013
+- (Hopefully) Fixed vote concede not always being overriden. A failed surrender vote would pass through to the defualt concede vote.
+- Disabled spectator mode will now move the player onto a random team instead of just telling them to join one.
+
 ### Revision 52 - 29/04/2013
 - Changed vote surrender's behaviour. It now uses the game's built in concede vote, but overrides its settings with the ones in its config. When a player uses the concede button, vote surrender's vote will be triggered instead.
 - Added the 'readyroom' plugin. This plugin allows you to set a maximum time a player can spend in the ready room whilst a game is in progress before they are forced onto a random team. It can also disable the spectator mode.
