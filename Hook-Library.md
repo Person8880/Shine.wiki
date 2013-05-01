@@ -36,7 +36,7 @@ Registers a function under the given unique ID to the given hook. This function 
         Print( "Client with NS2ID %s connected.", Client:GetUserId() )
     end )
 
-### Shine.Hook.Remove
+## Shine.Hook.Remove
 
     Shine.Hook.Remove( string HookName, string UniqueID )
 
