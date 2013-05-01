@@ -9,6 +9,8 @@ To add a ban for a player that's not in your server, you can either use the inga
 #+BEGIN_EXAMPLE
 {
     "DefaultBanTime": 60,
+    "GetBansFromWeb": false,
+    "BansURL": "",
     "Banned": {
       "123456": {
         "UnbanTime": 1357055089,
@@ -29,6 +31,12 @@ To add a ban for a player that's not in your server, you can either use the inga
 #+END_EXAMPLE
 
 If you place bans in the "Banned" table in the same way as "123456" is, you can add bans without touching the game console. Note that the important parts are "UnbanTime" and "Duration". The rest of it is just extra information for you to see what the ban was for and who did it.
+
+|Option|Description|
+|------+-----------|
+|DefaultBanTime|Time in minutes to ban by default if you do not give a time.|
+|GetBansFromWeb|If set to true, the ban list will be loaded from the URL given in BansURL.|
+|BansURL|URL to get ban data from is GetBansFromWeb is set to true.|
 
 ** Commands
 |Command|Chat Command|Arguments|Description|
