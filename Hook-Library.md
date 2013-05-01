@@ -26,7 +26,7 @@ The hook library provides a more advanced hooking mechanism for NS2's event hook
     
 ## Shine.Hook.Add
 
-    Shine.Hook.Add( string HookName, string UniqueID, function HookFunction [, int Priority )
+    Shine.Hook.Add( string HookName, string UniqueID, function HookFunction [, int Priority ] )
 
 Registers a function under the given unique ID to the given hook. This function will be run when this hook is called and passed any arguments that were passed to Call. Priority is an optional value between -20 and 20. The hook with the lowest priority is run first.
 
