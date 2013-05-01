@@ -1,4 +1,7 @@
 ## Workshop addon changelog
+### Revision 55 - 01/05/2013
+- Fixed stupid error causing sh_status to fail.
+
 ### Revision 54 - 01/05/2013
 - Bans plugin can now read bans data from a URL.
 - Bans plugin will intercept calls from the web interface and use Shine's ban data.
