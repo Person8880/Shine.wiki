@@ -49,3 +49,5 @@ These are all the plugins that are shipped with Shine.
 If you want to create plugins for Shine, see these pages.
 * [Creating console commands](https://github.com/Person8880/Shine/wiki/Console-command-system)
 * [Creating a plugin](https://github.com/Person8880/Shine/wiki/Developing-a-Shine-plugin)
+### Libraries
+* [Timer Library](https://github.com/Person8880/Shine/wiki/Timer-Library)
