@@ -5,7 +5,7 @@ If you have a bans file from the *default NS2* bans system or from *DAK*, *Shine
 
 Web bans files can either be the default *NS2 BannedPlayers.json* format or the *Shine bans plugin config* format (note that bans must be in the "Banned" sub-table for the Shine format, so it's recommended to just copy the bans config file to your website if you use the Shine format).
 
-** Adding bans for players not currently playing
+** Config
 To add a ban for a player that's not in your server, you can either use the ingame command *sh_banid*, or add it to the file manually. A typical ban config file will look like this:
 
 #+BEGIN_EXAMPLE
@@ -33,6 +33,8 @@ To add a ban for a player that's not in your server, you can either use the inga
 #+END_EXAMPLE
 
 If you place bans in the "Banned" table in the same way as "123456" is, you can add bans without touching the game console. Note that the important parts are "UnbanTime" and "Duration". The rest of it is just extra information for you to see what the ban was for and who did it.
+
+If you are loading bans from the web, you can use the default NS2 format to add bans or the format above.
 
 |Option|Description|
 |------+-----------|
