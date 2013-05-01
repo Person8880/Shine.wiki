@@ -1,0 +1,62 @@
+## Overview
+The hook library provides a more advanced hooking mechanism for NS2's event hooks and for other parts of the game.
+
+## Available hooks:
+
+    CanPlayerHearPlayer( Gamerules, Listener, Speaker ) --Return true to allow, false to deny.
+    CastVoteByPlayer( Gamerules, VoteID, Player ) --Return a value to stop the vote.
+    CheckGameStart( Gamerules )
+    ClientConnect( Client )
+    ClientDisconnect( Client )
+    CommLoginPlayer( Building, Player )
+    CommLogout( Building )
+    EndGame( Gamerules, WinningTeam )
+    JoinTeam( Gamerules, Player, NewTeam, Force ) --Return a team number to alter the new team, return false to halt.
+    MapChange()
+    OnBuildingRecycled( Building, ID )
+    OnConstructInit( Building )
+    OnEntityKilled( Gamerules, TargetEntity, Attacker, Inflictor, Point, Direction )
+    OnRecycle( Building, ID )
+    PlayerNameChange( Player, NewName, OldName )
+    PlayerSay( Client, MessageTable ) --Return a string to change the message contents.
+    SetGameState( Gamerules, NewState, OldState )
+    ShouldCycleMap()
+    Think( DeltaTime )
+    UpdatePregame( Gamerules, TimePassed ) --Return a value to override the default function.
+    
+## Shine.Hook.Add
+
+    Shine.Hook.Add( string HookName, string UniqueID, function HookFunction [, int Priority )
+
+Registers a function under the given unique ID to the given hook. This function will be run when this hook is called and passed any arguments that were passed to Call. Priority is an optional value between -20 and 20. The hook with the lowest priority is run first.
+
+### Example:
+
+    Shine.Hook.Add( "ClientConnect", "PrintConnection", function( Client )
+        Print( "Client with NS2ID %s connected.", Client:GetUserId() )
+    end )
+
+### Shine.Hook.Remove
+
+    Shine.Hook.Remove( string HookName, string UniqueID )
+
+Removes the hook with the given unique ID that is registered to the given hook.
+
+### Example:
+
+    Shine.Hook.Remove( "ClientConnect", "PrintConnection" )
+
+## Shine.Hook.Call
+
+    Shine.Hook.Call( string HookName, ... )
+
+Calls the given hook name, running any registered functions and passing them all arguments contained in the vararg (...).
+
+### Example:
+
+    Shine.Hook.Call( "CustomHook", Shared.GetTime() )
+
+
+    
+    
+    
