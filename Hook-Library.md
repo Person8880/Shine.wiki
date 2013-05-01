@@ -15,6 +15,7 @@ The hook library provides a more advanced hooking mechanism for NS2's event hook
     MapChange()
     OnBuildingRecycled( Building, ID )
     OnConstructInit( Building )
+    OnCycleMap() --Return a value to stop the map cycling.
     OnEntityKilled( Gamerules, TargetEntity, Attacker, Inflictor, Point, Direction )
     OnRecycle( Building, ID )
     PlayerNameChange( Player, NewName, OldName )
