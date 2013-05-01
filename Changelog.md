@@ -1,4 +1,9 @@
 ## Workshop addon changelog
+### Revision 56 - 01/05/2013
+- Fixed major bug in the hook system that caused hooks sorting to become corrupt and thus certain key hooks (timers) were never running.
+
+Apologies for two quick updates, but this was extremely important to fix as soon as possible.
+
 ### Revision 55 - 01/05/2013
 - Fixed stupid error causing sh_status to fail.
 
