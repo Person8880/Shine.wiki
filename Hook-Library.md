@@ -4,25 +4,45 @@ The hook library provides a more advanced hooking mechanism for NS2's event hook
 ## Available hooks:
 
     CanPlayerHearPlayer( Gamerules, Listener, Speaker ) --Return true to allow, false to deny.
+
     CastVoteByPlayer( Gamerules, VoteID, Player ) --Return a value to stop the vote.
+
     CheckGameStart( Gamerules )
+
     ClientConnect( Client )
+
     ClientDisconnect( Client )
+
     CommLoginPlayer( Building, Player )
+
     CommLogout( Building )
+
     EndGame( Gamerules, WinningTeam )
+
     JoinTeam( Gamerules, Player, NewTeam, Force ) --Return a team number to alter the new team, return false to halt.
+
     MapChange()
+
     OnBuildingRecycled( Building, ID )
+
     OnConstructInit( Building )
+
     OnCycleMap() --Return a value to stop the map cycling, called when the map cycle system tries to change map.
+
     OnEntityKilled( Gamerules, TargetEntity, Attacker, Inflictor, Point, Direction )
+
     OnRecycle( Building, ID )
+
     PlayerNameChange( Player, NewName, OldName )
+
     PlayerSay( Client, MessageTable ) --Return a string to change the message contents.
+
     SetGameState( Gamerules, NewState, OldState )
+
     ShouldCycleMap() --Return false to stop the map cycling, called when the map cycle system wants to know if it can cycle the map.
+
     Think( DeltaTime )
+
     UpdatePregame( Gamerules, TimePassed ) --Return a value to override the default function.
     
 ## Shine.Hook.Add
