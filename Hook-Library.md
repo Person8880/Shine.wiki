@@ -20,7 +20,7 @@ The hook library provides a more advanced hooking mechanism for NS2's event hook
     PlayerNameChange( Player, NewName, OldName )
     PlayerSay( Client, MessageTable ) --Return a string to change the message contents.
     SetGameState( Gamerules, NewState, OldState )
-    ShouldCycleMap()
+    ShouldCycleMap() --Return false to stop the map cycling.
     Think( DeltaTime )
     UpdatePregame( Gamerules, TimePassed ) --Return a value to override the default function.
     
