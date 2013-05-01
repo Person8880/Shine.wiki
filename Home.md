@@ -51,4 +51,5 @@ If you want to create plugins for Shine, see these pages.
 * [Creating a plugin](https://github.com/Person8880/Shine/wiki/Developing-a-Shine-plugin)
 
 ### Libraries
+* [Hook Library](https://github.com/Person8880/Shine/wiki/Hook-Library)
 * [Timer Library](https://github.com/Person8880/Shine/wiki/Timer-Library)
