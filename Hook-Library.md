@@ -1,5 +1,5 @@
 ## Overview
-The hook library provides a more advanced hooking mechanism for NS2's event hooks and for other parts of the game.
+The hook library provides a more advanced hooking mechanism for NS2's event hooks and for other parts of the game. Note that plugins can hook by adding the hook name as a method in their table, they do not need to use Shine.Hook directly.
 
 ## Available hooks:
 
