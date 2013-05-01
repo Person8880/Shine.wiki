@@ -3,7 +3,7 @@ The bans plugin provides an alternative to the default banning system. Bans are 
 
 If you have a bans file from the *default NS2* bans system or from *DAK*, *Shine will automatically convert it* on first run, just place it as *Bans.json* in the plugin config directory.
 
-Web bans files can either be the default *NS2 BannedPlayers.json* format or the *Shine bans plugin config* format (note that bans must be in the* "Banned" sub-table*, so it's recommended to just copy the bans config file to your website if you use this format).
+Web bans files can either be the default *NS2 BannedPlayers.json* format or the *Shine bans plugin config* format (note that bans must be in the "Banned" sub-table, so it's recommended to just copy the bans config file to your website if you use this format).
 
 ** Adding bans for players not currently playing
 To add a ban for a player that's not in your server, you can either use the ingame command *sh_banid*, or add it to the file manually. A typical ban config file will look like this:
