@@ -1,4 +1,9 @@
 ## Workshop addon changelog
+### Revision 54 - 01/05/2013
+- Bans plugin can now read bans data from a URL.
+- Bans plugin will intercept calls from the web interface and use Shine's ban data.
+- Server switch plugin now supports passwords.
+
 ### Revision 53 - 30/04/2013
 - (Hopefully) Fixed vote concede not always being overriden. A failed surrender vote would pass through to the defualt concede vote.
 - Disabled spectator mode will now move the player onto a random team instead of just telling them to join one.
