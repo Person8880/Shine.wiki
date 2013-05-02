@@ -1,7 +1,7 @@
 ## Overview
 The player library provides functions for getting tables of players, or certain specific players.
 
-## Shine.GetAllClients()
+## Shine.GetAllClients
 
     Shine.GetAllClients()
 
