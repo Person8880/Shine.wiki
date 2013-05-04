@@ -1,4 +1,7 @@
 ## Workshop addon changelog
+### Revision 58 - 04/05/2013
+- AFK kicker is a bit smarter now. It shouldn't false positive on spectating players that are still looking around (such as an egg locked alien).
+
 ### Revision 57 - 02/05/2013
 - Fixed another stupid error causing sh_status to throw a script error.
 
