@@ -1,6 +1,7 @@
 ## Workshop addon changelog
-### Revision 58 - 04/05/2013
+### Revision 58/59 - 04/05/2013
 - AFK kicker is a bit smarter now. It shouldn't false positive on spectating players that are still looking around (such as an egg locked alien).
+- Fixed concede vote showing for all players when it should be just for one team.
 
 ### Revision 57 - 02/05/2013
 - Fixed another stupid error causing sh_status to throw a script error.
