@@ -24,7 +24,11 @@ The default config looks something like this:
       "ns2_tram": true,
       "ns2_veil": true,
       "ns2_refinery": true,
-      "ns2_docking": true
+      "ns2_docking": true,
+      "ns2_descent": true
+    },
+    "ForcedMaps": {
+      "ns2_descent": true
     },
     "AllowExtend": true,
     "ExtendTime": 15,
@@ -55,6 +59,7 @@ The file should be called "MapVote.json" and should be placed in the directory d
 |------+-----------|
 |GetMapsFromMapCycle|If true, then the votemaps are taken from the map cycle list directly.|
 |Maps|If GetMapsFromMapCycle is false, then this is the list of maps that can be voted for.|
+|ForcedMaps|These maps will always be an option in a map vote.|
 |EnableNextMapVote|Decides whether to hold a vote for the next map.|
 |NextMapVote|The percentage of the way through the current map the next map vote should be held. For example, the default value of 0.5 with a 30 minute map time would display the vote after 15 minutes.|
 |MinPlayers|Minimum number of players needed on the server before map change voting is enabled.|
