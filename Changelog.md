@@ -1,4 +1,9 @@
 ## Workshop addon changelog
+### Revision 60 - 05/05/2013
+- Further tweaks to the AFK kick plugin to hopefully remove false positives.
+- Added a new base config option, "TimeOffset". This allows you to change the logging time zone.
+- Added a new config option to the map vote plugin, "ForcedMaps". This should be a list, with the same format as the "Maps" option, of maps you wish to always be an option in map votes.
+
 ### Revision 58/59 - 04/05/2013
 - AFK kicker is a bit smarter now. It shouldn't false positive on spectating players that are still looking around (such as an egg locked alien).
 - Fixed concede vote showing for all players when it should be just for one team.
