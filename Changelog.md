@@ -1,5 +1,6 @@
 ## Workshop addon changelog
 ### Revision 61 - 06/05/2013
+Map vote plugin improvements:
 - Added the ability to queue the next map vote for the end of the map when the last round has finished. Set the config option "NextMapVote" to 1 to enable this.
 - You can now disable RTV votes by setting "EnableRTV" to false.
 - Added !nextmap command to show what the currently set next map is.
