@@ -1,4 +1,7 @@
 ## Workshop addon changelog
+### Revision 62 - 06/05/2013
+- Fixed votes triggering at the end of every round when setting the next map vote to trigger at the end of the map.
+
 ### Revision 61 - 06/05/2013
 Map vote plugin improvements:
 - Added the ability to queue the next map vote for the end of the map when the last round has finished. Set the config option "NextMapVote" to 1 to enable this.
