@@ -1,5 +1,5 @@
 ** Overview
-The vote surrender plugin allows a team to vote to surrender the game.
+The vote surrender plugin allows for customising the concede vote with extra options.
 
 ** Config
 The default config file should look something like this:
