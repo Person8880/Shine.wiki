@@ -28,6 +28,7 @@ The base commands plugin provides quite a few generic and useful commands and sh
 |sh_say|!say|<message>|Says the given message to all players from the name given in the config value ChatName.|
 |sh_teamsay|!teamsay|<team> <message>|Says the given message to all players on the given team from the name given in the config value ChatName.|
 |sh_pm|!pm|<player> <message>|Sends a private message to the given player from the name given in the config value ChatName.|
+|sh_csay|!csay|<message>|Displays a message in the top centre of every player's screen.|
 |sh_gag|!gag|<player> <duration>|Silences text chat from the given player for the given duration in seconds. If you don't specify a duration, it will last until map change or ungag.|
 |sh_ungag|!ungag|<player>|Allows the given player to use text chat again if they were gagged.|
 
