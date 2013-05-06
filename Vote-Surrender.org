@@ -1,5 +1,7 @@
 ** Overview
-The vote surrender plugin allows for customising the concede vote with extra options.
+The vote surrender plugin allows for customising the concede vote with extra options. 
+
+This plugin makes use of the built in concede vote, it does not create a separate vote. Therefore, anyone using the NS2 X menu to concede will have their vote go through this plugin instead.
 
 ** Config
 The default config file should look something like this:
