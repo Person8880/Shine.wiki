@@ -63,7 +63,7 @@ The file should be called "MapVote.json" and should be placed in the directory d
 |ForcedMaps|These maps will always be an option in a map vote.|
 |EnableNextMapVote|Decides whether to hold a vote for the next map.|
 |EnableRTV|Decides whether to allow players to 'rock the vote' (vote to change the map at any time).|
-|NextMapVote|The percentage of the way through the current map the next map vote should be held. For example, the default value of 0.5 with a 30 minute map time would display the vote after 15 minutes. *If you set this to 1, it will hold the next map vote at the end of the map rather than after a fixed time.*|
+|NextMapVote|The percentage of the way through the current map the next map vote should be held. For example, the default value of 0.5 with a 30 minute map time would display the vote after 15 minutes. If you set this to 1, it will hold the next map vote at the end of the map rather than after a fixed time.|
 |MinPlayers|Minimum number of players needed on the server before map change voting is enabled.|
 |PercentToStart|Percentage of the server population needing to vote for a map change vote before one begins. The default value of 0.6 means 60%.|
 |PercentToFinish|RTV votes will end early if this percentage of players have voted. The default value is 80%.|
