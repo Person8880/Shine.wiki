@@ -1,4 +1,7 @@
 ## Workshop addon changelog
+### Revision 63 - 08/05/2013
+- Fixed NS2Stats end of round stats text overlapping the map vote text. (I moved their text down, I'm sure they won't mind.)
+
 ### Revision 62 - 06/05/2013
 - Fixed votes triggering at the end of every round when setting the next map vote to trigger at the end of the map.
 
