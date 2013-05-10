@@ -1,4 +1,9 @@
 ## Workshop addon changelog
+### Revision 64 - 10/05/2013
+- Added reserved slots plugin. Currently only offers the ability to add a password to the server when it exceeds the maximum free slots. When UWE add connection control to Lua, I will add a much better method.
+- Fixed map vote plugin not always obeying the "AllowExtend" option when set to false. It will now always ensure the current map is not an option when set to false.
+- Added back the delay option to the MotD.
+
 ### Revision 63 - 08/05/2013
 - Fixed NS2Stats end of round stats text overlapping the map vote text. (I moved their text down, I'm sure they won't mind.)
 
