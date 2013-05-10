@@ -1,0 +1,19 @@
+** Overview
+The reserved slots plugin allows you to reserve a set amount of player slots for certain players. It currently will lock the server with a set password when only reserved slots remain open.
+
+** Config
+The default config will look something like this:
+
+#+BEGIN_EXAMPLE
+{
+    "Slots": 2,
+    "Password": ""
+  }
+#+END_EXAMPLE
+
+The file should be called "ReservedSlots.json" and should be placed in the directory defined as your plugin config directory (default is config://shine/plugins).
+
+|Option|Description|
+|------+-----------|
+|Slots|Determines how many slots to hold as reserved.|
+|Password|The password to set on the server when only reserved slots are free.|
