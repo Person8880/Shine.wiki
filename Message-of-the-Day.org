@@ -14,6 +14,7 @@ The default config file should look something like this:
 {
     "URL": "http://www.unknownworlds.com/ns2/",
     "Mode": 1,
+    "Delay": 5,
     "MessageText": [ "Welcome to my awesome server!", "Admins can be reached @ mywebsite.com", "Have a pleasant stay!" ],
     "Accepted": {
       "123456": true
@@ -29,6 +30,7 @@ The file should be called "MotD.json" and should be placed in the directory defi
 |URL|If Mode is set to 2, this is the URL that will be loaded as the MotD.|
 |MessageText|Contains the lines of text you wish to display to the client. This should not exceed 5 lines, otherwise some of it may be cut off.|
 |Accepted|A list of all players that have accepted the MotD. You can manually add players to it if you want.|
+|Delay|The time in seconds to wait after a player connects before showing them the MotD.|
 
 ** Commands
 |Command|Chat Command|Arguments|Description|
