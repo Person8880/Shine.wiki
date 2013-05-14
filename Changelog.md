@@ -1,4 +1,10 @@
 ## Workshop addon changelog
+### Revision 65 - 14/05/2013
+A few map vote improvements:
+- Added the option to cycle the map when the server is empty and its past the map's timelimit. Set the option "CycleOnEmpty" to true to enable this.
+- Random and RTV votes are locked when the map is going to cycle, as is team joining.
+- The end of round time left/map cycle notice text is now orange to stand out more.
+
 ### Revision 64 - 10/05/2013
 - Added reserved slots plugin. Currently only offers the ability to add a password to the server when it exceeds the maximum free slots. When UWE add connection control to Lua, I will add a much better method.
 - Fixed map vote plugin not always obeying the "AllowExtend" option when set to false. It will now always ensure the current map is not an option when set to false.
