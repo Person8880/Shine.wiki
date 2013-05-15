@@ -3,7 +3,7 @@ The ping tracker plugin allows you to track the ping of connected players and ki
 
 The "MaxJitter" setting controls the maximum average change in ping between measurements. Each time the ping is recorded, the difference from the last recorded ping is also stored. When the ping is averaged, these changes in ping are also averaged and if the average change exceeds the "MaxJitter" setting, the player is warned or kicked. 
 
-This stops people with constantly spiking ping from remaining on the server, as they are more likely to be warping around.
+This stops people with constantly spiking ping from remaining on the server, as they are more likely to be warping around, but their average ping will likely be below the "MaxPing" setting.
 
 ** Config
 The default config looks something like this:
