@@ -1,4 +1,8 @@
 ## Workshop addon changelog
+### Revision 66/67 - 15/05/2013
+- Added the "pingtracker" plugin. This plugin allows you to kick players with a consistently high ping or a consistently high ping variation.
+- Added "TrackOnRoundStart" setting to the ready room plugin. If set to false, it will move idle players from the ready room regardless of whether a round has started. The default behaviour is only moving when a round has started. 
+
 ### Revision 65 - 14/05/2013
 A few map vote improvements:
 - Added the option to cycle the map when the server is empty and its past the map's timelimit. Set the option "CycleOnEmpty" to true to enable this.
