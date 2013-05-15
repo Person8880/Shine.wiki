@@ -36,6 +36,7 @@ These are all the plugins that are shipped with Shine.
 * [Logging](https://github.com/Person8880/Shine/wiki/Logging)
 * [Map vote](https://github.com/Person8880/Shine/wiki/Map-Vote)
 * [Message of the day](https://github.com/Person8880/Shine/wiki/Message-of-the-Day)
+* [Ping Tracker](https://github.com/Person8880/Shine/wiki/Ping-Tracker)
 * [Pregame](https://github.com/Person8880/Shine/wiki/Pregame)
 * [Ready Room](https://github.com/Person8880/Shine/wiki/Ready-Room)
 * [Reserved Slots](https://github.com/Person8880/Shine/wiki/Reserved-Slots)
