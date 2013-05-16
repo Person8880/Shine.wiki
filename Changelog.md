@@ -1,4 +1,9 @@
 ## Workshop addon changelog
+### Revision 68 - 16/05/2013
+- Fixed votes retaining a vote from a disconnected player.
+- Fixed the surrender vote retaining a vote from a player that has since switched teams.
+- Fixed the surrender vote displaying an incorrect amount of votes remaining.
+
 ### Revision 66/67 - 15/05/2013
 - Added the [ping tracker plugin](https://github.com/Person8880/Shine/wiki/Ping-Tracker). This plugin allows you to kick players with a consistently high ping or a consistently high ping variation.
 - Added "TrackOnRoundStart" setting to the ready room plugin. If set to false, it will move idle players from the ready room regardless of whether a round has started. The default behaviour is only moving when a round has started. 
