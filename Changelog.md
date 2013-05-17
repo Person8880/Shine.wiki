@@ -3,6 +3,7 @@
 - Removed the vote scramble plugin. This was a failed idea.
 - The vote random plugin now has 3 possible modes to shuffle teams. The first is pure random, the second is past round's score based and the third is NS2Stats ELO ranking based. See the [vote random wiki page](https://github.com/Person8880/Shine/wiki/Vote-Random) for further information.
 - Fixed PM and goto commands not ignoring targeting permissions.
+- Fixed a script error when a client disconnects in the map vote plugin.
 
 ### Revision 69 - 17/05/2013
 - Fixed the ready room plugin checking idlers when the map is about to cycle or is waiting on the end of map vote.
