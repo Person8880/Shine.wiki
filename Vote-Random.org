@@ -36,7 +36,7 @@ The file should be called “VoteRandom.json” and should be placed in the dire
 |PercentNeeded|Percentage of players needing to vote for random teams for it to pass.|
 |InstantForce|For time based random forcing, this will instantly shuffle the teams when a vote for random teams passes.|
 |BlockTeams|Sets whether to block team changing when random teams are enabled (either for an entire round, or for the duration set).|
-|BalanceMode|Sets the method the plugin should use to balance the teams.|
+|BalanceMode|Sets the method the plugin should use to balance the teams. See the explanation above for each mode.|
 |VoteTimeout|After this many seconds with no votes, the vote count is reset to 0 if it never passed.|
 
 ** Commands
