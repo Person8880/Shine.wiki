@@ -1,4 +1,7 @@
 ## Workshop addon changelog
+### Revision 69 - 17/05/2013
+- Fixed the ready room plugin checking idlers when the map is about to cycle or is waiting on the end of map vote.
+
 ### Revision 68 - 16/05/2013
 - Fixed votes retaining a vote from a disconnected player.
 - Fixed the surrender vote retaining a vote from a player that has since switched teams.
