@@ -19,7 +19,7 @@ The default config file should look like this:
     "Duration": 15,
     "MinPlayers": 10,
     "PercentNeeded": 0.75,
-    "InstantForce": true,
+    "InstantForce": false,
     "BlockTeams": true,
     "BalanceMode": 1,
     "VoteTimeout": 60,
