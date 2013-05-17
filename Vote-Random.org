@@ -1,7 +1,14 @@
 ** Overview
-The vote random plugin offers a vote to force random teams either for a set duration or for the next round. Whilst random teams are in effect, players will be unable to switch teams and new players will be forced onto a random team.
+The vote random plugin offers a vote to force random teams either for a set duration or for the next round.
 
-If you wish to make a player immune to being forced onto a random team, give them access to *sh_randomimmune*.
+*There are three team balancing modes available.*
+1. Pure random, as before.
+
+2. Past scores based. When a round ends, all player's scores are saved. When the random vote is called later, the past round's scores are used to balance the teams. Anyone without a past score, or with a past score of 0 is randomised.
+
+3. NS2Stats ELO ranking based. This obviously requires NS2Stats to be installed. It will use the ELO ranking saved for each player from NS2Stats to place players evenly based on an average of their Alien and Marine ELO scores. Anyone without a ranking is randomised.
+
+If you wish to make a player immune to being forced onto a team, give them access to *sh_randomimmune*.
 
 ** Config
 The default config file should look like this:
@@ -13,6 +20,8 @@ The default config file should look like this:
     "MinPlayers": 10,
     "PercentNeeded": 0.75,
     "InstantForce": true,
+    "BlockTeams": true,
+    "BalanceMode": 1,
     "VoteTimeout": 60,
   }
 #+END_EXAMPLE
@@ -22,10 +31,12 @@ The file should be called “VoteRandom.json” and should be placed in the dire
 |Option|Description|
 |------+-----------|
 |RandomOnNextRound|If true, then a vote for random teams will mean that players will be forced onto random teams next round.|
-|Duration|If RandomOnNextRound is false, then a vote for random teams will last this many minutes.|
+|Duration|If RandomOnNextRound is false and BlockTeams is true, then a vote for random teams will block team changes for this many minutes.|
 |MinPlayers|Minimum number of players needed on the server for random vote to be enabled.|
 |PercentNeeded|Percentage of players needing to vote for random teams for it to pass.|
 |InstantForce|For time based random forcing, this will instantly shuffle the teams when a vote for random teams passes.|
+|BlockTeams|Sets whether to block team changing when random teams are enabled (either for an entire round, or for the duration set).|
+|BalanceMode|Sets the method the plugin should use to balance the teams.|
 |VoteTimeout|After this many seconds with no votes, the vote count is reset to 0 if it never passed.|
 
 ** Commands
