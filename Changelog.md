@@ -1,6 +1,7 @@
 ## Workshop addon changelog
 ### Revision 71 - 18/05/2013
 - Really removed the vote scramble plugin.
+
 Vote random changes:
 - Fixed a script error on disabling random teams manually.
 - Made sure the ELO vote immediately gives up and uses random teams if no NS2Stats data is available.
