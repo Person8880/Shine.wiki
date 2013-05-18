@@ -1,6 +1,10 @@
 ** Overview
 One of my design goals with Shine was to make it easy to extend. To this end, I'll document how to make a plugin with Shine.
 
+Plugins are soon going to be improved with optional client side parts and an easy networking framework. This won't change how server side plugins load, only the new shared/client plugins will be different.
+
+I also plan to make config files easier to deal with so only a default config table is required to set one up.
+
 ** Plugin loading
 Shine's plugin loading process goes like this:
 1. Load plugin's Lua file.
