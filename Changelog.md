@@ -1,11 +1,12 @@
 ## Workshop addon changelog
-### Revision 72 - 19/05/2013
+### Revision 72/73 - 19/05/2013
 - Fixed scores being reset before the round start after a random teams vote.
 - Random team votes are no longer usable in the end of map vote.
 - Added the option "IgnoreCommanders" to the random teams vote. This will exclude commanders from being team swapped if set to true (default is false).
 - Fixed the pregame plugin not allowing damage in the game start countdown with two commanders present.
 - Fixed idle users not being cleared when the end of map vote starts, causing the ready room plugin to potentially randomly assign players instantly when the vote ends.
 - Updated the badges plugin to support defining badges in the UserConfig.json file in the same way listed for the ServerAdmin.json file in the badge mod's instructions.
+- Fixed BlockTeams setting not being obeyed in the vote random plugin.
 
 ### Revision 71 - 18/05/2013
 - Really removed the vote scramble plugin.
