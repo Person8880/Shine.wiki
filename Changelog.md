@@ -1,4 +1,11 @@
 ## Workshop addon changelog
+### Revision 71 - 18/05/2013
+- Really removed the vote scramble plugin.
+Vote random changes:
+- Fixed a script error on disabling random teams manually.
+- Made sure the ELO vote immediately gives up and uses random teams if no NS2Stats data is available.
+- Fixed the text on a vote error not being specific to the type of vote.
+
 ### Revision 70 - 17/05/2013
 - Removed the vote scramble plugin. This was a failed idea.
 - The vote random plugin now has 3 possible modes to shuffle teams. The first is pure random, the second is past round's score based and the third is NS2Stats ELO ranking based. See the [vote random wiki page](https://github.com/Person8880/Shine/wiki/Vote-Random) for further information.
