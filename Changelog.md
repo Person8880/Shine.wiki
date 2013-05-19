@@ -1,4 +1,9 @@
 ## Workshop addon changelog
+### Revision 75 - 19/05/2013
+- Fixed an already cast random teams vote whose duration had not expired when the round ended shuffling teams in the end of map vote.
+- Fixed the extension time of a map being skipped if a different map was voted for as the next map before the extension time was up.
+- Fixed badges disappearing when changing player class.
+
 ### Revision 74 - 19/05/2013
 - Fixed badges plugin breaking everything with script errors.
 
