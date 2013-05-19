@@ -1,4 +1,7 @@
 ## Workshop addon changelog
+### Revision 74 - 19/05/2013
+- Fixed badges plugin breaking everything with script errors.
+
 ### Revision 72/73 - 19/05/2013
 - Fixed scores being reset before the round start after a random teams vote.
 - Random team votes are no longer usable in the end of map vote.
