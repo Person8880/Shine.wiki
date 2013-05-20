@@ -1,6 +1,6 @@
 ## Workshop addon changelog
 ### Revision 77 - 20/05/2013
-- Added "ShowGeneric" option to the welcome messages plugin. This will show generic "Name has joined the game." and "Name has left the game." messages for all connecting/leaving clients with no set welcome/leave message.
+- Added "ShowGeneric" option to the welcome messages plugin. This will show generic "Name has joined the game." and "Name has left the game." messages for all connecting/leaving clients with no set welcome/leave message. The default setting does not show these messages.
 - Fixed the base config removing plugin entries that were not in the default.
 
 ### Revision 75/76 - 19/05/2013
