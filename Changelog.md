@@ -1,4 +1,8 @@
 ## Workshop addon changelog
+### Revision 77 - 20/05/2013
+- Added "ShowGeneric" option to the welcome messages plugin. This will show generic "Name has joined the game." and "Name has left the game." messages for all connecting/leaving clients with no set welcome/leave message.
+- Fixed the base config removing plugin entries that were not in the default.
+
 ### Revision 75/76 - 19/05/2013
 - Fixed an already cast random teams vote whose duration had not expired when the round ended shuffling teams in the end of map vote.
 - Fixed the extension time of a map being skipped if a different map was voted for as the next map before the extension time was up.
