@@ -16,12 +16,16 @@ You may configure as many ranks as you like, and can either give them a list of 
 
 For information on configuring Shine and its plugins, see the links below.
 
-## General information
+## Latest changes
 * [Changelog](https://github.com/Person8880/Shine/wiki/Changelog)
-* [Advantages over DAK](https://github.com/Person8880/Shine/wiki/Advantages-over-DAK)
+
+## Setting up
 * [The base config](https://github.com/Person8880/Shine/wiki/The-Base-Config)
 * [Plugin configs](https://github.com/Person8880/Shine/wiki/Plugin-configs)
 * [Configuring users](https://github.com/Person8880/Shine/wiki/Configuring-Users)
+
+## General information
+* [Advantages over DAK](https://github.com/Person8880/Shine/wiki/Advantages-over-DAK)
 * [Command syntax](https://github.com/Person8880/Shine/wiki/Command-syntax)
 * [Using Shine with other mods](https://github.com/Person8880/Shine/wiki/Using-Shine-with-other-mods)
 
