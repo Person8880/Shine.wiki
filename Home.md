@@ -23,8 +23,8 @@ The latest changes to the mod will be listed here or on the workshop's change no
 ## Setting up
 Shine has two base configuration files, BaseConfig.json and UserConfig.json. They are explained in the pages below. Plugins have their own configuration files stored separately.
 * [The base config](https://github.com/Person8880/Shine/wiki/The-Base-Config)
-* [Plugin configs](https://github.com/Person8880/Shine/wiki/Plugin-configs)
 * [Configuring users](https://github.com/Person8880/Shine/wiki/Configuring-Users)
+* [Plugin configs](https://github.com/Person8880/Shine/wiki/Plugin-configs)
 
 ## General information
 * [Advantages over DAK](https://github.com/Person8880/Shine/wiki/Advantages-over-DAK)
