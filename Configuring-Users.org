@@ -57,7 +57,7 @@ to the "Groups" table. Here this group has Immunity level 5, so it's below the d
 
 |Option|Description|
 |------+-----------|
-|IsBlacklist|Sets whether the commands list is a list of commands the group *cannot* run.|
+|IsBlacklist|If it is a blacklist, then it is a list of commands the group *cannot* run. Otherwise it is a list of commands they *can* run.|
 |Commands|Adding commands here will either allow or disallow the group from using them, depending on the IsBlacklist setting.|
 |Immunity|Sets the groups immunity level. Higher immunity levels are immune to lower levels.|
 
