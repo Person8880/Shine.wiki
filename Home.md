@@ -17,9 +17,11 @@ You may configure as many ranks as you like, and can either give them a list of 
 For information on configuring Shine and its plugins, see the links below.
 
 ## Latest changes
+The latest changes to the mod will be listed here or on the workshop's change notes page.
 * [Changelog](https://github.com/Person8880/Shine/wiki/Changelog)
 
 ## Setting up
+Shine has two base configuration files, BaseConfig.json and UserConfig.json. They are explained in the pages below. Plugins have their own configuration files stored separately.
 * [The base config](https://github.com/Person8880/Shine/wiki/The-Base-Config)
 * [Plugin configs](https://github.com/Person8880/Shine/wiki/Plugin-configs)
 * [Configuring users](https://github.com/Person8880/Shine/wiki/Configuring-Users)
