@@ -40,6 +40,8 @@ The default Shine user config file will look something like this:
   }
 #+END_EXAMPLE
 
+Note that the users listed are for the purpose of being an example only. I have no idea if anyone actually has either NS2ID, and you should obviously remove them from the list for your own config.
+
 If you are getting this file locally, it should be called "UserConfig.json" and be under config://shine/UserConfig.json. If you are getting it remotely, the name is not important.
 
 ** Group setup
