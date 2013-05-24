@@ -1,4 +1,10 @@
 ## Workshop addon changelog
+### Revision 78 - 24/05/2013
+- Improved the reliability of the ELO vote. It should now correctly query NS2Stats for data and sort using it. If it cannot connect, it will inform players that ELO sorting failed and that it is using random instead.
+- The map vote plugin now correctly blocks team joining for end of map voting.
+- Added the option "NotifyOnTeamForce" to the ready room plugin. When set to false, players will not be told that they have been moved from the ready room.
+- Possible fix for the nextmap command throwing a script error.
+
 ### Revision 77 - 20/05/2013
 - Added "ShowGeneric" option to the welcome messages plugin. This will show generic "Name has joined the game." and "Name has left the game." messages for all connecting/leaving clients with no set welcome/leave message. The default setting does not show these messages.
 - Fixed the base config removing plugin entries that were not in the default.
