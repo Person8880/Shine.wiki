@@ -1,4 +1,14 @@
 ## Workshop addon changelog
+### Revision 80 - 26/05/2013
+Vote random plugin
+- ELO vote should handle timeouts to NS2Stats now.
+- Random teams votes will now ensure a team can have at most 1 more player than the other team (this may break immunity at low player counts).
+
+Map vote plugin
+- Fixed a bug with RTV votes where a failed RTV with 0 votes would cycle the map if the next map vote was set to run at the end of the map.
+- Added "DontExtend" table to the config. Maps listed in here will never be allowed to be extended.
+- Added the command sh_forcemapvote, which will force a map (RTV) vote if possible.
+
 ### Revision 78/79 - 24/05/2013
 - Improved the reliability of the ELO vote. It should now correctly query NS2Stats for data and sort using it. If it cannot connect, it will inform players that ELO sorting failed and that it is using random instead.
 - The map vote plugin now correctly blocks team joining for end of map voting.
