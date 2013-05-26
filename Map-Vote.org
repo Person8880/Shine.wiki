@@ -28,6 +28,9 @@ The default config looks something like this:
       "ns2_descent": true
     },
     "ForcedMaps": {
+      "ns2_docking": true
+    },
+    "DontExtend": {
       "ns2_descent": true
     },
     "AllowExtend": true,
@@ -71,6 +74,7 @@ The file should be called "MapVote.json" and should be placed in the directory d
 |MaxOptions|Maximum number of maps to provide as voting options per vote.|
 |AllowExtend|Sets whether to allow the current map into the vote or not.|
 |AlwaysExtend|Sets whether to always have the current map as a vote option.|
+|DontExtend|Maps in this table ignore the AlwaysExtend setting and are never allowed to be extended.|
 |ExtendTime|Time in minutes to extend the current map if it is chosen as the next map.|
 |MaxExtends|Maximum number of times the current map can be extended before it is no longer an option.|
 |VoteLength|Time in minutes a map vote should last before determining the winner.|
