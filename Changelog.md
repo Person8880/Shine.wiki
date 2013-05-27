@@ -1,4 +1,9 @@
 ## Workshop addon changelog
+### Revision 81 - 27/05/2013
+- Vote random should really handle timeouts to NS2Stats this time, honest.
+- ELO ranking data is cached into memory for the duration of a map to aid in NS2Stat's unreliability.
+- Fixed the sh_forcerandom command potentially creating imbalanced teams.
+
 ### Revision 80 - 26/05/2013
 Vote random plugin
 - ELO vote should handle timeouts to NS2Stats now.
