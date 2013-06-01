@@ -1,7 +1,7 @@
 ## Workshop addon changelog
 ### Revision 82 - 01/06/2013
 - Added small random variation to the ELO sorting method so players with close ELOs are not always put in the same order.
-- Improvements to the internal hooking system.
+- Improvements to the hooking system.
 
 ### Revision 81 - 27/05/2013
 - Vote random should really handle timeouts to NS2Stats this time, honest.
