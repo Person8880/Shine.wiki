@@ -1,4 +1,8 @@
 ## Workshop addon changelog
+### Revision 83 - 04/06/2013
+- Pregame plugin will automatically disable itself if combat mod is active.
+- Added "AllTalkPreGame" option to the base commands plugin. If set to true, all talk will be enabled until both teams have a commander (or until the game start countdown in the pregame plugin starts).
+
 ### Revision 82 - 01/06/2013
 - Added small random variation to the ELO sorting method so players with close ELOs are not always put in the same order.
 - Improvements to the hooking system.
