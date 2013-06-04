@@ -2,6 +2,23 @@
 
 The base commands plugin provides quite a few generic and useful commands and should really be left enabled unless you really don't want them.
 
+** Config
+The default config will look something like this:
+
+#+BEGIN_EXAMPLE
+{
+    "AllTalk": false,
+    "AllTalkPreGame": false
+}
+#+END_EXAMPLE
+
+The file should be called "BaseCommands.json" and should be placed in the directory defined as your plugin config directory (default is config://shine/plugins). 
+
+|Option|Description|
+|------+-----------|
+|AllTalk|Enables all talk, use this if you want all talk to always be enabled.|
+|AllTalkPreGame|Enables all talk during the pre game time, where both teams are waiting for commanders to be chosen. Once the game is about to start, it is disabled. Make sure the other setting is false when using this, otherwise all talk will always be enabled.|
+
 ** Commands
 
 |Command|Chat Command|Arguments|Description|
