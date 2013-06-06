@@ -3,7 +3,7 @@ Shine's user system can be configured to either take users from a local file or 
 
 If you have a user config file from *DAK* or the *default NS2* users format, *Shine will automatically convert it on first run*. There's no need to remake the file if you are switching to Shine. Obviously you'll have to adjust the command names to match the ones in Shine.
 
-If you are loading from the web, Shine will also recognise the NS2/DAK format and read it properly. However, it's advised to change it to the Shine format or at least change the command names to match Shine's, the converter will just replace sv_ with sh_.
+If you are loading from the web, Shine will also recognise the NS2/DAK ServerAdmin.json file format and read it properly. It cannot read the format DAK uses to load from the web, only JSON data. It's advised to change it to the Shine format or at least change the command names to match Shine's, the converter will just replace sv_ with sh_.
 
 ** Config
 The default Shine user config file will look something like this:
