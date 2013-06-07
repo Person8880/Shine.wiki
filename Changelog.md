@@ -1,4 +1,9 @@
 ## Workshop addon changelog
+### Revision 84 - 07/06/2013
+- Fixed certain messages from the vote random plugin never being sent due to incorrect function arguments.
+- Fixed time and date in the build 249 beta being incorrect.
+- Added an option to the mapvote plugin, "EmptyPlayerCount". If the server has this many or less players, the plugin will treat it as empty for the "CycleOnEmpty" setting.
+
 ### Revision 83 - 04/06/2013
 - Pregame plugin will automatically disable itself if combat mod is active.
 - Added "AllTalkPreGame" option to the base commands plugin. If set to true, all talk will be enabled until both teams have a commander (or until the game start countdown in the pregame plugin starts).
