@@ -1,16 +1,44 @@
 ** Overview
 One of my design goals with Shine was to make it easy to extend. To this end, I'll document how to make a plugin with Shine.
 
-Plugins are soon going to be improved with optional client side parts and an easy networking framework. This won't change how server side plugins load, only the new shared/client plugins will be different.
+I plan to make config files easier to deal with so only a default config table is required to set one up.
 
-I also plan to make config files easier to deal with so only a default config table is required to set one up.
+** Shared and client side plugins
+New to revision 85, Shine now supports the loading of plugin files on the client as well as the server. For current server side plugins, no change is necessary. However, plugins that need a client side part need to be created differently.
+
+Server side only:
+extensions/pluginname.lua
+
+Shared/client side:
+extensions/pluginname/client.lua - This is only loaded on the client.
+extensions/pluginname/shared.lua - This is loaded on both the server and the client.
+extensions/pluginname/server.lua - This is only loaded on the server.
+
+You do not need all three of those files, but at least one of shared.lua and client.lua must be present to load on the client.
 
 ** Plugin loading
-Shine's plugin loading process goes like this:
+How a plugin is loaded depends on which state(s) it is using.
+
+*** Server side only plugin loading process goes like this:
 1. Load plugin's Lua file.
 2. Check to make sure the plugin registered itself with Shine:RegisterExtension().
 3. If it's defined HasConfig = true, run Plugin:LoadConfig().
 4. Run Plugin:Initialise(), if this returns true, the plugin is assumed to have loaded successfully.
+
+*** Shared plugins, (i.e plugins with a shared.lua file) will load differently:
+1. Load the shared.lua file in the plugin's folder.
+2. Check to make sure the plugin registered itself.
+3. On the server, load server.lua if it exists, with the global value 'Plugin' set to the table registered in the shared.lua file. On the client, load client.lua if it exists, with the global value 'Plugin' set to the table registered in the shared.lua file.
+
+The load process then stops here, and waits for the server to confirm that the plugin is set to enabled in the server's config. If it is, then the last two steps of the load process are:
+
+4. If either side has defined Plugin.HasConfig = true, then run Plugin:LoadConfig().
+5. Run Plugin:Initialise(), if this returns true, the plugin is assumed to have loaded successfully.
+
+*** Client only plugins (i.e plugins with only a client.lua file) will again load differently.
+1. Load the client.lua file in the plugin's folder.
+2. Wait to be told to enable. Either the server or a client side command can be used to enable the plugin.
+3. Enabling works as before, running Plugin:LoadConfig() if Plugin.HasConfig = true and returning Plugin:Initialise().
 
 ** Important variables
 At the top of the plugin's file, you need to make the plugin's table. I call it 'Plugin' in all my plugins but it can be called whatever you like.
@@ -33,7 +61,7 @@ Once you have the variables above set, you need to define a few mandatory functi
 *** Plugin:Initialise() 
 In this you should set up the plugin and clear out any values you may have. Once you have set up, set your plugin to enabled and return true. If you have a condition to meet in order for the plugin to be enabled, then you can return false, ErrorString if the condition isn't met. Shine will then print this error in the load process.
 
-Initialise is called after loading the plugin's config, so you can freely access the config from it.
+Initialise is called after loading the plugin's config, so you can freely access the config from it. Both server and client side plugins need to have this function, and it behaves in the same way on both sides.
 
 #+BEGIN_EXAMPLE
 function Plugin:Initialise()
@@ -47,6 +75,8 @@ end
 #+END_EXAMPLE
 
 *** Plugin:LoadConfig()
+If you do not have Plugin.HasConfig = true, you can omit this function.
+
 In this, you need to setup loading the config file and handle creating a default if one does not exist. You /should/ store plugin configs in the set directory Shine.Config.ExtensionDir, but you don't have to.
 
 You can also load configs from the web or some other method.
@@ -67,7 +97,7 @@ end
 #+END_EXAMPLE
 
 *** Plugin:Cleanup()
-This function is called when the plugin is unloaded. This should be where you remove any registered console commands and cleanup any running tasks from your plugin. There's no need to worry about hooks unless you used Shine.Hook.Add(), Shine won't run hooks from disabled plugins.
+This function is called when the plugin is unloaded. This should be where you remove any registered console commands and cleanup any running tasks from your plugin. There's no need to worry about hooks unless you used Shine.Hook.Add(), Shine won't run hooks from disabled plugins. Again, this is required on both the client and server parts of a plugin if it has them.
 
 #+BEGIN_EXAMPLE
 function Plugin:Cleanup()
@@ -80,7 +110,7 @@ end
 #+END_EXAMPLE
 
 *** Shine:RegisterExtension()
-Finally, at the very bottom of the file after defining everything, you need to register the extension.
+Finally, at the very bottom of the file after defining everything, you need to register the extension. If you are making a shared plugin with a shared.lua file, you must register the plugin in the shared.lua file. It will then pass the table you've registered here to the client.lua and server.lua files as the global 'Plugin' value.
 
 #+BEGIN_EXAMPLE
 Shine:RegisterExtension( "example", Plugin )
@@ -97,12 +127,14 @@ function Plugin:Think( DeltaTime )
 end
 #+END_EXAMPLE
 
-This will automatically be hooked to Shine's 'Think' hook, which is NS2's 'UpdateServer' hook. When the plugin is defined as enabled, this hook is ran. When the plugin is defined as disabled, it is not. There's no need to remove or add hooks in Initialise or Cleanup, it's all handled for you.
+This will automatically be hooked to Shine's 'Think' hook, which is NS2's 'UpdateServer' hook on the server, and the 'UpdateClient' hook on the client. When the plugin is defined as enabled, this hook is ran. When the plugin is defined as disabled, it is not. There's no need to remove or add hooks in Initialise or Cleanup, it's all handled for you.
 
-Plugin hooks take priority over hooks registered with Shine.Hook.Add().
+Plugin hooks take priority over hooks registered with Shine.Hook.Add(), apart from certain key hooks.
 
 ** Adding console/chat commands
 Console and chat commands are a breeze to add. The way I like to do it is create them in a Plugin:CreateCommands() function, but feel free to make them how you want. Just be sure to have a record of them and to remove them in the Plugin:Cleanup() function, otherwise your plugin won't unload correctly when a player uses sh_unloadplugin.
+
+Console commands are currently server side only. I plan to add client side commands soon.
 
 #+BEGIN_EXAMPLE
 function Plugin:CreateCommands()
