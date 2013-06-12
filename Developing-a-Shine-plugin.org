@@ -20,6 +20,17 @@ Shared/client side:
 
 You do not need all three of those files, but at least one of shared.lua and client.lua must be present to load on the client.
 
+*** An example plugin is available here:
+
+*Client:*
+https://dl.dropboxusercontent.com/u/93261/sharedplugin/client.lua
+
+*Shared:*
+https://dl.dropboxusercontent.com/u/93261/sharedplugin/shared.lua
+
+*Server:*
+https://dl.dropboxusercontent.com/u/93261/sharedplugin/server.lua
+
 ** Plugin loading
 How a plugin is loaded depends on which state(s) it is using.
 
