@@ -6,6 +6,7 @@
 - Folder restructure. All of Shine's lua files are now inside lua/shine.
 - Shine now supports client side and shared plugins.
 - Added datatables for easy plugin networking.
+- Hook system no longer returns a table, it returns multiple values.
 
 ### Revision 84 - 07/06/2013
 - Fixed certain messages from the vote random plugin never being sent due to incorrect function arguments.
