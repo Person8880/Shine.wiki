@@ -45,11 +45,11 @@ The load process then stops here, and waits for the server to confirm that the p
 3. Enabling works as before, running Plugin:LoadConfig() if Plugin.HasConfig = true and returning Plugin:Initialise().
 
 ** Important variables
-At the top of the plugin's file, you need to make the plugin's table. I call it 'Plugin' in all my plugins but it can be called whatever you like.
+At the top of the plugin's file, you need to make the plugin's table. I call it 'Plugin' in all my plugins but it can be called whatever you like. For shared plugins, you should create the plugin table in the shared.lua file. It will then get passed to the other two files.
 
-Following this, you can define the plugin's version for when people use sh_listplugins. This is optional, it will default to "1.0".
+Following this, you can define the plugin's version server side for when people use sh_listplugins. This is optional, it will default to "1.0".
 
-Next you need to decide if the plugin is going to have a config file or not. If it will, you need to define Plugin.HasConfig = true.
+Next you need to decide if the plugin is going to have a config file or not. If it will, you need to define Plugin.HasConfig = true. Configs work on both the server and the client side, so you can have config files for each. If you want separate files for each side, then define the config names in the server.lua and client.lua files instead of in shared.lua.
 
 #+BEGIN_EXAMPLE
 local Plugin = {}
