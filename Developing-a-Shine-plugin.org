@@ -20,7 +20,8 @@ Shared/client side:
 
 You do not need all three of those files, but at least one of shared.lua and client.lua must be present to load on the client.
 
-*** An example plugin is available here:
+*** A basic example plugin is available here:
+It shows the structure of a shared plugin and basic usage of a datatable.
 - [[https://dl.dropboxusercontent.com/u/93261/sharedplugin/client.lua][client.lua]]
 - [[https://dl.dropboxusercontent.com/u/93261/sharedplugin/shared.lua][shared.lua]]
 - [[https://dl.dropboxusercontent.com/u/93261/sharedplugin/server.lua][server.lua]]
