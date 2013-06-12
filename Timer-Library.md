@@ -5,7 +5,7 @@ All timer functions are contained in:
 
     Shine.Timer
 
-Delays are in seconds.
+Delays are in seconds. Timers are available on both the server and the client.
 
 ## Shine.Timer.Simple
 
