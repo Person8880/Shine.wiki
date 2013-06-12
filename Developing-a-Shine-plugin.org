@@ -6,11 +6,11 @@ I plan to make config files easier to deal with so only a default config table i
 ** Shared and client side plugins
 New to revision 85, Shine now supports the loading of plugin files on the client as well as the server. For current server side plugins, no change is necessary. However, plugins that need a client side part need to be created differently.
 
-*Server side only:*
+Server side only:
 
 * extensions/pluginname.lua
 
-*Shared/client side:*
+Shared/client side:
 
 * extensions/pluginname/client.lua - This is only loaded on the client.
 * extensions/pluginname/shared.lua - This is loaded on both the server and the client.
