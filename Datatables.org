@@ -1,0 +1,41 @@
+** Overview
+Datatables provide an easy way to network values between the server and client states of a plugin. They work on the principle that the server can read and write values, whilst the client can only read values.
+
+** Setting up a datatable
+To set up a datatable for a plugin, first make sure the plugin is in its own folder and has a shared.lua file. Inside this shared.lua file, you should add the following:
+
+#+BEGIN_EXAMPLE
+local Plugin = {}
+
+function Plugin:SetupDataTable()
+    self:AddDTVar( "boolean", "SomeBoolean", false )
+    self:AddDTVar( "integer (0 to 10)", "SomeInt", 0 )
+end
+
+Shine:RegisterExtension( "myplugin", Plugin )
+#+END_EXAMPLE
+
+The function Plugin:SetupDataTable() is run in the load process, and inside it should be where you setup all the values you want in your datatable. The function Plugin:AddDTVar() takes arguments as follows:
+
+#+BEGIN_EXAMPLE
+Plugin:AddDTVar( String Type, String Name, Type DefaultValue )
+#+END_EXAMPLE
+
+The type string should be the string you would use in an ordinary network message. The name is the key on the datatable that this value will be assigned to. Lastly, the default value is the value to set initially.
+
+** Using a datatable
+Once you've set up the datatable, using it is easy. On the server, to change a value, just use:
+
+#+BEGIN_EXAMPLE
+self.dt.SomeBoolean = false
+#+END_EXAMPLE
+
+this will immediately propagate to all connected clients, and new connecting clients will receive the up to date datatable.
+
+To read a value, just read the table value.
+
+#+BEGIN_EXAMPLE
+if self.dt.SomeBoolean then
+    Print( "SomeBoolean is true!" )
+end
+#+END_EXAMPLE
