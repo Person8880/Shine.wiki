@@ -1,4 +1,12 @@
 ## Workshop addon changelog
+### Revision 85 - 12/06/13
+**This is an entirely backend based update to expand Shine's capabilities. There may be bugs introduced that I have missed.**
+
+**Changes:**
+- Folder restructure. All of Shine's lua files are now inside lua/shine.
+- Shine now supports client side and shared plugins.
+- Added datatables for easy plugin networking.
+
 ### Revision 84 - 07/06/2013
 - Fixed certain messages from the vote random plugin never being sent due to incorrect function arguments.
 - Fixed time and date in the build 249 beta being incorrect.
