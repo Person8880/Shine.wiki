@@ -25,6 +25,9 @@ You do not need all three of those files, but at least one of shared.lua and cli
 - [[https://dl.dropboxusercontent.com/u/93261/sharedplugin/shared.lua][shared.lua]]
 - [[https://dl.dropboxusercontent.com/u/93261/sharedplugin/server.lua][server.lua]]
 
+Details on the datatables system can be found here:
+[[https://github.com/Person8880/Shine/wiki/Datatables][https://github.com/Person8880/Shine/wiki/Datatables]]
+
 ** Plugin loading
 How a plugin is loaded depends on which state(s) it is using.
 
