@@ -8,13 +8,15 @@ New to revision 85, Shine now supports the loading of plugin files on the client
 
 Server side only:
 
-* extensions/pluginname.lua
+- extensions/pluginname.lua
 
 Shared/client side:
 
-* extensions/pluginname/client.lua - This is only loaded on the client.
-* extensions/pluginname/shared.lua - This is loaded on both the server and the client.
-* extensions/pluginname/server.lua - This is only loaded on the server.
+- extensions/pluginname/client.lua - This is only loaded on the client.
+
+- extensions/pluginname/shared.lua - This is loaded on both the server and the client.
+
+- extensions/pluginname/server.lua - This is only loaded on the server.
 
 You do not need all three of those files, but at least one of shared.lua and client.lua must be present to load on the client.
 
