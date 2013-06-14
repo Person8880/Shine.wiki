@@ -3,6 +3,7 @@ The hook library provides a more advanced hooking mechanism for NS2's event hook
 
 ## Available hooks:
 
+    --Server hooks:
     CanPlayerHearPlayer( Gamerules, Listener, Speaker ) --Return true to allow, false to deny.
 
     CastVoteByPlayer( Gamerules, VoteID, Player ) --Return a value to stop the vote.
@@ -44,6 +45,15 @@ The hook library provides a more advanced hooking mechanism for NS2's event hook
     Think( DeltaTime )
 
     UpdatePregame( Gamerules, TimePassed ) --Return a value to override the default function.
+
+    --Client hooks:
+    Think( DeltaTime ) --UpdateClient NS2 event.
+
+    OnMapLoad() --Called once the map's loaded.
+
+    PlayerKeyPress( Key, Down, Amount ) --Called when a player presses a key. Return true to halt the input from going any further.
+
+    PlayerType( Char ) --Called for typing into text elements, return true to halt the input from going any further.
     
 ## Shine.Hook.Add
 
@@ -71,13 +81,8 @@ Removes the hook with the given unique ID that is registered to the given hook.
 
     Shine.Hook.Call( string HookName, ... )
 
-Calls the given hook name, running any registered functions and passing them all arguments contained in the vararg (...).
+Calls the given hook name, running any registered functions and passing them all arguments contained in the vararg (...). Can be used to hook into more NS2 functions if needed.
 
 ### Example:
 
     Shine.Hook.Call( "CustomHook", Shared.GetTime() )
-
-
-    
-    
-    
