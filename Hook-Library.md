@@ -12,6 +12,8 @@ The hook library provides a more advanced hooking mechanism for NS2's event hook
 
     ClientConnect( Client )
 
+    ClientConfirmConnect( Client ) --Called when the client first presses a button after joining.
+
     ClientDisconnect( Client )
 
     CommLoginPlayer( Building, Player )
