@@ -35,6 +35,20 @@ All types can have a custom error message if not set to optional. This is done b
 
 Numbers can have a minimum (*Min = Value*), maximum (*Max = Value*) and be set to round off (*Round = true*). Strings can be set to take from the entire line as one string (*TakeRestOfLine = true*) and have a max length (*MaxLength = Value*).
 
+** Client commands
+Shine also supports creating commands on the client, but the argument types are more limited. Creating client commands must be done on the client side, in client.lua or shared.lua.
+
+#+BEGIN_EXAMPLE
+--Creating
+local CommandObj = Shine:RegisterClientCommand( CommandName, Function )
+CommandObj:AddParam{ Type = TypeName, ... }
+
+--Deleting
+Shine:RemoveClientCommand( CommandName )
+#+END_EXAMPLE
+
+Note that client commands only work through the console and have no permissions, so anyone can run them. The supported argument types on the client are string, number and boolean.
+
 ** Examples
 *** Print to another player's console.
 This command will print a string into another player's console. It has the form:
