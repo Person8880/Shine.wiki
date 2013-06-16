@@ -1,8 +1,6 @@
 ** Overview
 One of my design goals with Shine was to make it easy to extend. To this end, I'll document how to make a plugin with Shine.
 
-I plan to make config files easier to deal with so only a default config table is required to set one up.
-
 ** Shared and client side plugins
 New to revision 85, Shine now supports the loading of plugin files on the client as well as the server. For current server side plugins, no change is necessary. However, plugins that need a client side part need to be created differently.
 
@@ -58,14 +56,11 @@ At the top of the plugin's file, you need to make the plugin's table. For shared
 
 Following this, you can define the plugin's version server side for when people use sh_listplugins. This is optional, it will default to "1.0".
 
-Next you need to decide if the plugin is going to have a config file or not. If it will, you need to define Plugin.HasConfig = true. Configs work on both the server and the client side, so you can have config files for each. If you want separate files for each side, then define the config names in the server.lua and client.lua files instead of in shared.lua.
+Next you need to decide if the plugin is going to have a config file or not. If it will, you need to define Plugin.HasConfig = true. Configs work on both the server and the client side, so you can have config files for each. If you want separate files for each side, then define the config names in the server.lua and client.lua files instead of in shared.lua. More detail on config file setup is below.
 
 #+BEGIN_EXAMPLE
 local Plugin = {}
 Plugin.Version = "1.0"
-
-Plugin.HasConfig = true
-Plugin.ConfigName = "Example.json"
 #+END_EXAMPLE
 
 ** Required functions
@@ -88,26 +83,18 @@ end
 #+END_EXAMPLE
 
 *** Plugin:LoadConfig()
-If you do not have Plugin.HasConfig = true, you can omit this function.
-
-In this, you need to setup loading the config file and handle creating a default if one does not exist. You /should/ store plugin configs in the set directory Shine.Config.ExtensionDir, but you don't have to.
-
-You can also load configs from the web or some other method.
-
-This function is called before Initialise and should not depend on anything other than the file it is loading from.
+This function, as well as Plugin:SaveConfig() and Plugin:GenerateDefaultConfig() are now included in every plugin by default. You merely need to set a few values in the plugin table and the rest is handled for you.
 
 #+BEGIN_EXAMPLE
-function Plugin:LoadConfig()
-    local PluginConfig = Shine.LoadJSONFile( Shine.Config.ExtensionDir..self.ConfigName )
-
-    if not PluginConfig then
-        self:GenerateDefaultConfig( true ) --See the default Shine plugins for how to create a default config.
-        return
-    end
-
-    self.Config = PluginConfig
-end
+Plugin.HasConfig = true --Does this plugin have a config file?
+Plugin.ConfigName = "Example.json" --What's the name of the file?
+Plugin.DefaultConfig = { --What's the default config setup?
+    DoYouLikeCake = true
+}
+Plugin.CheckConfig = true --Should we check for missing/unused entries when loading?
 #+END_EXAMPLE
+
+You can also load configs from the web or some other method, you will need to create your own Plugin:LoadConfig() function which will override the default. This function is called before Initialise and should not depend on anything other than the file it is loading from.
 
 *** Plugin:Cleanup()
 This function is called when the plugin is unloaded. This should be where you remove any registered console commands and cleanup any running tasks from your plugin. There's no need to worry about hooks unless you used Shine.Hook.Add(), Shine won't run hooks from disabled plugins. Again, this is required on both the client and server parts of a plugin if it has them.
@@ -146,8 +133,6 @@ Plugin hooks take priority over hooks registered with Shine.Hook.Add(), apart fr
 
 ** Adding console/chat commands
 Console and chat commands are a breeze to add. The way I like to do it is create them in a Plugin:CreateCommands() function, but feel free to make them how you want. Just be sure to have a record of them and to remove them in the Plugin:Cleanup() function, otherwise your plugin won't unload correctly when a player uses sh_unloadplugin.
-
-Console commands are currently server side only. I plan to add client side commands soon.
 
 #+BEGIN_EXAMPLE
 function Plugin:CreateCommands()
