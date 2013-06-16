@@ -18,16 +18,17 @@ Shine:RegisterExtension( "myplugin", Plugin )
 The function Plugin:SetupDataTable() is run in the load process, and inside it should be where you setup all the values you want in your datatable. The function Plugin:AddDTVar() takes arguments as follows:
 
 #+BEGIN_EXAMPLE
-Plugin:AddDTVar( String Type, String Name, Type DefaultValue )
+Plugin:AddDTVar( String Type, String Name, Type DefaultValue[, String AccessCommand ] )
 #+END_EXAMPLE
 
-The type string should be the string you would use in an ordinary network message. The name is the key on the datatable that this value will be assigned to. Lastly, the default value is the value to set initially.
+The type string should be the string you would use in an ordinary network message. The name is the key on the datatable that this value will be assigned to. The default value is the value to set initially. Lastly
+you can optionally set a command that a player must have access to in order to receive the value.
 
 ** Using a datatable
 Once you've set up the datatable, using it is easy. On the server, to change a value, just use:
 
 #+BEGIN_EXAMPLE
-self.dt.SomeBoolean = false
+self.dt.SomeBoolean = true
 #+END_EXAMPLE
 
 this will immediately propagate to all connected clients, and new connecting clients will receive the up to date datatable.
@@ -39,3 +40,12 @@ if self.dt.SomeBoolean then
     Print( "SomeBoolean is true!" )
 end
 #+END_EXAMPLE
+
+** Detecting changes
+To detect changes in a plugin's network values, create the function:
+
+#+BEGIN_EXAMPLE
+Plugin:NetworkUpdate( Key, OldValue, NewValue )
+#+END_EXAMPLE
+
+in the shared.lua file (it must be here for loading reasons). This is run whenever a datatable value is changed, passing the key (e.g "SomeBoolean"), the old value (e.g false) and finally the new value it has taken (e.g true).
