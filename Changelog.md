@@ -1,4 +1,9 @@
 ## Workshop addon changelog
+### Revision 86 - 16/06/13
+- Reserved slots plugin checks for connected players with access to sh_reservedslot when calculating how many reserved slots are open.
+- Various fixes to client side plugin framework.
+- Various plugin creation improvements.
+
 ### Revision 85 - 12/06/13
 **This is an entirely backend based update to expand Shine's capabilities. There may be bugs introduced that I have missed.**
 
