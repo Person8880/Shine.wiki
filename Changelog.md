@@ -1,4 +1,9 @@
 ## Workshop addon changelog
+### Revision 87 - 17/06/13
+- Altered the injection point for loading. This should make it work with the balance test mod and other mods.
+- Classic server side plugins are no longer case sensitive for loading. Shared plugins will still need their folder to be lowercase.
+- Fixed reserved slots plugin spamming log messages on every disconnect when below the password threshold.
+
 ### Revision 86 - 16/06/13
 - Reserved slots plugin checks for connected players with access to sh_reservedslot when calculating how many reserved slots are open.
 - Various fixes to client side plugin framework.
