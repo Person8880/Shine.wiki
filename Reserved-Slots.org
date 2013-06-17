@@ -1,6 +1,8 @@
 ** Overview
 The reserved slots plugin allows you to reserve a set amount of player slots for certain players. It currently will lock the server with a set password when only reserved slots remain open.
 
+In order to get certain players to use up a reserved slot, you should give them access to *sh_reservedslot*. This is best explained by an example. Say you have a 24 slot server, with 2 reserved slots. A player with access to sh_reservedslot joins when the server has 16/24 players. Now the server will lock when it reaches 23/24 as this player has used up a reserved slot. When they leave, the server will lock at 22/24.
+
 ** Config
 The default config will look something like this:
 
