@@ -1,4 +1,7 @@
 ## Workshop addon changelog
+### Revision 88 - 19/06/13
+- Potential fix for the strange map change crash. I can't be sure as it's very hard for me to get it to crash.
+
 ### Revision 87 - 17/06/13
 - Altered the injection point for loading. This should make it work with the balance test mod and other mods.
 - Classic server side plugins are no longer case sensitive for loading. Shared plugins will still need their folder to be lowercase.
