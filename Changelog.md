@@ -1,4 +1,7 @@
 ## Workshop addon changelog
+### Revision 90 - 22/06/13
+- Replaced usage of the now broken Shared.GetSystemTime() with os.time() in the bans plugin. If you have banned anyone in the time since build 249 came out (excluding permanent bans, they won't be affected), you will need to reban them, the time function was returning garbage data.
+
 ### Revision 89 - 22/06/13
 - Added an option to the AFK kick plugin, "OnlyCheckOnStarted", so it only checks players when a game is in progress.
 - The ready room plugin will remember the team players were on in the previous round and attempt to place them on the opposite team if they are forced next round.
