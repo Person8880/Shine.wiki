@@ -1,4 +1,9 @@
 ## Workshop addon changelog
+### Revision 89 - 22/06/13
+- Added an option to the AFK kick plugin, "OnlyCheckOnStarted", so it only checks players when a game is in progress.
+- The ready room plugin will remember the team players were on in the previous round and attempt to place them on the opposite team if they are forced next round.
+- The welcome messages plugin will no longer display disconnect messages for players who have not had a connect message shown.
+
 ### Revision 88 - 19/06/13
 - Potential fix for the strange map change crash. I can't be sure as it's very hard for me to get it to crash.
 
