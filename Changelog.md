@@ -1,4 +1,10 @@
 ## Workshop addon changelog
+### Revision 91 - 27/06/13
+- Added a 4th balance mode to the vote random plugin, past KDR based.
+- Added a second reserved slots method, instead of instating a password it will redirect the player that connected to a reserved slot to another one of your servers.
+- Fixed a bug in the ready room plugin preventing it from moving a player onto a team.
+- Added reasons to the disconnect message in the welcome messages plugin for when the player is kicked for being AFK or having too high a ping.
+
 ### Revision 90 - 22/06/13
 - Replaced usage of the now broken Shared.GetSystemTime() with os.time() in the bans plugin. If you have banned anyone in the time since build 249 came out (excluding permanent bans, they won't be affected), you will need to reban them, the time function was returning garbage data.
 
