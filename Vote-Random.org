@@ -1,12 +1,14 @@
 ** Overview
 The vote random plugin offers a vote to force random teams either for a set duration or for the next round.
 
-*There are three team balancing modes available.*
+*There are four team balancing modes available.*
 1. Pure random, as before.
 
 2. Past scores based. When a round ends, all player's scores are saved. When the random vote is called later, the past round's scores are used to balance the teams. Anyone with no past score on record or with a past score of 0 is randomised.
 
 3. NS2Stats ELO ranking based. This obviously requires NS2Stats to be installed. It will use the ELO ranking saved for each player from NS2Stats to place players evenly based on an average of their Alien and Marine ELO scores. Anyone without a ranking is randomised.
+
+4. Past KDR based. Same as the score based, except it stores and uses each player's kill to death ratio to balance the teams. Anyone with a past KDR of 0 is randomised.
 
 If you wish to make a player immune to being forced onto a team, give them access to *sh_randomimmune*.
 
