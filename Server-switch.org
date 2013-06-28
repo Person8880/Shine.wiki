@@ -1,5 +1,5 @@
 ** Overview
-Provides a way for clients to switch between pre-defined servers. This plugin is currently extremely basic.
+Provides a way for clients to switch between pre-defined servers. The plugin will add a button to the vote menu which will display all available servers to switch to.
 
 I hope that one day I might be able to query the server status directly from the NS2 web-admin, but for now it seems the Lua HTTP functions in NS2 can't authenticate with it so receive a blank string.
 
@@ -9,17 +9,26 @@ The default config file should look something like this:
 #+BEGIN_EXAMPLE
 {
     "Servers": [ {
-        "Name": "My awesome server",
+        "Name": "Public #2",
         "Port": "27015",
         "IP": "127.0.0.1",
         "Password": ""
+      },
+      {
+         "Name": "Private #1",
+         "Port": "27025",
+         "IP": "127.0.0.1",
+         "Password": "supersecret",
+         "UsersOnly": true
       } ]
-  }
+}
 #+END_EXAMPLE
 
 The file should be called “ServerSwitch.json” and should be placed in the directory defined as your plugin config directory (default is config://shine/plugins).
 
-For each entry in "Servers", you need to define the IP and Port of the server you want people to be switched to, give it a name (for the listing command) and give it the password to use if applicable.
+For each entry in "Servers", you need to define the IP and Port of the server you want people to be switched to, give it a name (for the listing command) and give it the password to use if applicable. 
+
+If you set "UsersOnly" to true, then only registered users in the UserConfig.json file can switch to the server. Use this for switching to a private server.
 
 ** Commands
 |Command|Chat Command|Arguments|Description|
