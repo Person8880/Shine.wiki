@@ -1,4 +1,13 @@
 ## Workshop addon changelog
+### Revision 92/93 - 28/06/13
+Vote random plugin:
+- Added the "AlwaysEnabled" option to the vote random plugin. If set to true (default false), this will shuffle the teams before each round starts (after both teams get a commander, or in the 5 second pregame plugin countdown), commanders are ignored in the shuffling.
+
+Server switch plugin:
+- Now adds a button to the vote menu which provides a way to easily switch to the set servers they have permission to switch to.
+- You can add the "UsersOnly": true flag to a server entry, and it will only be available for registered users in the UserConfig.json file.
+- If a player cannot switch to any of the stored servers, the button in the vote menu will not show.
+
 ### Revision 91 - 27/06/13
 - Added a 4th balance mode to the vote random plugin, past KDR based.
 - Added a second reserved slots method, instead of instating a password it will redirect the player that connected to a reserved slot to another one of your servers.
