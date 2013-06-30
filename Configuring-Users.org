@@ -64,7 +64,11 @@ to the "Groups" table. Here this group has Immunity level 5, so it's below the d
 |Immunity|Sets the groups immunity level. Higher immunity levels are immune to lower levels.|
 
 ** User setup
-The users table is indexed by Steam ID (the ingame Steam ID number, not STEAM_0:0:X).
+The users table is indexed by Steam ID (the ingame Steam ID number, not STEAM_0:0:X). To get this number from the traditional STEAM_0:X:Y value, the formula is:
+
+#+BEGIN_EXAMPLE
+NS2ID = Y * 2 + X
+#+END_EXAMPLE
 
 To add a user with Steam ID "123456" to the admin group, you would add:
 #+BEGIN_EXAMPLE
