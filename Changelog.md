@@ -2,6 +2,7 @@
 ### Revision 94 - 01/07/13
 - Fixed an uncommon script error in table.Shuffle() that halted team balancing in the vote random plugin.
 - Fixed all talk mode ignoring client's mute settings.
+- Fixed the logging plugin logging team changes when the player was blocked from changing.
 - Added a config option to the base commands plugin, "EjectVotesNeeded". Set this to a value between 0 and 1 to set the percentage of a team needing to vote for a commander to be ejected.
 - Improved the hook system.
 
