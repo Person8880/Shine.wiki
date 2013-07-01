@@ -1,4 +1,10 @@
 ## Workshop addon changelog
+### Revision 94 - 01/07/13
+- Fixed an uncommon script error in table.Shuffle() that halted team balancing in the vote random plugin.
+- Fixed all talk mode ignoring client's mute settings.
+- Added a config option to the base commands plugin, "EjectVotesNeeded". Set this to a value between 0 and 1 to set the percentage of a team needing to vote for a commander to be ejected.
+- Improved the hook system.
+
 ### Revision 92/93 - 28/06/13
 Vote random plugin:
 - Added the "AlwaysEnabled" option to the vote random plugin. If set to true (default false), this will shuffle the teams before each round starts (after both teams get a commander, or in the 5 second pregame plugin countdown), commanders are ignored in the shuffling.
