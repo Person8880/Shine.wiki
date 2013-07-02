@@ -1,4 +1,8 @@
 ## Workshop addon changelog
+### Revision 96 - 02/07/13
+- Fixed the always random option blocking switching back to the ready room at the end of a round when block teams is enabled.
+- Fixed the redirection method redirecting the last public player.
+
 ### Revision 95 - 02/07/13
 - Fixed the password persisting from the reserved slots plugin after a map change despite the player count being less than the max.
 
