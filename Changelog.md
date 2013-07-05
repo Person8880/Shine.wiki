@@ -1,7 +1,7 @@
 ## Workshop addon changelog
 ### Revision 97 - 05/07/13
 - Prettified message output. Hopefully I got all the messages, if you see any that still use the old chat message format, let me know.
-- Added an option to the AFK kick plugin, "CommanderTime". After this many minutes of being idle, a commander will be ejected and banned from commanding for the rest of the map.
+- Added an option to the AFK kick plugin, "CommanderTime". After this many minutes of being idle, a commander will be ejected and banned from commanding for the rest of the map. The default is 0.5 (30 seconds), set it to 0 to disable it.
 - The state of all talk will be displayed at the bottom of the screen if "AllTalkPreGame" is true before the game has started.
 
 ### Revision 96 - 02/07/13
