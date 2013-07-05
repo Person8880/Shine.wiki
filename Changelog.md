@@ -1,4 +1,9 @@
 ## Workshop addon changelog
+### Revision 97 - 05/07/13
+- Prettified message output. Hopefully I got all the messages, if you see any that still use the old chat message format, let me know.
+- Added an option to the AFK kick plugin, "CommanderTime". After this many minutes of being idle, a commander will be ejected and banned from commanding for the rest of the map.
+- The state of all talk will be displayed at the bottom of the screen if "AllTalkPreGame" is true before the game has started.
+
 ### Revision 96 - 02/07/13
 - Fixed the always random option blocking switching back to the ready room at the end of a round when block teams is enabled.
 - Fixed the redirection method redirecting the last public player.
