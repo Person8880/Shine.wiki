@@ -10,7 +10,6 @@ The default config file should look something like this:
     "MinPlayers": 10,
     "Warn": true,
     "WarnTime": 5,
-    "CommanderTime": 0.5,
     "Delay": 1,
     "OnlyCheckOnStarted": false
   }
@@ -27,7 +26,6 @@ There are a few options available to tune the plugin to your liking.
 |WarnTime|Controls how long (in minutes) a player has to be AFK before being warned.|
 |Delay|Controls how long (in minutes) after a player joins the plugin should wait before starting to check them.|
 |OnlyCheckOnStarted|Controls whether to check only when a game is in progress, or all the time.|
-|CommanderTime|Controls how long (in minutes) a commander is allowed to be AFK before being auto ejected. This only checks when a game is in progress. The defualt 0.5 is 30 seconds.|
 
 ** Immunity
 If you wish to provide immunity to certain players, then give them access to the *sh_afk* command. This is not a console command, but if a user has permission to it they are immune to the AFK check.
