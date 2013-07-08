@@ -27,7 +27,6 @@ Shine has two base configuration files, BaseConfig.json and UserConfig.json. The
 * [Plugin configs](https://github.com/Person8880/Shine/wiki/Plugin-configs)
 
 ## General information
-* [Advantages over DAK](https://github.com/Person8880/Shine/wiki/Advantages-over-DAK)
 * [Command syntax](https://github.com/Person8880/Shine/wiki/Command-syntax)
 * [Using Shine with other mods](https://github.com/Person8880/Shine/wiki/Using-Shine-with-other-mods)
 
