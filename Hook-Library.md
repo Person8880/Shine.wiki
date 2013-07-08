@@ -2,61 +2,62 @@
 The hook library provides a more advanced hooking mechanism for NS2's event hooks and for other parts of the game. Note that plugins can hook by adding the hook name as a method in their table, they do not need to use Shine.Hook directly.
 
 ## Available hooks:
+```lua
+--Server hooks:
+CanPlayerHearPlayer( Gamerules, Listener, Speaker ) --Return true to allow, false to deny.
 
-    --Server hooks:
-    CanPlayerHearPlayer( Gamerules, Listener, Speaker ) --Return true to allow, false to deny.
+CastVoteByPlayer( Gamerules, VoteID, Player ) --Return a value to stop the vote.
 
-    CastVoteByPlayer( Gamerules, VoteID, Player ) --Return a value to stop the vote.
+CheckGameStart( Gamerules )
 
-    CheckGameStart( Gamerules )
+ClientConnect( Client )
 
-    ClientConnect( Client )
+ClientConfirmConnect( Client ) --Called when the client first presses a button after joining.
 
-    ClientConfirmConnect( Client ) --Called when the client first presses a button after joining.
+ClientDisconnect( Client )
 
-    ClientDisconnect( Client )
+CommLoginPlayer( Building, Player )
 
-    CommLoginPlayer( Building, Player )
+CommLogout( Building )
 
-    CommLogout( Building )
+EndGame( Gamerules, WinningTeam )
 
-    EndGame( Gamerules, WinningTeam )
+JoinTeam( Gamerules, Player, NewTeam, Force ) --Return a team number to alter the new team, return false to halt.
 
-    JoinTeam( Gamerules, Player, NewTeam, Force ) --Return a team number to alter the new team, return false to halt.
+MapChange()
 
-    MapChange()
+OnBuildingRecycled( Building, ID )
 
-    OnBuildingRecycled( Building, ID )
+OnConstructInit( Building )
 
-    OnConstructInit( Building )
+OnCycleMap() --Return a value to stop the map cycling, called when the map cycle system tries to change map.
 
-    OnCycleMap() --Return a value to stop the map cycling, called when the map cycle system tries to change map.
+OnEntityKilled( Gamerules, TargetEntity, Attacker, Inflictor, Point, Direction )
 
-    OnEntityKilled( Gamerules, TargetEntity, Attacker, Inflictor, Point, Direction )
+OnRecycle( Building, ID )
 
-    OnRecycle( Building, ID )
+PlayerNameChange( Player, NewName, OldName )
 
-    PlayerNameChange( Player, NewName, OldName )
+PlayerSay( Client, MessageTable ) --Return a string to change the message contents.
 
-    PlayerSay( Client, MessageTable ) --Return a string to change the message contents.
+SetGameState( Gamerules, NewState, OldState )
 
-    SetGameState( Gamerules, NewState, OldState )
+ShouldCycleMap() --Return false to stop the map cycling, called when the map cycle system wants to know if it can cycle the map.
 
-    ShouldCycleMap() --Return false to stop the map cycling, called when the map cycle system wants to know if it can cycle the map.
+Think( DeltaTime )
 
-    Think( DeltaTime )
+UpdatePregame( Gamerules, TimePassed ) --Return a value to override the default function.
 
-    UpdatePregame( Gamerules, TimePassed ) --Return a value to override the default function.
+--Client hooks:
+Think( DeltaTime ) --UpdateClient NS2 event.
 
-    --Client hooks:
-    Think( DeltaTime ) --UpdateClient NS2 event.
+OnMapLoad() --Called once the map's loaded.
 
-    OnMapLoad() --Called once the map's loaded.
+PlayerKeyPress( Key, Down, Amount ) --Called when a player presses a key. Return true to halt the input from going any further.
 
-    PlayerKeyPress( Key, Down, Amount ) --Called when a player presses a key. Return true to halt the input from going any further.
+PlayerType( Char ) --Called for typing into text elements, return true to halt the input from going any further.
+```
 
-    PlayerType( Char ) --Called for typing into text elements, return true to halt the input from going any further.
-    
 ## Shine.Hook.Add
 
     Shine.Hook.Add( string HookName, string UniqueID, function HookFunction [, int Priority ] )
@@ -65,9 +66,11 @@ Registers a function under the given unique ID to the given hook. This function 
 
 ### Example:
 
-    Shine.Hook.Add( "ClientConnect", "PrintConnection", function( Client )
-        Print( "Client with NS2ID %s connected.", Client:GetUserId() )
-    end )
+```lua
+Shine.Hook.Add( "ClientConnect", "PrintConnection", function( Client )
+    Print( "Client with NS2ID %s connected.", Client:GetUserId() )
+end )
+```
 
 ## Shine.Hook.Remove
 
@@ -77,7 +80,9 @@ Removes the hook with the given unique ID that is registered to the given hook.
 
 ### Example:
 
-    Shine.Hook.Remove( "ClientConnect", "PrintConnection" )
+```lua
+Shine.Hook.Remove( "ClientConnect", "PrintConnection" )
+```
 
 ## Shine.Hook.Call
 
@@ -87,4 +92,69 @@ Calls the given hook name, running any registered functions and passing them all
 
 ### Example:
 
-    Shine.Hook.Call( "CustomHook", Shared.GetTime() )
+```lua
+Shine.Hook.Call( "CustomHook", Shared.GetTime() )
+```
+
+## Shine.Hook.SetupClassHook
+
+    Shine.Hook.SetupClassHook( string Class, string Method, string HookName, string or function Mode )
+
+Hooks into the given class method, calling the Shine hook with the name `HookName`. The last argument decides the exact behaviour of the hook. There are a few preset hooking methods, or you can specify the function to replace the class method with directly.
+
+### Preset hooking modes:
+
+- Replace: Replaces the function with a Shine hook call.
+- PassivePre: Calls the given Shine hook, then runs the original function and returns its value(s).
+- PassivePost: Runs and stores the return values of the original function, then calls the Shine hook, then returns the original return values.
+- ActivePre: Calls the given Shine hook and returns its values if it returned any. Otherwise it returns the original function's values. 
+- ActivePost: Runs and stores the return values of the original function, then calls the Shine hook. If the Shine hook returned values, they are returned. Otherwise, the original values are returned.
+- Halt: Calls the given Shine hook. If it returns a non-nil value, the method is stopped and returns nothing. Otherwise the original method is returned.
+
+### Examples:
+
+Hooking using a preset mode:
+
+```lua
+Shine.Hook.SetupClassHook( "Player", "AddKill", "OnPlayerAddKill", "PassivePost" )
+```
+
+Hooking using a custom function:
+
+```lua
+Shine.Hook.SetupClassHook( "Player", "AddKill", "OnPlayerAddKill", function( OldFunc, self )
+    OldFunc( self )
+    
+    Shine.Hook.Call( "OnPlayerAddKill", self )
+end )
+```
+
+Note that here `OldFunc` represents the original function and should be used to call it in your custom function.
+
+## Shine.Hook.SetupGlobalHook
+
+    Shine.Hook.SetupGlobalHook( string FunctionName, string HookName, string or function Mode )
+
+Hooks into a global function in a similar way to the class hooker. The function name argument can be either something like `"func"` or `"table.function"`.
+
+The `Mode` argument has the same presets as for classes, exluding the "Halt" mode.
+
+### Examples:
+
+Hooking using a preset mode:
+
+```lua
+Shine.Hook.SetupGlobalHook( "print", "OnLuaPrint", "ActivePre" )
+```
+
+Hooking using a custom function:
+
+```lua
+Shine.Hook.SetupGlobalHook( "print", "OnLuaPrint", function( OldFunc, ... )
+    local Ret = Shine.Hook.Call( "OnLuaPrint", ... )
+
+    if Ret ~= nil then return end
+
+    return OldFunc( ... )
+end )
+```
