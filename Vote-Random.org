@@ -26,7 +26,8 @@ The default config file should look like this:
     "BalanceMode": 1,
     "FallbackMode": 4,
     "VoteTimeout": 60,
-    "AlwaysEnabled": false
+    "AlwaysEnabled": false,
+    "MaxStoredRounds": 3
   }
 #+END_EXAMPLE
 
@@ -44,6 +45,7 @@ The file should be called “VoteRandom.json” and should be placed in the dire
 |FallbackMode|If you are using ELO based sorting, then this method will be used if the ELO sorting fails (unable to connect to NS2Stats).|
 |VoteTimeout|After this many seconds with no votes, the vote count is reset to 0 if it never passed.|
 |AlwaysEnabled|Forces teams to be shuffled at the start of each round and disables the vote.|
+|MaxStoredRounds|For score or KDR based sorting, this is how many rounds worth of data to keep stored for use in balancing.|
 
 ** Commands
 |Command|Chat Command|Arguments|Description|
