@@ -1,4 +1,14 @@
 ## Workshop addon changelog
+### Revision 99 - 08/07/13
+- Fixed the "All talk is enabled." text showing regardless of all talk settings.
+- Score and KDR based randomising now stores a record of previous rounds and averages the data for balancing players. This data will persist between map changes. The amount of rounds to store is configured with the "MaxStoredRounds" setting.
+- Hooks will error handle and report errors to config_path/shine/DebugLog.txt.
+
+### Revision 98 - 06/07/13
+- Removed the auto commander eject for now, it wasn't working as intended and the eject vote should suffice.
+- Added "FallbackMode" option to vote random. If you are using the ELO sorting method and it fails, it will use this mode to sort instead.
+- The map vote plugin will force everyone into the ready room on the end of map vote or when the map is going to cycle, some very quick players would end up on teams before it blocked them.
+
 ### Revision 97 - 05/07/13
 - Prettified message output. Hopefully I got all the messages, if you see any that still use the old chat message format, let me know.
 - Added an option to the AFK kick plugin, "CommanderTime". After this many minutes of being idle, a commander will be ejected and banned from commanding for the rest of the map. The default is 0.5 (30 seconds), set it to 0 to disable it.
