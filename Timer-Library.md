@@ -15,9 +15,11 @@ Creates a simple timer, which is essentially a delayed action. Runs only once af
 
 ### Example:
 
-    Shine.Timer.Simple( 1, function()
-        Shared.Message( "Hello there, it's been 1 second since you asked me to run!" )
-    end )
+```lua
+Shine.Timer.Simple( 1, function()
+    Shared.Message( "Hello there, it's been 1 second since you asked me to run!" )
+end )
+```
 
 ## Shine.Timer.Create
 
@@ -27,11 +29,13 @@ Creates a timer that runs for the given number of times (Reps) with the given de
 
 ### Example:
 
-    local Time = 10
-    Shine.Timer.Create( "10 Second Count", 1, 10, function()
-        Shared.Message( tostring( Time ) )
-        Time = Time - 1
-    end )
+```lua
+local Time = 10
+Shine.Timer.Create( "10 Second Count", 1, 10, function()
+    Shared.Message( tostring( Time ) )
+    Time = Time - 1
+end )
+```
 
 ## Shine.Timer.Destroy
 
