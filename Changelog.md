@@ -1,7 +1,7 @@
 ## Workshop addon changelog
 ### Revision 100 - 09/07/13
 - Adverts now support colours, and can be placed at the top or bottom of the screen as well as in the chat. See here: https://github.com/Person8880/Shine/wiki/Adverts
-- The redirect reserved slots method can now support multiple servers and will check for slots in each and try and redirect a player to a server with slots free and not empty if possible.
+- The redirect reserved slots method can now support multiple servers and will check for slots in each. It will try to redirect a player to a server with slots free and not empty if possible.
 - The server switcher menu in the vote menu will now display player counts.
 - If an ELO vote fails to connect to NS2Stats twice in a row, the balance mode will switch to the fallback mode for the remainder of the map.
 - Fixed a bug in the commands processing hook that stopped chat commands from working.
