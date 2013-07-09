@@ -18,11 +18,14 @@ The default config will look something like this:
     "Password": "",
     "Mode": 1,
     "Redirect":
-    {
-        "IP": "127.0.0.1",
-        "Port": "27015",
-        "Password": ""
-    }
+    [
+        {
+            "IP": "127.0.0.1",
+            "Port": "27015",
+            "Password": "",
+            "ReservedSlots": 0
+        }
+    ]
 }
 #+END_EXAMPLE
 
@@ -33,4 +36,27 @@ The file should be called "ReservedSlots.json" and should be placed in the direc
 |Slots|Determines how many slots to hold as reserved.|
 |Password|The password to set on the server when only reserved slots are free.|
 |Mode|Mode 1 is password based, mode 2 is redirect based.|
-|Redirect|The redirect server information, all players connecting without reserved slot access when the server has no free slots will be redirected here.|
+|Redirect|The redirect server information, all players connecting without reserved slot access when the server has no free slots will be redirected to one of these servers.|
+
+** The redirect server format
+In order to set up multiple redirect servers, you need to add to the "Redirect" array. For example:
+
+#+BEGIN_EXAMPLE
+"Redirect":
+    [
+        {
+            "IP": "127.0.0.1",
+            "Port": "27015",
+            "Password": "",
+            "ReservedSlots": 0
+        },
+        {
+            "IP": "127.0.0.1",
+            "Port": "27025",
+            "Password": "",
+            "ReservedSlots": 2
+        }
+    ]
+#+END_EXAMPLE
+
+This will provide two possible servers to check when redirecting a client. Notice the "ReservedSlots" setting. You need to set this to how many reserved slots you have configured on the other server so the plugin knows how many slots are truly free on it. Otherwise it may send the player to a server with only reserved slots free and repeat the process there.
