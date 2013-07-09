@@ -1,4 +1,11 @@
 ## Workshop addon changelog
+### Revision 100 - 09/07/13
+- Adverts now support colours, and can be placed at the top or bottom of the screen as well as in the chat.
+- The redirect reserved slots method can now support multiple servers and will check for slots in each and try and redirect a player to a server with slots free and not empty if possible.
+- The server switcher menu in the vote menu will now display player counts.
+- If an ELO vote fails to connect to NS2Stats twice in a row, the balance mode will switch to the fallback mode for the remainder of the map.
+- Fixed a bug in the commands processing hook that stopped chat commands from working.
+
 ### Revision 99 - 08/07/13
 - Fixed the "All talk is enabled." text showing regardless of all talk settings.
 - Score and KDR based randomising now stores a record of previous rounds and averages the data for balancing players. This data will persist between map changes. The amount of rounds to store is configured with the "MaxStoredRounds" setting.
