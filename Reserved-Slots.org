@@ -5,7 +5,7 @@ There are two modes of operation available:
 
 1. Password based. When the server fills up all available open slots, a password is added to the server. This password will remain until the server has free, non reserved slots again.
 
-2. Redirect based. When a player connects into a reserved slot and does not have access, they are redirected to the server set in the config. Use this method if you host more than one server, so you can redirect the player to a server with room.
+2. Redirect based. When a player connects into a reserved slot and does not have access, they are redirected to one of the servers set in the config. Use this method if you host more than one server, so you can redirect the player to a server with room. This method will attempt to send them to an optimal server, with free slots but not too empty.
 
 In order to get certain players to use up a reserved slot, you should give them access to *sh_reservedslot*. This is best explained by an example. Say you have a 24 slot server, with 2 reserved slots. A player with access to sh_reservedslot joins when the server has 16/24 players. Now the server will lock when it reaches 23/24 as this player has used up a reserved slot. When they leave, the server will lock at 22/24.
 
