@@ -35,6 +35,8 @@ The file should be called "Adverts.json" and should be placed in the directory d
 - "Interval" determines how much time (in seconds) between messages.
 - "Adverts" is a list of messages. These will be displayed one at a time, in order.
 
+*The format for adverts has been updated, but you can still use the old format if you wish. You only need to change it if you want to change the colours or type of the messages.*
+
 Each advert should be a table as in the default config. There are two values that "Type" can take, "chat" and "csay". If you are using "csay", then you can add an extra key, "Position", with the value "top" or "bottom" to position the text. For example:
 
 #+BEGIN_EXAMPLE
