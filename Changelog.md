@@ -1,4 +1,9 @@
 ## Workshop addon changelog
+### Revision 101 - 10/07/13
+- Fixed a client side error in error handling.
+- Fixed a typo in the reserved slots plugin that could break the redirect method if no response was received from server queries.
+- Added the option "MoveToReadyRoomOnWarn" to the AFK kick plugin. This will move an AFK player to the ready room when they are warned.
+
 ### Revision 100 - 09/07/13
 - Adverts now support colours, and can be placed at the top or bottom of the screen as well as in the chat. See here: https://github.com/Person8880/Shine/wiki/Adverts
 - The redirect reserved slots method can now support multiple servers and will check for slots in each. It will try to redirect a player to a server with slots free and not empty if possible.
