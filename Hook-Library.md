@@ -28,6 +28,10 @@ MapChange()
 
 OnBuildingRecycled( Building, ID )
 
+OnCommanderNotify( LocationID, TechID )
+
+OnCommanderTechTreeAction( TechNode, Position, Normal, IsCommanderPicked, Orientation, Entity, Trace )
+
 OnConstructInit( Building )
 
 OnCycleMap() --Return a value to stop the map cycling, called when the map cycle system tries to change map.
@@ -53,9 +57,13 @@ Think( DeltaTime ) --UpdateClient NS2 event.
 
 OnMapLoad() --Called once the map's loaded.
 
+OnResolutionChanged( OldX, OldY, NewX, NewY ) --Called on screen resolution change.
+
 PlayerKeyPress( Key, Down, Amount ) --Called when a player presses a key. Return true to halt the input from going any further.
 
 PlayerType( Char ) --Called for typing into text elements, return true to halt the input from going any further.
+
+StartChat( TeamOnly ) --Called when the player is starting to text chat.
 ```
 
 ## Shine.Hook.Add
