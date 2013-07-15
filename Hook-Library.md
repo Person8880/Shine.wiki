@@ -53,8 +53,6 @@ Think( DeltaTime )
 UpdatePregame( Gamerules, TimePassed ) --Return a value to override the default function.
 
 --Client hooks:
-Think( DeltaTime ) --UpdateClient NS2 event.
-
 OnMapLoad() --Called once the map's loaded.
 
 OnResolutionChanged( OldX, OldY, NewX, NewY ) --Called on screen resolution change.
@@ -64,6 +62,8 @@ PlayerKeyPress( Key, Down, Amount ) --Called when a player presses a key. Return
 PlayerType( Char ) --Called for typing into text elements, return true to halt the input from going any further.
 
 StartChat( TeamOnly ) --Called when the player is starting to text chat.
+
+Think( DeltaTime ) --UpdateClient NS2 event.
 ```
 
 ## Shine.Hook.Add
