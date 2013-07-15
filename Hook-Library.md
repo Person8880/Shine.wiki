@@ -28,9 +28,9 @@ MapChange()
 
 OnBuildingRecycled( Building, ID )
 
-OnCommanderNotify( LocationID, TechID )
+OnCommanderNotify( Commander, LocationID, TechID )
 
-OnCommanderTechTreeAction( TechNode, Position, Normal, IsCommanderPicked, Orientation, Entity, Trace )
+OnCommanderTechTreeAction( Commander, TechNode, Position, Normal, IsCommanderPicked, Orientation, Entity, Trace )
 
 OnConstructInit( Building )
 
