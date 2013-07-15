@@ -70,7 +70,7 @@ Think( DeltaTime ) --UpdateClient NS2 event.
 
     Shine.Hook.Add( string HookName, string UniqueID, function HookFunction [, int Priority ] )
 
-Registers a function under the given unique ID to the given hook. This function will be run when this hook is called and passed any arguments that were passed to Call. Priority is an optional value between -20 and 20, the default value is 0. The hook with the lowest priority is run first.
+Registers a function under the given unique ID to the given hook. This function will be run when this hook is called and passed any arguments that were passed to Call. Priority is an optional value between -20 and 20, the default value is 0. The hook with the lowest priority value is run first.
 
 ### Example:
 
