@@ -10,6 +10,8 @@ The vote random plugin offers a vote to force random teams either for a set dura
 
 4. Past KDR based. Same as the score based, except it stores and uses each player's kill to death ratio to balance the teams. Anyone with a past KDR of 0 is randomised.
 
+For score and KDR based, data is stored in a JSON file for the past 3 rounds by default. This means that balancing works even after map changes, as it still has the last rounds of data.
+
 If you wish to make a player immune to being forced onto a team, give them access to *sh_randomimmune*.
 
 ** Config
