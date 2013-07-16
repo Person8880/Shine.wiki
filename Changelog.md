@@ -1,4 +1,7 @@
 ## Workshop addon changelog
+### Revision 103 - 16/07/13
+- Fixed client side plugins (the chatbox) not loading.
+
 ### Revision 102 - 15/07/13
 - Added extra hooks for commanders to the AFK kick plugin to avoid kicking when a commander is active but not moving their view.
 - Added a chatbox plugin. This plugin is completely client side and must be manually enabled by typing sh_chatbox into the console. Once enabled, it will be auto loaded on any server running Shine. Typing sh_chatbox into the console again will disable it and remove the auto loading.
