@@ -6,6 +6,7 @@
 - Fixed an incorrect error message when attempting to RTV with a vote in progress.
 - Overhauled the vote menu to allow it to be extended easier.
 - Significantly reduced the network traffic from the server switch plugin.
+- Fixed unique welcome messages no longer showing after the first time.
 
 ### Revision 103 - 16/07/13
 - Fixed client side plugins (the chatbox) not loading.
