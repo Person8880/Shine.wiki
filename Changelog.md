@@ -1,4 +1,12 @@
 ## Workshop addon changelog
+### Revision 104 - 22/07/13
+- Fixed the ELO vote failing to fallback if NS2Stats did not respond.
+- Fixed the message after a failed ELO vote stops enforcing teams, saying that ELO based teams were disabled instead of the fallback method.
+- Made ELO vote failure messages clearer to players, rather than just stating it failed.
+- Fixed an incorrect error message when attempting to RTV with a vote in progress.
+- Overhauled the vote menu to allow it to be extended easier.
+- Significantly reduced the network traffic from the server switch plugin.
+
 ### Revision 103 - 16/07/13
 - Fixed client side plugins (the chatbox) not loading.
 
