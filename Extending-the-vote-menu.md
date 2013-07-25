@@ -7,6 +7,8 @@ The vote menu is stored under
 Shine.VoteMenu
 ```
 
+Note that all these functions are client side only.
+
 ## VoteMenu:AddPage
 This will add a page to the vote menu.
 
