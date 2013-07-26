@@ -20,7 +20,7 @@ The file should be called “NameFilter.json” and should be placed in the dire
 |------+-----------|
 |Filters|A list of regex patterns to check for in player names. The "Excluded" part should be the NS2ID of the player that owns the name. This player will not be checked against this pattern.|
 |FilterAction|There are 3 available actions. 1 will rename the player to a random string, 2 will kick the player and 3 will ban the player.|
-|BanLength|If FilterAction is set to 3, then this is the time in minutes the player will be banned for a filtered name match.|
+|BanLength|If FilterAction is set to 3, then this is the time in minutes the player will be banned for a filtered name match. Set to 0 for permanent.|
 
 ** Console commands
 
