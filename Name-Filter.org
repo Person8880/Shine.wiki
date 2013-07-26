@@ -2,7 +2,7 @@
 The name filter plugin allows you to specify certain names that should be restricted to one player only. This can help to stop someone impersonating an admin while there are no real admins present.
 
 For an explanation of the regex syntax (it's Lua's regex, not the same as other languages), see here:
-http://lua-users.org/wiki/PatternsTutorial
+[[http://lua-users.org/wiki/PatternsTutorial][http://lua-users.org/wiki/PatternsTutorial]]
 
 ** Config
 The config looks something like this:
