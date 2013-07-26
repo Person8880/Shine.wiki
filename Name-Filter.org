@@ -2,7 +2,7 @@
 The name filter plugin allows you to specify certain names that should be restricted to one player only. This can help to stop someone impersonating an admin while there are no real admins present.
 
 ** Config
-The default config looks something like this:
+The config looks something like this:
 
 #+BEGIN_EXAMPLE
 {
