@@ -1,4 +1,10 @@
 ## Workshop addon changelog
+### Revision 105 - 26/07/13
+- Added a name filter plugin. Allows you to add regex patterns to blacklist from all but one player to help prevent impersonation of ranked players. I'll document how to set it up shortly.
+- Added "IgnoreAutoCycle" option to the map vote plugin. Maps in this list will be skipped when they would be the next map, but were not voted for.
+- Fixed time strings being blank when the time value was between 0 and 1.
+- Fixed the vote menu popping up when the screen resolution changes.
+
 ### Revision 104 - 22/07/13
 - Fixed the ELO vote failing to fallback if NS2Stats did not respond.
 - Fixed the message after a failed ELO vote stops enforcing teams, saying that ELO based teams were disabled instead of the fallback method.
