@@ -1,6 +1,6 @@
 ## Workshop addon changelog
 ### Revision 105 - 26/07/13
-- Added a name filter plugin. Allows you to add regex patterns to blacklist from all but one player to help prevent impersonation of ranked players. I'll document how to set it up shortly.
+- Added a name filter plugin. Allows you to add regex patterns to blacklist from all but one player to help prevent impersonation of ranked players. See here: https://github.com/Person8880/Shine/wiki/Name-Filter
 - Added "IgnoreAutoCycle" option to the map vote plugin. Maps in this list will be skipped when they would be the next map, but were not voted for.
 - Fixed time strings being blank when the time value was between 0 and 1.
 - Fixed the vote menu popping up when the screen resolution changes.
