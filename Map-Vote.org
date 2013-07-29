@@ -57,7 +57,8 @@ The default config looks something like this:
     "GetMapsFromMapCycle": true,
     "ForceChange": 60,
     "CycleOnEmpty": false,
-    "EmptyPlayerCount": 0
+    "EmptyPlayerCount": 0,
+    "RoundLimit": 0
   }
 #+END_EXAMPLE
 
@@ -92,6 +93,7 @@ The file should be called "MapVote.json" and should be placed in the directory d
 |ForceChange|Time in seconds left in the current map which should force a change to the next one. The default of 60 means that if a round ends with less than 1 minute remaining, the map will change.|
 |CycleOnEmpty|Sets whether the map should automatically advance to the next in the cycle if the server is empty and the map is past its timelimit.|
 |EmptyPlayerCount|When there is less than or equal to this many players on the server, the "CycleOnEmpty" setting considers the server empty.|
+|RoundLimit|Sets the maximum number of rounds allowed on the map. This overrides time based cycling and forces there to be this many rounds before a map cycle/vote.|
 
 ** Commands
 |Command|Chat Command|Arguments|Description|
