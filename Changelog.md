@@ -1,4 +1,12 @@
 ## Workshop addon changelog
+### Revision 106 - 29/07/13
+- Fixed Shine blocking unrecognised chat commands.
+- Fixed the pregame plugin halting the game forever if the round was reset after the map time has passed.
+- Added notification when using the sh_alltalk command.
+- Added round based map cycling to the map vote plugin. Map voting will occur when the round limit is reached. Extending the map will extend it for one more round.
+- Updated the badges plugin for the latest badges mod version.
+- ELO based sorting will now sort the top 8 players based on ELO only. Other players will be sorted using the "FallbackMode" method. This is to help prevent teams being the same all the time.
+
 ### Revision 105 - 26/07/13
 - Added a name filter plugin. Allows you to add regex patterns to blacklist from all but one player to help prevent impersonation of ranked players. See here: https://github.com/Person8880/Shine/wiki/Name-Filter
 - Added "IgnoreAutoCycle" option to the map vote plugin. Maps in this list will be skipped when they would be the next map, but were not voted for.
