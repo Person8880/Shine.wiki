@@ -2,6 +2,7 @@
 ### Revision 106 - 29/07/13
 - Fixed Shine blocking unrecognised chat commands.
 - Fixed the pregame plugin halting the game forever if the round was reset after the map time has passed.
+- Fixed the pregame plugin displaying "Marines have a commander" message after a round reset instead of the time remaining until round start.
 - Added notification when using the sh_alltalk command.
 - Added round based map cycling to the map vote plugin. Map voting will occur when the round limit is reached. Extending the map will extend it for one more round. To enable, set the "RoundLimit" option. This will override time based cycling.
 - Updated the badges plugin for the latest badges mod version.
