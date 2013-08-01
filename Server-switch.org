@@ -1,8 +1,6 @@
 ** Overview
 Provides a way for clients to switch between pre-defined servers. The plugin will add a button to the vote menu which will display all available servers to switch to.
 
-I hope that one day I might be able to query the server status directly from the NS2 web-admin, but for now it seems the Lua HTTP functions in NS2 can't authenticate with it so receive a blank string.
-
 ** Config
 The default config file should look something like this:
 
