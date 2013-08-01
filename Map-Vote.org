@@ -52,7 +52,7 @@ The default config looks something like this:
     "MinPlayers": 10,
     "EnableNextMapVote": true,
     "EnableRTV": true,
-    "NextMapVote": 0.5,
+    "NextMapVote": 1,
     "MaxExtends": 1,
     "GetMapsFromMapCycle": true,
     "ForceChange": 60,
