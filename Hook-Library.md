@@ -2,6 +2,7 @@
 The hook library provides a more advanced hooking mechanism for NS2's event hooks and for other parts of the game. Note that plugins can hook by adding the hook name as a method in their table, they do not need to use Shine.Hook directly.
 
 ## Available hooks:
+You can add more events using the `SetupClassHook` and `SetupGlobalHook` functions.
 ```lua
 --Server hooks:
 CanPlayerHearPlayer( Gamerules, Listener, Speaker ) --Return true to allow, false to deny.
