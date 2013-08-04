@@ -1,4 +1,10 @@
 ## Workshop addon changelog
+### Revision 107 - 04/08/13
+- Fixed a script error in the map vote plugin.
+- Map vote buttons now show the number of votes the map has received.
+- Fixed the ready room plugin moving AFK players.
+- Added a third reserved slot mode. Similar to the original password mode, this mode will check players for the sh_reservedslot access flag and kick out those without it that join a passworded slot.
+
 ### Revision 106 - 29/07/13
 - Fixed Shine blocking unrecognised chat commands.
 - Fixed the pregame plugin halting the game forever if the round was reset after the map time has passed.
