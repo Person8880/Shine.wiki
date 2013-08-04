@@ -1,11 +1,13 @@
 ** Overview
 The reserved slots plugin allows you to reserve a set amount of player slots for certain players.
 
-There are two modes of operation available:
+There are three modes of operation available:
 
 1. Password based. When the server fills up all available open slots, a password is added to the server. This password will remain until the server has free, non reserved slots again.
 
 2. Redirect based. When a player connects into a reserved slot and does not have access, they are redirected to one of the servers set in the config. Use this method if you host more than one server, so you can redirect the player to a server with room. This method will attempt to send them to an optimal server, with free slots but not too empty.
+
+3. Password based with extra enforcing. The password is applied in the same way as the first mode, but if a player manages to join a passworded slot without access to sh_reservedslot, they are kicked out.
 
 In order to get certain players to use up a reserved slot, you should give them access to *sh_reservedslot*. This is best explained by an example. Say you have a 24 slot server, with 2 reserved slots. A player with access to sh_reservedslot joins when the server has 16/24 players. Now the server will lock when it reaches 23/24 as this player has used up a reserved slot. When they leave, the server will lock at 22/24.
 
@@ -35,7 +37,7 @@ The file should be called "ReservedSlots.json" and should be placed in the direc
 |------+-----------|
 |Slots|Determines how many slots to hold as reserved.|
 |Password|The password to set on the server when only reserved slots are free.|
-|Mode|Mode 1 is password based, mode 2 is redirect based.|
+|Mode|Modes are as stated above, either 1, 2 or 3.|
 |Redirect|The redirect server information, all players connecting without reserved slot access when the server has no free slots will be redirected to one of these servers.|
 
 ** The redirect server format
