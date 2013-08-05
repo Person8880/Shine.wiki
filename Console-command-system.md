@@ -4,7 +4,7 @@ The console and chat command system in Shine was made to make defining commands 
 First of all, you need to make a function that you want to run whenever the command is issued. **For server side commands, the first argument passed to a command's function is the client running it. For client commands, only your defined arguments are passed to it.**
 
 ### Registering the command
-Once you have your function, register it as a Shine command with `Shine:RegisterCommand()`. This takes up to 5 arguments.
+Once you have your function, register it as a Shine command with `Shine:RegisterCommand()`. This takes up to 5 arguments. For adding commands to plugins, it's usually better to use `Plugin:BindCommand()`, it takes the same arguments and will deal with storing and removing the commands on plugin unload for you.
 
 ```lua
 local CommandObj = Shine:RegisterCommand( CommandName, ChatCommand, Function, AllowEveryone, ForceSilent )
