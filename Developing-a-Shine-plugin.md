@@ -133,17 +133,25 @@ This will automatically be hooked to Shine's 'Think' hook, which is NS2's 'Updat
 Plugin hooks take priority over hooks registered with Shine.Hook.Add(), apart from certain key hooks.
 
 ## Adding console/chat commands
-Console and chat commands are a breeze to add. The way I like to do it is create them in a Plugin:CreateCommands() function, but feel free to make them how you want. Just be sure to have a record of them and to remove them in the Plugin:Cleanup() function, otherwise your plugin won't unload correctly when a player uses sh_unloadplugin.
+Console and chat commands are a breeze to add. The way I like to do it is create them in a Plugin:CreateCommands() function, but feel free to make them where you want.
 
 ```lua
 function Plugin:CreateCommands()
-    self.Commands = {}
-    local Commands = self.Commands
-
     local function PrintCount( Client )
         Shine:AdminPrint( Client, tostring( self.Count ) )
     end
-    Commands.PrintCount = Shine:RegisterCommand( "sh_printcount", "printcount", PrintCount )
+    local Command = self:BindCommand( "sh_printcount", "printcount", PrintCount )
+    Command:Help( "Prints the current count." ) 
+end
+```
+
+Commands created using `Plugin:BindCommand()` will be removed for you on plugin shutdown, unless you've defined `Plugin:Cleanup()`. To have them auto removed with your `Plugin:Cleanup()`, you can do something like this:
+
+```lua
+function Plugin:Cleanup()
+    self.BaseClass.Cleanup( self )
+
+    --Your extra stuff here.
 end
 ```
 
