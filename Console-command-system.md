@@ -4,10 +4,12 @@ The console and chat command system in Shine was made to make defining commands 
 First of all, you need to make a function that you want to run whenever the command is issued. **For server side commands, the first argument passed to a command's function is the client running it. For client commands, only your defined arguments are passed to it.**
 
 ### Registering the command
-Once you have your function, register it as a Shine command with `Shine:RegisterCommand()`. This takes up to 5 arguments. For adding commands to plugins, it's usually better to use `Plugin:BindCommand()`, it takes the same arguments and will deal with storing and removing the commands on plugin unload for you.
+Once you have your function, register it as a Shine command with `Plugin:BindCommand()`.
 
 ```lua
-local CommandObj = Shine:RegisterCommand( CommandName, ChatCommand, Function, AllowEveryone, ForceSilent )
+function Plugin:CreateCommands()
+    local CommandObj = self:BindCommand( CommandName, ChatCommand, Function, AllowEveryone, ForceSilent )
+end
 ```
 
 First argument should be the console command you want to bind to this function. The second argument should be a single string or a table of strings which, when typed into chat as a command, will trigger this function. The third argument is the function to run.
@@ -39,11 +41,17 @@ Numbers can have a minimum `Min = Value`, maximum `Max = Value` and be set to ro
 Shine also supports creating commands on the client, but the argument types are more limited. Creating client commands must be done on the client side, in client.lua or shared.lua.
 
 ```lua
---Creating
+--Creating a standalone client command
 local CommandObj = Shine:RegisterClientCommand( CommandName, Function )
 CommandObj:AddParam{ Type = TypeName, ... }
 
---Deleting
+--Creating a command for a plugin client side
+function Plugin:CreateCommands()
+    local CommandObj = self:BindCommand( CommandName, Function )
+    CommandObj:AddParam{ Type = TypeName, ... }
+end
+
+--Deleting a standalone client command
 Shine:RemoveClientCommand( CommandName )
 ```
 
