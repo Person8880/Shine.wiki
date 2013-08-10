@@ -1,4 +1,10 @@
 ## Workshop addon changelog
+### Revision 108/109 - 10/08/13
+- Fixed the vote menu remaining open after pressing escape or logging out of a command structure.
+- Updated the NS2/DAK user data converter to handle badge entries and remap commands.
+- Fixed a few minor issues in the server switcher plugin.
+- Moved the MotD window code to use my GUI codebase rather than relying on NS2's.
+
 ### Revision 107 - 04/08/13
 - Fixed a script error in the map vote plugin.
 - Map vote buttons now show the number of votes the map has received.
