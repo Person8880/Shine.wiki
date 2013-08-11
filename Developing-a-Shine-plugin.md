@@ -54,12 +54,21 @@ At the top of the plugin's file, you need to make the plugin's table. For shared
 
 Following this, you can define the plugin's version server side for when people use sh_listplugins. This is optional, it will default to "1.0".
 
-Next you need to decide if the plugin is going to have a config file or not. If it will, you need to define Plugin.HasConfig = true. Configs work on both the server and the client side, so you can have config files for each. If you want separate files for each side, then define the config names in the server.lua and client.lua files instead of in shared.lua. More detail on config file setup is below.
+Next you need to decide if the plugin is going to have a config file or not. If it will, you need to define Plugin.HasConfig = true. Configs work on both the server and the client side, so you can have config files for each. If you want separate files for each side, then define the config names in the server.lua and client.lua files instead of in shared.lua.
 
 ```lua
 local Plugin = {}
 Plugin.Version = "1.0"
+
+Plugin.HasConfig = true --Does this plugin have a config file?
+Plugin.ConfigName = "Example.json" --What's the name of the file?
+Plugin.DefaultConfig = { --What's the default config setup?
+    DoYouLikeCake = true
+}
+Plugin.CheckConfig = true --Should we check for missing/unused entries when loading?
 ```
+
+You can also load configs from the web or some other method, you will need to create your own Plugin:LoadConfig() function which will override the default. This function is called before Initialise and should not depend on anything other than the file it is loading from.
 
 ## Required functions
 Once you have the variables above set, you need to define a few mandatory functions. 
@@ -81,32 +90,16 @@ function Plugin:Initialise()
 end
 ```
 
-### Plugin:LoadConfig()
-This function, as well as Plugin:SaveConfig() and Plugin:GenerateDefaultConfig() are now included in every plugin by default. You merely need to set a few values in the plugin table and the rest is handled for you.
-
-```lua
-Plugin.HasConfig = true --Does this plugin have a config file?
-Plugin.ConfigName = "Example.json" --What's the name of the file?
-Plugin.DefaultConfig = { --What's the default config setup?
-    DoYouLikeCake = true
-}
-Plugin.CheckConfig = true --Should we check for missing/unused entries when loading?
-```
-
-You can also load configs from the web or some other method, you will need to create your own Plugin:LoadConfig() function which will override the default. This function is called before Initialise and should not depend on anything other than the file it is loading from.
-
 ### Plugin:Cleanup()
-This function is called when the plugin is unloaded. This should be where you remove any registered console commands and cleanup any running tasks from your plugin. There's no need to worry about hooks unless you used Shine.Hook.Add(), Shine won't run hooks from disabled plugins. Again, this is required on both the client and server parts of a plugin if it has them.
+This function is called when the plugin is unloaded. By default, it removes any commands bound to the plugin with Plugin:BindCommand(). If you have more to cleanup, then you will want to define the function and call the base class cleanup to clean up your bound commands, i.e
 
 ```lua
 function Plugin:Cleanup()
-    for _, Command in pairs( self.Commands ) do
-        Shine:RemoveCommand( Command.ConCmd, Command.ChatCmd )
-    end
+    --Cleanup your extra stuff like timers, data etc.
 
-    self.Enabled = false
+    self.BaseClass.Cleanup( self )
 end
-```
+``` 
 
 ### Shine:RegisterExtension()
 Finally, at the very bottom of the file after defining everything, you need to register the extension. If you are making a shared plugin with a shared.lua file, you must register the plugin in the shared.lua file. It will then pass the table you've registered here to the client.lua and server.lua files as the global 'Plugin' value.
@@ -143,14 +136,6 @@ function Plugin:CreateCommands()
 end
 ```
 
-Commands created using `Plugin:BindCommand()` will be removed for you on plugin shutdown, unless you've defined `Plugin:Cleanup()`. To have them auto removed with your `Plugin:Cleanup()`, you can do something like this:
-
-```lua
-function Plugin:Cleanup()
-    self.BaseClass.Cleanup( self )
-
-    --Your extra stuff here.
-end
-```
+Commands created using `Plugin:BindCommand()` will be removed for you on plugin shutdown providing you didn't define `Plugin:Cleanup()` or you call the base class cleanup in it (see the Plugin:Cleanup() section above).
 
 I cover the console/chat command system in [greater detail here.](https://github.com/Person8880/Shine/wiki/Console-command-system)
