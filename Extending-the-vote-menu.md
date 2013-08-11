@@ -64,14 +64,14 @@ This will add a button to the side buttons.
 The text should be what text you want the button to have. The `OnClick` function is run when the button is clicked.
 
 ## VoteMenu:AddTopButton
-This will add a button to the top of the menu. There can only be one bottom button.
+This will add a button to the top of the menu. There can only be one top button.
 
     Shine.VoteMenu:AddTopButton( string Text, function OnClick )
 
 The arguments serve the same purpose as for the side buttons.
 
 ## VoteMenu:AddBottomButton
-This will add a button to the bottom of the menu. There can only be one top button.
+This will add a button to the bottom of the menu. There can only be one bottom button.
 
     Shine.VoteMenu:AddBottomButton( string Text, function OnClick )
 
