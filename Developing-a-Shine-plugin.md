@@ -11,9 +11,7 @@ Server side only:
 Shared/client side:
 
 - extensions/pluginname/client.lua - This is only loaded on the client.
-
 - extensions/pluginname/shared.lua - This is loaded on both the server and the client.
-
 - extensions/pluginname/server.lua - This is only loaded on the server.
 
 You do not need all three of those files, but at least one of shared.lua and client.lua must be present to load on the client.
@@ -48,7 +46,7 @@ The load process then stops here, and waits for the server to confirm that the p
 
 ### Client only plugins (i.e plugins with only a client.lua file) will again load differently.
 1. Load the client.lua file in the plugin's folder.
-2. Wait to be told to enable. Either the server or a client side command can be used to enable the plugin.
+2. Wait to be told to enable. A client side command can be used to enable the plugin.
 3. Enabling works as before, running Plugin:LoadConfig() if Plugin.HasConfig = true and returning Plugin:Initialise().
 
 ## Important variables
