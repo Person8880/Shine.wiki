@@ -99,7 +99,7 @@ function Plugin:Cleanup()
 
     self.BaseClass.Cleanup( self )
 end
-``` 
+```
 
 ### Shine:RegisterExtension()
 Finally, at the very bottom of the file after defining everything, you need to register the extension. If you are making a shared plugin with a shared.lua file, you must register the plugin in the shared.lua file. It will then pass the table you've registered here to the client.lua and server.lua files as the global 'Plugin' value.
