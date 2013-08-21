@@ -1,4 +1,11 @@
 ## Workshop addon changelog
+### Revision 110 - 21/08/13
+- Pregame plugin will auto disable when running certain gameplay affecting mods such as Xenoswarm.
+- Fixed a potential issue in multi-user targetting when the player using the command does not have permission to target everyone given.
+- Tweaked voting slightly, the last vote is no longer shown.
+- Added support for defining multiple user groups for a single user. Users with multiple groups get their permission data from each group.
+- Checking permissions is now much faster.
+
 ### Revision 108/109 - 10/08/13
 - Fixed the vote menu remaining open after pressing escape or logging out of a command structure.
 - Updated the NS2/DAK user data converter to handle badge entries and remap commands.
