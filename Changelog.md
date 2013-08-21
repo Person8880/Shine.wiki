@@ -1,4 +1,9 @@
 ## Workshop addon changelog
+### Revision 112 - 21/08/13
+- Reverted user data loading and saving changes to hopefully fix instability.
+- Fixed the badges plugin not reloading badge data when user data reloads.
+- Potentially fixed an issue with reserved slots redirect redirecting the wrong person.
+
 ### Revision 110/111 - 21/08/13
 - Pregame plugin will auto disable when running certain gameplay affecting mods such as Xenoswarm.
 - Fixed a potential issue in multi-user targetting when the player using the command does not have permission to target everyone given.
