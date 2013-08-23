@@ -1,4 +1,10 @@
 ## Workshop addon changelog
+### Revision 113 - 23/08/13
+- Stopped the logging plugin from logging cyst creation, it contributed to a significant amount of the total log size.
+- Made the server switcher more reliable.
+- Fixed a few bugs in the reserved slots plugin.
+- Fixed a script error in the vote surrender plugin when the game passes a player on the spectator or ready room team through the concede vote.
+
 ### Revision 112 - 21/08/13
 - Reverted user data loading and saving changes to hopefully fix instability.
 - Fixed the badges plugin not reloading badge data when user data reloads.
