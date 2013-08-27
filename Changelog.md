@@ -1,4 +1,7 @@
 ## Workshop addon changelog
+### Revision 114 - 27/08/13
+- Prevented the ClientConnect event from firing multiple times for one player.
+
 ### Revision 113 - 23/08/13
 - Stopped the logging plugin from logging cyst creation, it contributed to a significant amount of the total log size.
 - Made the server switcher more reliable.
