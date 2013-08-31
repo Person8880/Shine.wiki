@@ -1,4 +1,7 @@
 ## Workshop addon changelog
+### Revision 117 - 31/08/13
+- Fixed config paths using \ instead of /, which does not work on Linux.
+
 ### Revision 115/116 - 29/08/13
 - Reserved slots completely rewritten. Now denies on connection, meaning players do not have to load all the way in to find out a slot is reserved.
 - Added skill ranking based randomising, uses the game's built in skill ranking to balance the teams.
