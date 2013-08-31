@@ -23,10 +23,10 @@ The base config file will be stored in *config://shine/BaseConfig.json* or *conf
       "pingtracker": false,
     },
     "EnableLogging": true,
-    "LogDir": "config://shine\\logs\\",
+    "LogDir": "config://shine/logs/",
     "DateFormat": "dd-mm-yyyy",
     "TimeOffset": 0,
-    "ExtensionDir": "config://shine\\plugins\\",
+    "ExtensionDir": "config://shine/plugins/",
     "GetUsersFromWeb": false,
     "UsersURL": "http://www.yoursite.com/users.json",
     "RefreshUsers": false,
@@ -43,7 +43,7 @@ The base config file will be stored in *config://shine/BaseConfig.json* or *conf
 |------+-----------|
 |ActiveExtensions|This determines which plugins to load on startup. You may load as many or as few as you want.|
 |EnableLogging|This enables Shine's logging system, which stores log files by date in the LogDir directory.|
-|LogDir|If Shine's logging system is enabled, then log files will be stored here. Note that subfolders should be denoted with \\\ as they are in the default setting.|
+|LogDir|If Shine's logging system is enabled, then log files will be stored here. Make sure you keep the trailing /.|
 |DateFormat|This determines how Shine should format the date in logs. For Americans, you would use mm-dd-yyyy.|
 |TimeOffset|This determines the time offset from GMT/UTC for log files.|
 |ExtensionDir|This determines where to save the config files for Shine's plugins.|
