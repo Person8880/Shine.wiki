@@ -1,4 +1,11 @@
 ## Workshop addon changelog
+### Revision 118 - 01/09/13
+- Fixed a bug in the skill rank based and NS2Stats ELO based sorting which would add certain players to the sorting list twice, causing team imbalances and commanders to be switched when they're set to be ignored.
+- Fixed a bug in the "AlwaysEnabled" option for randomising teams that would cause it to run repeatedly.
+- Added a config file to the logging plugin, with options for what to log. By default it logs everything it can, as it has done in the past.
+- The map vote plugin will auto-disable voting if only one map is present in the map cycle/voting list.
+- Fixed using Windows based paths for client plugin config files.
+
 ### Revision 117 - 31/08/13
 - Fixed config paths using \ instead of /, which does not work on Linux.
 
