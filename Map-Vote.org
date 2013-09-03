@@ -107,3 +107,16 @@ The file should be called "MapVote.json" and should be placed in the directory d
 |sh_veto|!veto|N/A|Cancels a map change from a successful map vote.|
 |sh_forcemapvote|!forcemapvote|N/A|Force starts an RTV vote if possible.|
 
+** Defining min/max player counts
+To define a minimum and/or maximum player count required for a map, you need to edit your MapCycle.json file.
+
+#+BEGIN_EXAMPLE
+{
+  "mode": "order",
+  "maps": [ "ns2_biodome", "ns2_docking", "ns2_mineshaft", "ns2_refinery", "ns2_summit", "ns2_tram", { "ns2_veil", "max": 14 }, { "ns2_descent", "min": 14 } ],
+  "time": 30,
+  "mods": [ "706d242" ]
+}
+#+END_EXAMPLE
+
+For maps you want to limit, make them a table entry in the maps list, and use the "min" and "max" values.
