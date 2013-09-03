@@ -113,10 +113,19 @@ To define a minimum and/or maximum player count required for a map, you need to 
 #+BEGIN_EXAMPLE
 {
   "mode": "order",
-  "maps": [ "ns2_biodome", "ns2_docking", "ns2_mineshaft", "ns2_refinery", "ns2_summit", "ns2_tram", { "ns2_veil", "max": 14 }, { "ns2_descent", "min": 14 } ],
+  "maps": [ 
+    "ns2_biodome",
+    "ns2_docking",
+    "ns2_mineshaft",
+    "ns2_refinery",
+    "ns2_summit",
+    "ns2_tram",
+    { "ns2_veil", "max": 14 },
+    { "ns2_descent", "min": 14 }
+  ],
   "time": 30,
   "mods": [ "706d242" ]
 }
 #+END_EXAMPLE
 
-For maps you want to limit, make them a table entry in the maps list, and use the "min" and "max" values.
+For maps you want to limit, make them a table entry in the maps list, and set the "min" and "max" values.
