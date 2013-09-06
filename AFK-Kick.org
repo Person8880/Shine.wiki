@@ -12,8 +12,9 @@ The default config file should look something like this:
     "WarnTime": 5,
     "MoveToReadyRoomOnWarn": false,
     "Delay": 1,
-    "OnlyCheckOnStarted": false
-  }
+    "OnlyCheckOnStarted": false,
+    "IgnoreSpectators": false
+}
 #+END_EXAMPLE
 
 The file should be called "AFKKick.json" and should be placed in the directory defined as your plugin config directory (default is config://shine/plugins).
@@ -28,6 +29,7 @@ There are a few options available to tune the plugin to your liking.
 |MoveToReadyRoomOnWarn|Sets whether the player should be moved to the ready room when they are warned.|
 |Delay|Controls how long (in minutes) after a player joins the plugin should wait before starting to check them.|
 |OnlyCheckOnStarted|Controls whether to check only when a game is in progress, or all the time.|
+|IgnoreSpectators|Sets whether to exclude spectators from AFK checks.|
 
 ** Immunity
 If you wish to provide immunity to certain players, then give them access to the *sh_afk* command. This is not a console command, but if a user has permission to it they are immune to the AFK check.
