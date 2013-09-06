@@ -4,7 +4,7 @@ Plugin network messages provide an easier way to setup and deal with network mes
 ## Setting up network messages
 To register network messages for a plugin, you need to use the function `Plugin:AddNetworkMessage()`, in the `Plugin:SetupDataTable()` method. This method is also used to set up data table variables. 
 
-The difference between data table variables and these network messages is, that data table variables are automatically sent to all players and synced when changed. This is useful for networking things like gamestates, settings flags, but not useful for initiating a one time action.
+The difference between data table variables and these network messages is, that data table variables are automatically sent to all players and synced when changed. This is useful for networking things like gamestates, settings flags, but not useful for initiating a one time action. Network messages are sent only once at a time, and only to the players that they are set to send to.
 
 ```lua
 function Plugin:SetupDataTable()
