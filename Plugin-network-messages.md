@@ -50,7 +50,7 @@ The arguments to `Plugin:SendNetworkMessage()` on the client side are:
 3. Whether to send the data reliably.
 
 ## Receiving a message
-To receive a network message, make a function on the plugin's table, in the environment you set it to be received, called `Receive<Name>`. <Name> is the name of the message set when you added it.
+To receive a network message, make a function on the plugin's table, in the environment you set it to be received, called `Receive<Name>`. `<Name>` is the name of the message set when you added it.
 
 ```lua
 if Server then
