@@ -61,6 +61,7 @@ elseif Client then
     function Plugin:ReceiveServerTest( Data )
          self.Number = Data.Number
     end
+end
 ```
 
 When receiving on the server, there are two arguments, the client who sent the message, and the data. When receiving on the client, the only argument is the table of data from the network message.
