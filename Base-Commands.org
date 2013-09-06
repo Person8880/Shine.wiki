@@ -9,7 +9,8 @@ The default config will look something like this:
 {
     "AllTalk": false,
     "AllTalkPreGame": false,
-    "EjectVotesNeeded": 0.5
+    "EjectVotesNeeded": 0.5,
+    "DisableLuaRun": false
 }
 #+END_EXAMPLE
 
@@ -20,6 +21,7 @@ The file should be called "BaseCommands.json" and should be placed in the direct
 |AllTalk|Enables all talk, use this if you want all talk to always be enabled.|
 |AllTalkPreGame|Enables all talk during the pre game time, where both teams are waiting for commanders to be chosen. Once the game is about to start, it is disabled. Make sure the other setting is false when using this, otherwise all talk will always be enabled.|
 |EjectVotesNeeded|Sets the percentage of players on a team needed to vote to eject a commander. The default is 50%.|
+|DisableLuaRun|If set to true, the "sh_luarun" command will not be created.|
 
 ** Commands
 
@@ -50,4 +52,5 @@ The file should be called "BaseCommands.json" and should be placed in the direct
 |sh_csay|!csay|<message>|Displays a message in the top centre of every player's screen.|
 |sh_gag|!gag|<player> <duration>|Silences text chat from the given player for the given duration in seconds. If you don't specify a duration, it will last until map change or ungag.|
 |sh_ungag|!ungag|<player>|Allows the given player to use text chat again if they were gagged.|
+|sh_cheats|!cheats|N/A|Enables or disables cheats on the server.|
 
