@@ -14,6 +14,7 @@ end
 ```
 
 The arguments to `Plugin:AddNetworkMessage()` are:
+
 1. The name to give this network message, this is used later to send it, and to set up the receiving function.
 2. The table of data the network message will contain, this table is identical to those used in `Shared.RegisterNetworkMessage()`.
 3. The environment that's going to receive this message, either "Server" or "Client".
@@ -29,6 +30,7 @@ end
 ```
 
 The arguments to `Plugin:SendNetworkMessage()` on the server side are:
+
 1. The client(s) to send the message to. Either a ServerClient object, an array of ServerClients, or nil to send to everyone.
 2. The name of the network message, the same one used when adding it.
 3. The table of data to send.
@@ -42,6 +44,7 @@ end
 ```
 
 The arguments to `Plugin:SendNetworkMessage()` on the client side are:
+
 1. The name of the network message, the same one used when adding it.
 2. The table of data to send.
 3. Whether to send the data reliably.
