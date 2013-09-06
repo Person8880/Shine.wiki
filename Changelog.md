@@ -1,4 +1,18 @@
 ## Workshop addon changelog
+### Revision 120 - 07/09/13
+- Fixed a bug causing a large gap to appear at the top of the chat box when the message memory limit was exceeded.
+- The chatbox, MotD window and the votemenu now act smarter around each other (backend changes to the GUI code, added a proper window manager).
+- Fixed the chatbox being hidden behind commander UI elements.
+- Added "sh_cheats" command for toggling the server cheats value.
+- Added option to the AFK kick plugin to ignore spectators.
+- Added plugin network message framework to make using network messages with plugins far easier.
+
+### Revision 119 - 03/09/13
+- Added the "DisableLuaRun" option to the base commands plugin to disable the "sh_luarun" command.
+- Added the ability to assign badges per-user, by adding a "Badge" value to their user entry.
+- The skill ranking team balance mode will display the average skill rank of both teams after sorting.
+- Added the ability to define min and max player counts for maps, so you can prevent a cycle to a map if the server population is not within your defined range.
+
 ### Revision 118 - 01/09/13
 - Fixed a bug in the skill rank based and NS2Stats ELO based sorting which would add certain players to the sorting list twice, causing team imbalances and commanders to be switched when they're set to be ignored.
 - Fixed a bug in the "AlwaysEnabled" option for randomising teams that would cause it to run repeatedly.
