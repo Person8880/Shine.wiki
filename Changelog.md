@@ -1,4 +1,9 @@
 ## Workshop addon changelog
+### Revision 121 - 08/09/13
+- Fixed a logic error in the voterandom plugin that would cause it to move players to the ready room if the AFK kick plugin was enabled, rather than sorting them.
+- Added an option to the voterandom plugin to ignore spectators when sorting, called "IgnoreSpectators".
+- Added the ability to define a colour for sh_csay.
+
 ### Revision 120 - 07/09/13
 - Fixed a bug causing a large gap to appear at the top of the chat box when the message memory limit was exceeded.
 - The chatbox, MotD window and the votemenu now act smarter around each other (backend changes to the GUI code, added a proper window manager).
