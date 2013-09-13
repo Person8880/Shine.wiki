@@ -10,7 +10,10 @@ The default config will look something like this:
     "AllTalk": false,
     "AllTalkPreGame": false,
     "EjectVotesNeeded": 0.5,
-    "DisableLuaRun": false
+    "DisableLuaRun": false,
+    "Interp": 100,
+    "MoveRate": 30,
+    "FriendlyFire": false
 }
 #+END_EXAMPLE
 
@@ -22,6 +25,9 @@ The file should be called "BaseCommands.json" and should be placed in the direct
 |AllTalkPreGame|Enables all talk during the pre game time, where both teams are waiting for commanders to be chosen. Once the game is about to start, it is disabled. Make sure the other setting is false when using this, otherwise all talk will always be enabled.|
 |EjectVotesNeeded|Sets the percentage of players on a team needed to vote to eject a commander. The default is 50%.|
 |DisableLuaRun|If set to true, the "sh_luarun" command will not be created.|
+|Interp|Sets the interpolation time in milliseconds. Don't change it unless you know what you're doing.|
+|MoveRate|Sets the move rate. Uncertain if this has an effect, but try it and see. Again, only if you know what you're doing.|
+|FriendlyFire|Sets whether friendly fire should be enabled.|
 
 ** Commands
 
