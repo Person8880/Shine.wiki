@@ -1,4 +1,11 @@
 ## Workshop addon changelog
+### Revision 122 - 13/09/13
+- Fixed boolean arguments to commands treating 0 as true instead of false.
+- Added a tournament mode plugin.
+- Reserved slots now report the number of slots to the server browser correctly.
+- Made some minor changes to accomodate the NS2Stats Shine plugin.
+- Added configuration options in the basecommands plugin to change the interpolation time, the move rate and to set friendly fire.
+
 ### Revision 121 - 08/09/13
 - Fixed a logic error in the voterandom plugin that would cause it to move players to the ready room if the AFK kick plugin was enabled, rather than sorting them.
 - Added an option to the voterandom plugin to ignore spectators when sorting, called "IgnoreSpectators".
