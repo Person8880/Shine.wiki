@@ -22,6 +22,6 @@ Command | Chat Command | Arguments | Description
 ------- | ------------ | --------- | -----------
 sh_ready | !ready or !rdy | N/A | When run by the commander of the team, sets the team to ready.
 sh_unready | !unready or !unrdy | N/ A | When run by the commander of the team, sets the team to not ready.
-sh_setteamnames | !teamnames | <Marine Name> <Alien Name> | Sets the team names for plugin messages and for syncing to all spectators.
-sh_setteamscores | !scores | <Marine Score> <Alien Score> | Sets the team scores and syncs them to all spectators. You do not need to run this at the end of a round.
+sh_setteamnames | !teamnames | \<Marine Name\> \<Alien Name\> | Sets the team names for plugin messages and for syncing to all spectators.
+sh_setteamscores | !scores | \<Marine Score\> \<Alien Score\> | Sets the team scores and syncs them to all spectators. You do not need to run this at the end of a round.
 
