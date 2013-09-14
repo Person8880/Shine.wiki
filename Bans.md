@@ -48,9 +48,9 @@ BansURL | URL to get ban data from is GetBansFromWeb is set to true.
 
 Command | Chat Command | Arguments | Description
 ------- | ------------ | --------- | -----------
-sh_ban | !ban | <player> <duration> <reason> | Bans the given player for the given duration and reason. Both duration and reason are optional.
-sh_unban | !unban | <steamid> | Unbans the given Steam ID.
-sh_banid | !banid | <steamid> <duration> <reason> | Bans the given Steam ID for the given duration and reason. Player does not have to be in the server (though if they are they will be kicked out).
+sh_ban | !ban | \<player\> \<duration\> \<reason\> | Bans the given player for the given duration and reason. Both duration and reason are optional.
+sh_unban | !unban | \<steamid\> | Unbans the given Steam ID.
+sh_banid | !banid | \<steamid\> \<duration\> \<reason\> | Bans the given Steam ID for the given duration and reason. Player does not have to be in the server (though if they are they will be kicked out).
 sh_listbans | N/A | N/A | Lists all stored bans to your console.
 
 
