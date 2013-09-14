@@ -40,7 +40,8 @@ The base config file will be stored in *config://shine/BaseConfig.json* or *conf
   }
 ```
 
-** Config options
+## Config options
+
 Option | Description
 ------ | -----------
 ActiveExtensions | This determines which plugins to load on startup. You may load as many or as few as you want.
