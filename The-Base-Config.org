@@ -21,6 +21,8 @@ The base config file will be stored in *config://shine/BaseConfig.json* or *conf
       "pregame": false,
       "readyroom": false,
       "pingtracker": false,
+      "namefilter": false,
+      "tournamentmode": false
     },
     "EnableLogging": true,
     "LogDir": "config://shine/logs/",
