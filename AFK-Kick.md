@@ -20,6 +20,7 @@ The default config file should look something like this:
 The file should be called "AFKKick.json" and should be placed in the directory defined as your plugin config directory (default is config://shine/plugins).
 
 There are a few options available to tune the plugin to your liking. 
+
 Option | Description
 ------ | -----------
 KickTime | Controls how long (in minutes) a player has to be AFK before being kicked out.
@@ -32,4 +33,4 @@ OnlyCheckOnStarted | Controls whether to check only when a game is in progress, 
 IgnoreSpectators | Sets whether to exclude spectators from AFK checks.
 
 ## Immunity
-If you wish to provide immunity to certain players, then give them access to the *sh_afk* command. This is not a console command, but if a user has permission to it they are immune to the AFK check.
+If you wish to provide immunity to certain players, then give them access to the **sh_afk** command. This is not a console command, but if a user has permission to it they are immune to the AFK check.
