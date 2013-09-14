@@ -47,6 +47,7 @@ These are all the plugins that are shipped with Shine.
 * [Ready Room](https://github.com/Person8880/Shine/wiki/Ready-Room)
 * [Reserved Slots](https://github.com/Person8880/Shine/wiki/Reserved-Slots)
 * [Server switch](https://github.com/Person8880/Shine/wiki/Server-switch)
+* [Tournament Mode](https://github.com/Person8880/Shine/wiki/Tournament-Mode)
 * [Unstuck](https://github.com/Person8880/Shine/wiki/Unstuck)
 * [Vote random](https://github.com/Person8880/Shine/wiki/Vote-Random)
 * [Vote surrender](https://github.com/Person8880/Shine/wiki/Vote-Surrender)
