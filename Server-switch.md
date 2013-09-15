@@ -1,10 +1,10 @@
-** Overview
+## Overview
 Provides a way for clients to switch between pre-defined servers. The plugin will add a button to the vote menu which will display all available servers to switch to.
 
-** Config
+## Config
 The default config file should look something like this:
 
-#+BEGIN_EXAMPLE
+```
 {
     "Servers": [ {
         "Name": "Public #2",
@@ -20,7 +20,7 @@ The default config file should look something like this:
          "UsersOnly": true
       } ]
 }
-#+END_EXAMPLE
+```
 
 The file should be called “ServerSwitch.json” and should be placed in the directory defined as your plugin config directory (default is config://shine/plugins).
 
@@ -28,8 +28,8 @@ For each entry in "Servers", you need to define the IP and Port of the server yo
 
 If you set "UsersOnly" to true, then only registered users in the UserConfig.json file can switch to the server. Use this for switching to a private server.
 
-** Commands
+## Commands
 |Command|Chat Command|Arguments|Description|
-|-------+------------+---------+-----------|
-|sh_switchserver|!server|<number>|Sends the player to the server assigned to the given number.|
+|-------|------------|---------|-----------|
+|sh_switchserver|!server|\<number\>|Sends the player to the server assigned to the given number.|
 |sh_listservers|N/A|N/A|Lists the servers set in the plugin's config by their number.|
