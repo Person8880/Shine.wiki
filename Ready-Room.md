@@ -27,4 +27,4 @@ The file should be called "ReadyRoom.json" and should be placed in the directory
 |NotifyOnTeamForce|Sets whether to tell players when they've been moved onto a random team for being idle too long.|
 
 ## Immunity
-If you wish to make a group immune to this plugin's effects, give them access to *sh_idleimmune*.
+If you wish to make a group immune to this plugin's effects, give them access to **sh_idleimmune**.
