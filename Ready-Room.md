@@ -1,10 +1,10 @@
-** Overview
+## Overview
 The ready room plugin provides a way to force players onto a team after a certain amount of time spent inside. It can also disable the spectator mode.
 
-** Config
+## Config
 The default config looks something like this:
 
-#+BEGIN_EXAMPLE
+```
 {
     "TrackReadyRoomPlayers": true,
     "MaxIdleTime": 120,
@@ -13,12 +13,12 @@ The default config looks something like this:
     "TrackOnRoundStart": true,
     "NotifyOnTeamForce": true,
 }
-#+END_EXAMPLE
+```
 
 The file should be called "ReadyRoom.json" and should be placed in the directory defined as your plugin config directory (default is config://shine/plugins).
 
 |Option|Description|
-|------+-----------|
+|------|-----------|
 |TrackReadyRoomPlayers|Sets whether the plugin tracks the time players spend in the ready room.|
 |MaxIdleTime|Sets the time in seconds to allow players to sit in the ready room. After this time is up, they are forced onto a random team (the team with the least players).|
 |TimeToBlockF4|Sets the time in seconds to block a player going back to the ready room after being forced onto a team by this plugin.|
@@ -26,5 +26,5 @@ The file should be called "ReadyRoom.json" and should be placed in the directory
 |TrackOnRoundStart|Sets whether to only track ready room players when a round has started.|
 |NotifyOnTeamForce|Sets whether to tell players when they've been moved onto a random team for being idle too long.|
 
-** Immunity
+## Immunity
 If you wish to make a group immune to this plugin's effects, give them access to *sh_idleimmune*.
