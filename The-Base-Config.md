@@ -37,6 +37,7 @@ The base config file will be stored in **config://shine/BaseConfig.json** or **c
     "EqualsCanTarget": false,
     "ChatName": "Admin",
     "AddTag": true,
+    "ReportErrors": true
   }
 ```
 
@@ -58,3 +59,4 @@ SilentChatCommands | This determines whether to globally silence chat commands, 
 EqualsCanTarget | Determines whether two players of equal immunity can target each other or not.
 ChatName | Determines the name applied to all notifications from Shine that use a name.
 AddTag | Determines whether to automatically apply the server tag "shine" to your server. This helps me see which servers are running it. You can disable it by setting it to false if you want to.
+ReportErrors | Determines whether errors in the mod will be reported to my web server at the end of a round. This helps me track and fix errors.
