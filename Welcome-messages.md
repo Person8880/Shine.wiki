@@ -28,5 +28,5 @@ The default config should look something like this:
 |Option|Description|
 |------|-----------|
 |MessageDelay|Sets how many seconds to wait after a client connects before displaying their welcome message.|
-|Users|A table that should be indexed by the Steam IDs of the players you want to add messages for. "Welcome" is displayed when they connect, "Leave" is displayed when they disconnect.|
+|Users|A table that should be indexed by the NS2IDs of the players you want to add messages for. "Welcome" is displayed when they connect, "Leave" is displayed when they disconnect.|
 |ShowGeneric|Determines whether to show "Name has joined the game." and "Name has left the game." messages for players with no set join/leave message.|
