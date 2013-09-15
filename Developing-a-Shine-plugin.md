@@ -66,6 +66,8 @@ Plugin.DefaultConfig = { --What's the default config setup?
     DoYouLikeCake = true
 }
 Plugin.CheckConfig = true --Should we check for missing/unused entries when loading?
+
+Plugin.DefaultState = false --Should the plugin be enabled when it is first added to the config?
 ```
 
 You can also load configs from the web or some other method, you will need to create your own Plugin:LoadConfig() function which will override the default. This function is called before Initialise and should not depend on anything other than the file it is loading from.
