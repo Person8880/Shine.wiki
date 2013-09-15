@@ -5,6 +5,18 @@ In order to get players to be allowed in a reserved slot, you should give them a
 
 If a player without reserved slot access attempts to connect to a reserved slot, they are immediately denied connection, with a "Server is full" message. They do not load the map.
 
+There are two modes of operation:
+
+### TakeSlotInstantly = true
+This is the default mode. As an example:
+
+The server has a real max of 24 players, and is set to use 2 reserved slots. When the server is at 10/24, the server browser shows 10/22. A player with reserved slot access joins. The server browser now shows 11/23, as this player has used a reserved slot and increased the max player count. At 18/24, another reserved slot user joins, and the server browser now says 19/24.
+
+### TakeSlotInstantly = false
+As an example:
+
+The server has a real max of 24 players, and is set to use 2 reserved slots. When the server is 10/24, the server browser shows 10/22. A player with reserved slot access joins. The server browser now shows 11/22, as it has not yet reached 22 players. When it reaches 22/24, the server browser shows 22/22 and now only reserved slot access players may connect. If reserved slot users connect, the server browser will show 24/22 at max capacity.
+
 ## Config
 The default config will look something like this:
 
