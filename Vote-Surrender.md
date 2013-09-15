@@ -1,30 +1,30 @@
-** Overview
+## Overview
 The vote surrender plugin allows for customising the concede vote with extra options. 
 
 This plugin makes use of the built in concede vote, it does not create a separate vote. Therefore, anyone using the NS2 X menu to concede will have their vote go through this plugin instead.
 
-** Config
+## Config
 The default config file should look something like this:
 
-#+BEGIN_EXAMPLE
+```
 {
     "VoteDelay": 10,
     "MinPlayers": 6,
     "PercentNeeded": 0.75,
     "VoteTimeout": 120,
-  }
-#+END_EXAMPLE
+}
+```
 
 The file should be called “VoteSurrender.json” and should be placed in the directory defined as your plugin config directory (default is config://shine/plugins).
 
 |Option|Description|
-|------+-----------|
+|------|-----------|
 |VoteDelay|Determines how long after a round start (in minutes) players must wait before being able to start a surrender vote.|
 |MinPlayers|Determines how many players must be on a team in order for a player to start a surrender vote.|
 |PercentNeeded|Determines the percentage of players on a team needing to vote to surrender for it to pass.|
 |VoteTimeout|After this many seconds with no votes, the vote count is reset to 0 if it never passed.|
 
-** Commands
+## Commands
 |Command|Chat Command|Arguments|Description|
-|-------+------------+---------+-----------|
+|-------|------------|---------|-----------|
 |sh_votesurrender|!surrender or !votesurrender or !surrendervote|N/A|Votes to surrender the game.|
