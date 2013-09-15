@@ -11,7 +11,7 @@ The vote random plugin offers a vote to force random teams either for a set dura
 
 4. Past KDR based. Same as the score based, except it stores and uses each player's kill to death ratio to balance the teams. Anyone with a past KDR of 0 is randomised.
 
-5. Using the game's built in skill ranking. This ranking is tracked in every server and every game played, so it's a very reliable data source for balancing.
+5. Using the game's built in skill ranking. This ranking is tracked in most servers and is a fairly reliable data source for balancing. However, it sometimes has issues responding to the game's requests for data and may leave everyone with a 0 skill rank.
 
 For score and KDR based, data is stored in a JSON file for the past 3 rounds by default. This means that balancing works even after map changes, as it still has the last rounds of data.
 
