@@ -2,6 +2,7 @@
 The vote random plugin offers a vote to force random teams either for a set duration or for the next round.
 
 **There are four team balancing modes available.**
+
 1. Pure random, as before.
 
 2. Past scores based. When a round ends, all player's scores are saved. When the random vote is called later, the past round's scores are used to balance the teams. Anyone with no past score on record or with a past score of 0 is randomised.
