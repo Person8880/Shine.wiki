@@ -1,4 +1,14 @@
 ## Workshop addon changelog
+### Revision 123 - 15/09/13
+- External plugins are now added to the base config automatically and can define their default state.
+- Fixed a small error in the tournament mode plugin.
+- Fixed a script error in the voterandom plugin when saving round data where the kills value for a player is nil.
+- Added automatic error reporting at the end of a round. You can disable this with the "ReportErrors" option in the base config file.
+- Fixed the occurence of multiple R_S tags and made the tag implementation more reliable.
+- Fixed multiple bugs with NS2Stats ELO sorting that would result in imbalanced teams or script errors.
+- Fixed an issue with mode 2 of the pregame plugin where the game would start twice.
+- Console commands are now called safely and report errors.
+
 ### Revision 122 - 13/09/13
 - Fixed boolean arguments to commands treating 0 as true instead of false.
 - Added a tournament mode plugin.
