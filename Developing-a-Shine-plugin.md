@@ -70,6 +70,24 @@ Plugin.CheckConfig = true --Should we check for missing/unused entries when load
 
 You can also load configs from the web or some other method, you will need to create your own Plugin:LoadConfig() function which will override the default. This function is called before Initialise and should not depend on anything other than the file it is loading from.
 
+## Inter-Plugin conflicts
+If you know you plugin will interfere with another plugin, then you can tell Shine to unload either your plugin or the other plugin. The tournament mode plugin uses this to unload the pregame, mapvote, afkkick and readyroom plugins automatically when enabled.
+
+To define conflicts:
+
+```lua
+Plugin.Conflicts = {
+    --Which plugins should we force to be disabled if they're enabled and we are?
+    DisableThem = {
+         "mapvote"
+    },
+    --Which plugins should force us to be disabled if they're enabled and we are?
+    DisableUs = {
+         "tournamentmode"
+    }
+}
+```
+
 ## Required functions
 Once you have the variables above set, you need to define a few mandatory functions. 
 
