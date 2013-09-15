@@ -1,13 +1,13 @@
-** Overview
+## Overview
 The name filter plugin allows you to specify certain names that should be restricted to one player only. This can help to stop someone impersonating an admin while there are no real admins present.
 
 For an explanation of the regex syntax (it's Lua's regex, not the same as other languages), see here:
-[[http://lua-users.org/wiki/PatternsTutorial][http://lua-users.org/wiki/PatternsTutorial]]
+[http://lua-users.org/wiki/PatternsTutorial](http://lua-users.org/wiki/PatternsTutorial)
 
-** Config
+## Config
 The config looks something like this:
 
-#+BEGIN_EXAMPLE
+```
 {
     "BanLength": 1440,
     "Filters": [
@@ -15,18 +15,18 @@ The config looks something like this:
     ],
     "FilterAction": 1
 }
-#+END_EXAMPLE
+```
 
 The file should be called “NameFilter.json” and should be placed in the directory defined as your plugin config directory (default is config://shine/plugins).
 
 |Option|Description|
-|------+-----------|
+|------|-----------|
 |Filters|A list of regex patterns to check for in player names. The "Excluded" part should be the NS2ID of the player that owns the name. This player will not be checked against this pattern.|
 |FilterAction|There are 3 available actions. 1 will rename the player to a random string, 2 will kick the player and 3 will ban the player.|
 |BanLength|If FilterAction is set to 3, then this is the time in minutes the player will be banned for a filtered name match. Set to 0 for permanent.|
 
-** Console commands
+## Console commands
 
 |Command|Chat Command|Arguments|Description|
-|-------+------------+---------+-----------|
-|sh_rename|!rename|<player> <new name>|Renames the given player.|
+|-------|------------|---------|-----------|
+|sh_rename|!rename|\<player\> \<new name\>|Renames the given player.|
