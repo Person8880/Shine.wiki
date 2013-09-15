@@ -1,7 +1,7 @@
-** Overview
+## Overview
 The vote random plugin offers a vote to force random teams either for a set duration or for the next round.
 
-*There are four team balancing modes available.*
+**There are four team balancing modes available.**
 1. Pure random, as before.
 
 2. Past scores based. When a round ends, all player's scores are saved. When the random vote is called later, the past round's scores are used to balance the teams. Anyone with no past score on record or with a past score of 0 is randomised.
@@ -14,12 +14,12 @@ The vote random plugin offers a vote to force random teams either for a set dura
 
 For score and KDR based, data is stored in a JSON file for the past 3 rounds by default. This means that balancing works even after map changes, as it still has the last rounds of data.
 
-If you wish to make a player immune to being forced onto a team, give them access to *sh_randomimmune*.
+If you wish to make a player immune to being forced onto a team, give them access to **sh_randomimmune**.
 
-** Config
+## Config
 The default config file should look like this:
 
-#+BEGIN_EXAMPLE
+```
 {
     "RandomOnNextRound": true,
     "Duration": 15,
@@ -35,12 +35,12 @@ The default config file should look like this:
     "IgnoreCommanders": false,
     "IgnoreSpectators": false
 }
-#+END_EXAMPLE
+```
 
 The file should be called “VoteRandom.json” and should be placed in the directory defined as your plugin config directory (default is config://shine/plugins).
 
 |Option|Description|
-|------+-----------|
+|------|-----------|
 |RandomOnNextRound|If true, then a vote for random teams will mean that players will be forced onto random teams next round.|
 |Duration|If RandomOnNextRound is false, then a vote for random teams will force new players onto random teams for this many minutes. If BlockTeams is true, then it will also block team changes for this many minutes after a vote.|
 |MinPlayers|Minimum number of players needed on the server for random vote to be enabled.|
@@ -55,8 +55,8 @@ The file should be called “VoteRandom.json” and should be placed in the dire
 |IgnoreCommanders|Sets whether to ignore commanders when sorting.|
 |IgnoreSpectators|Sets whether to ignore spectators when sorting.|
 
-** Commands
+## Commands
 |Command|Chat Command|Arguments|Description|
-|-------+------------+---------+-----------|
+|-------|------------|---------|-----------|
 |sh_voterandom|!random or !voterandom or !randomvote|N/A|Votes to force random teams.|
-|sh_enablerandom|!enablerandom|<true/false>|Forces random teams (or disables them) without a vote.|
+|sh_enablerandom|!enablerandom|\<true/false\>|Forces random teams (or disables them) without a vote.|
