@@ -60,3 +60,21 @@ Returns an array of all server clients in the given user group. Always returns a
     Shine:GetTeamName( enum Team, boolean Capitals )
 
 Returns a 'nice' string of the given team number's name. Capitals determines whether to use a capital letter at the start of the word.
+
+## Shine:GetClientsWithAccess
+
+    Shine:GetClientsWithAccess( string AccessFlag )
+
+Returns a table of clients that have access to the given command, and the number of clients in the table.
+
+## Shine:GetClientsForLog
+
+    Shine:GetClientsForLog()
+
+Returns a table of all clients that have log echo access, and the number of clients in the table.
+
+## Shine:GetClientInfo
+
+    Shine:GetClientInfo( ServerClient Client )
+
+Returns a string formatted as "Name[NS2ID]", e.g "Bob[123456]". If passed nil, it returns "Console[N/A]".
