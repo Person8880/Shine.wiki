@@ -1,0 +1,133 @@
+## Overview
+The map vote plugin allows for voting to change the map, similar to "rock the vote" from SourceMod. Players vote to change the map. Once enough have voted, the plugin provides a set of maps as options and players vote for the one they want. Players can nominate maps before the vote has started.
+
+Once the vote completes, the map with the most votes wins. Ties can be configured to fail the vote, choose randomly between them, or revote.
+
+The plugin also now facilitates a mid map vote for the next map. The vote can also be configured to allow extending the duration of the current map. If the map is extended, another vote is called later to determine the next map again.
+
+**All players** are given access to **sh_timeleft, sh_nominate, sh_votemap, sh_vote and sh_revote** automatically. If you want a rank to be able to cancel a map change vote (not the vote for next map) then you'll need to give them access to **sh_veto**.
+
+All players are also given access to the vote menu. If you bind a key to **sh_votemenu** (e.g type "bind N sh_votemenu" without the " into your console), you can use it to vote and revote in the currently running map vote. When a player joins, if they do not have anything bound to **M**, **N** or **C** then the vote menu will bind itself to that (unless they've already bound the vote menu to another key).
+
+Vote menu:
+
+![Vote Menu](https://dl.dropbox.com/u/93261/shinevotemenu.jpg)
+
+## Default Config
+The default config looks something like this:
+
+```
+{
+    "Maps": {
+      "ns2_mineshaft": true,
+      "ns2_summit": true,
+      "ns2_tram": true,
+      "ns2_veil": true,
+      "ns2_refinery": true,
+      "ns2_docking": true,
+      "ns2_descent": true
+    },
+    "ForcedMaps": {
+      "ns2_docking": true
+    },
+    "DontExtend": {
+      "ns2_descent": true
+    },
+    "IgnoreAutoCycle": {
+      "ns2_descent": true
+    },
+    "AllowExtend": true,
+    "ExtendTime": 15,
+    "AlwaysExtend": true,
+    "PercentToStart": 0.6,
+    "PercentToFinish": 0.8,
+    "MaxRevotes": 1,
+    "ChooseRandomOnTie": true,
+    "TieFails": false,
+    "VoteDelay": 10,
+    "ShowVoteChoices": true,
+    "MaxOptions": 4,
+    "VoteLength": 2,
+    "ChangeDelay": 10,
+    "MinPlayers": 10,
+    "EnableNextMapVote": true,
+    "EnableRTV": true,
+    "NextMapVote": 1,
+    "MaxExtends": 1,
+    "GetMapsFromMapCycle": true,
+    "ForceChange": 60,
+    "CycleOnEmpty": false,
+    "EmptyPlayerCount": 0,
+    "RoundLimit": 0
+}
+```
+
+The file should be called "MapVote.json" and should be placed in the directory defined as your plugin config directory (default is config://shine/plugins).
+
+## Config Options
+
+Option | Description
+------ | -----------
+GetMapsFromMapCycle|If true, then the votemaps are taken from the map cycle list directly.
+Maps|If GetMapsFromMapCycle is false, then this is the list of maps that can be voted for.
+ForcedMaps|These maps will always be an option in a map vote.
+IgnoreAutoCycle|These maps will not be cycled to unless they were voted as the next map.
+EnableNextMapVote|Decides whether to hold a vote for the next map.
+EnableRTV|Decides whether to allow players to 'rock the vote' (vote to change the map at any time).
+NextMapVote|The percentage of the way through the current map the next map vote should be held. For example, a value of 0.5 with a 30 minute map time would display the vote after 15 minutes. The default value is 1, which will hold the next map vote at the end of the map rather than after a fixed time.
+MinPlayers|Minimum number of players needed on the server before map change voting is enabled.
+PercentToStart|Percentage of the server population needing to vote for a map change vote before one begins. The default value of 0.6 means 60%.
+PercentToFinish|RTV votes will end early if this percentage of players have voted. The default value is 80%.
+MaxOptions|Maximum number of maps to provide as voting options per vote.
+AllowExtend|Sets whether to allow the current map into the vote or not.
+AlwaysExtend|Sets whether to always have the current map as a vote option.
+DontExtend|Maps in this table ignore the AlwaysExtend setting and are never allowed to be extended.
+ExtendTime|Time in minutes to extend the current map if it is chosen as the next map.
+MaxExtends|Maximum number of times the current map can be extended before it is no longer an option.
+VoteLength|Time in minutes a map vote should last before determining the winner.
+ShowVoteChoices|Determines whether to broadcast when a player makes a choice in the vote.
+TieFails|Determines whether a tied result should fail the vote.
+ChooseRandomOnTie|If TieFails is false and this is true, then a random map out of those that tied will be chosen as the winner.
+MaxRevotes|If both TieFails and ChooseRandomOnTie are false, then a revote is called on a tied vote. This controls how many revotes are allowed before giving up.
+ChangeDelay|Time in seconds after a map vote before changing the map.
+VoteDelay|Time in minutes after a map change or failed vote before allowing another vote.
+ForceChange|Time in seconds left in the current map which should force a change to the next one. The default of 60 means that if a round ends with less than 1 minute remaining, the map will change.
+CycleOnEmpty|Sets whether the map should automatically advance to the next in the cycle if the server is empty and the map is past its timelimit.
+EmptyPlayerCount|When there is less than or equal to this many players on the server, the "CycleOnEmpty" setting considers the server empty.
+RoundLimit|Sets the maximum number of rounds allowed on the map. This overrides time based cycling and forces there to be this many rounds before a map cycle/vote.
+
+## Commands
+
+Command|Chat Command|Arguments|Description
+------- | ------------ | --------- | -----------
+sh_nextmap|!nextmap|N/A|Displays the currently set next map.
+sh_timeleft|!timeleft|N/A|Displays the remaining map time.
+sh_nominate|!nominate|\<map\>|Nominates the given map for the next map vote.
+sh_votemap|!rtv or !votemap or !mapvote|N/A|Votes to begin a map vote.
+sh_vote|!vote|\<map\>|Votes for the given map in the current map vote. Map name does not need the ns2_ bit.
+sh_revote|!revote|\<map\>|Changes your vote to the given map.
+sh_veto|!veto|N/A|Cancels a map change from a successful map vote.
+sh_forcemapvote|!forcemapvote|N/A|Force starts an RTV vote if possible.
+
+## Defining min/max player counts
+To define a minimum and/or maximum player count required for a map, you need to edit your MapCycle.json file.
+
+```
+{
+  "mode": "order",
+  "maps": [ 
+    "ns2_biodome",
+    "ns2_docking",
+    "ns2_mineshaft",
+    "ns2_refinery",
+    "ns2_summit",
+    "ns2_tram",
+    { "ns2_veil", "max": 14 },
+    { "ns2_descent", "min": 14 }
+  ],
+  "time": 30,
+  "mods": [ "706d242" ]
+}
+```
+
+For maps you want to limit, make them a table entry in the maps list, and set the "min" and "max" values.
