@@ -38,7 +38,7 @@ The base config file will be stored in **config://shine/BaseConfig.json** or **c
     "ChatName": "Admin",
     "AddTag": true,
     "ReportErrors": true
-  }
+}
 ```
 
 ## Config options
