@@ -1,4 +1,17 @@
 ## Workshop addon changelog
+### Revision 124 - 18/09/13
+- Fixed numerous small script errors that occurred when running with Xenoswarm and Combat.
+- Added warning messages when immunity values are not correctly configured for users.
+- Added the "AllowAttackPreGame" option to the pregame plugin. When set to false, it denies players attacking each other for the entire pregame (credit to lancehilliard on GitHub for this.)
+- Added a size limit to the DebugLog.txt file, so it does not grow too large if left for a long time.
+- Added the "ExcludeLastMaps" option to the mapvote plugin. This sets how many previous maps to exclude from map votes.
+- Using the !vote command again after already voting now revotes rather than telling you to use !revote.
+- Fixed usage of a Windows path in the voterandom plugin.
+
+**Added options to control web page display:**
+- sh_disableweb in the console will toggle completely disabling web page display for every server running Shine.
+- sh_viewwebinsteam in the console will toggle showing web pages using the Steam browser instead of the in game window.
+
 ### Revision 123 - 15/09/13
 - External plugins are now added to the base config automatically and can define their default state.
 - Fixed a small error in the tournament mode plugin.
