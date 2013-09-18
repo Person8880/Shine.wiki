@@ -73,7 +73,7 @@ Plugin.DefaultState = false --Should the plugin be enabled when it is first adde
 You can also load configs from the web or some other method, you will need to create your own Plugin:LoadConfig() function which will override the default. This function is called before Initialise and should not depend on anything other than the file it is loading from.
 
 ## Inter-Plugin conflicts
-If you know you plugin will interfere with another plugin, then you can tell Shine to unload either your plugin or the other plugin. The tournament mode plugin uses this to unload the pregame, mapvote, afkkick and readyroom plugins automatically when enabled.
+If you know your plugin will interfere with another plugin, then you can tell Shine to unload either your plugin or the other plugin. The tournament mode plugin uses this to unload the pregame, mapvote, afkkick and readyroom plugins automatically when enabled.
 
 To define conflicts:
 
