@@ -8,7 +8,7 @@
 - Using the !vote command again after already voting now revotes rather than telling you to use !revote.
 - Fixed usage of a Windows path in the voterandom plugin.
 
-**Added options to control web page display:**
+**Added client options to control web page display:**
 - sh_disableweb in the console will toggle completely disabling web page display for every server running Shine.
 - sh_viewwebinsteam in the console will toggle showing web pages using the Steam browser instead of the in game window.
 
