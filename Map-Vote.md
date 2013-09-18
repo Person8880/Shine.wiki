@@ -36,6 +36,7 @@ The default config looks something like this:
     "IgnoreAutoCycle": {
       "ns2_descent": true
     },
+    "ExcludeLastMaps": 0,
     "AllowExtend": true,
     "ExtendTime": 15,
     "AlwaysExtend": true,
@@ -72,6 +73,7 @@ GetMapsFromMapCycle|If true, then the votemaps are taken from the map cycle list
 Maps|If GetMapsFromMapCycle is false, then this is the list of maps that can be voted for.
 ForcedMaps|These maps will always be an option in a map vote.
 IgnoreAutoCycle|These maps will not be cycled to unless they were voted as the next map.
+ExcludeLastMaps|Sets how many previous maps to exclude from map votes.
 EnableNextMapVote|Decides whether to hold a vote for the next map.
 EnableRTV|Decides whether to allow players to 'rock the vote' (vote to change the map at any time).
 NextMapVote|The percentage of the way through the current map the next map vote should be held. For example, a value of 0.5 with a 30 minute map time would display the vote after 15 minutes. The default value is 1, which will hold the next map vote at the end of the map rather than after a fixed time.
