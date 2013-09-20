@@ -61,4 +61,5 @@ sh_csay | !csay | \<message\> | Displays a message in the top centre of every pl
 sh_gag | !gag | \<player\> \<duration\> | Silences text chat from the given player for the given duration in seconds. If you don't specify a duration, it will last until map change or ungag.
 sh_ungag | !ungag | \<player\> | Allows the given player to use text chat again if they were gagged.
 sh_cheats | !cheats | N/A | Enables or disables cheats on the server.
+sh_forceroundstart | !forceroundstart | N/A | Forces the round to start.
 
