@@ -13,7 +13,8 @@ The default config will look something like this:
     "DisableLuaRun": false,
     "Interp": 100,
     "MoveRate": 30,
-    "FriendlyFire": false
+    "FriendlyFire": false,
+    "FriendlyFireScale": 1
 }
 ```
 
@@ -28,6 +29,7 @@ DisableLuaRun | If set to true, the "sh_luarun" command will not be created.
 Interp | Sets the interpolation time in milliseconds. Don't change it unless you know what you're doing.
 MoveRate | Sets the move rate. Uncertain if this has an effect, but try it and see. Again, only if you know what you're doing.
 FriendlyFire | Sets whether friendly fire should be enabled.
+FriendlyFireScale | Sets a scale multiplier on friendly fire damage.
 
 ## Commands
 
