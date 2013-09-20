@@ -1,4 +1,10 @@
 ## Workshop addon changelog
+### Revision 125 - 20/09/13
+- Fixed a script error in the logging plugin.
+- Should definitely have fixed any remaining bugs in ELO sorting in the voterandom plugin.
+- Added the "FriendlyFireScale" option to the basecommands plugin. Use this to set a scale on friendly fire, e.g 0.33 would make friendly fire be 0.33 times normal damage.
+- Added "sh_forceroundstart" to the basecommands plugin, which will force the round to start.
+
 ### Revision 124 - 18/09/13
 - Fixed numerous small script errors that occurred when running with Xenoswarm and Combat.
 - Added warning messages when immunity values are not correctly configured for users.
