@@ -1,6 +1,8 @@
 ## Overview
 The tournament mode plugin provides a basic system for competitive games. It waits for players to be ready before starting the game, and synchronises spectator team names/scores to all spectators, including those that join late or have to rejoin.
 
+A rough version of the plugin was contributed by [BrightPaul](https://github.com/BrightPaul).
+
 ## Config
 The default config file should look like this:
 ```
