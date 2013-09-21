@@ -3,9 +3,8 @@ The workshop updater plugin monitors the Steam Workshop and notifies players whe
 
 When the plugin detects an update to an active mod, it notifies players with a message similar to the following:
 
-The "Shine Administration" mod has updated on the Steam Workshop.
-
-Players cannot connect to the server until map change.
+    The "Shine Administration" mod has updated on the Steam Workshop.
+    Players cannot connect to the server until map change.
 
 If the "ForceMapChangeAfterNotifications" config option is set to a non-zero value, the notification messages will display the time remaining to the forced cycling of the map.
 
