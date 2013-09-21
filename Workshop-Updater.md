@@ -8,6 +8,8 @@ When the plugin detects an update to an active mod, it notifies players with a m
 
 If the "ForceMapChangeAfterNotifications" config option is set to a non-zero value, the notification messages will display the time remaining to the forced cycling of the map.
 
+The plugin was contributed by [lancehilliard](https://github.com/lancehilliard).
+
 ## Config
 The plugin automatically detects which Steam Workshop mods are active on your server, so all that's left is configuring how often you want it to check for updates and, if one is found, how often you want it to display notifications (for the duration of the current map).
 
