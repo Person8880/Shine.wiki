@@ -24,7 +24,7 @@ PrintTable( Words )
 
 Returns a nicely formatted string of the given time. For example:
 
-``lua
+```lua
 Print( string.TimeToString( 130 ) )
 
 > 2 minutes and 10 seconds
