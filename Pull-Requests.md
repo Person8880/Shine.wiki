@@ -1,7 +1,7 @@
 Feel free to submit pull requests with features you want added to the mod. However, please try to follow the code style in the mod as it'll make it easier for me to accept and merge in.
 
 # Style guide
-Indentation should be with tabs, not spaces. Line endings are in the Windows format, make sure you do not change them.
+Indentation should be with **tabs, not spaces**. Line endings are in the **Windows** format, make sure you do not change them.
 
 ## Variable naming
 Variable names should use camel case starting with an upper case letter. For example:
