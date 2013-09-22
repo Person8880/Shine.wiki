@@ -3,8 +3,17 @@ Feel free to submit pull requests with features you want added to the mod. Howev
 # Style guide
 Indentation should be with **tabs, not spaces**. Line endings are in the **Windows** format, make sure you do not change them.
 
+Also, please use spaces after opening brackets, after commas, before closing brackets etc.
+
+```lua
+--Avoid this
+local Value=math.min(10,15)
+--Do this instead
+local Value = math.min( 10, 15 )
+```
+
 ## Variable naming
-Variable names should use camel case starting with an upper case letter. For example:
+Variable names should use camel case starting with an upper case letter. The only exception is numeric for loops, which should be a single lowercase letter starting with i. For example:
 
 Bad:
 
@@ -18,6 +27,14 @@ function Plugin:eatCake()
 end
 
 Plugin.nextCake = 0
+
+for key, value in pairs( Table ) do
+
+end
+
+for Index = 1, #Table do
+
+end
 ```
 
 Good:
@@ -30,6 +47,14 @@ function Plugin:EatCake()
 end
 
 Plugin.NextCake = 0
+
+for Key, Value in pairs( Table ) do
+
+end
+
+for i = 1, #Table do
+
+end
 ```
 
 Also, try to avoid massively long variable names, e.g
