@@ -12,10 +12,13 @@ local Words = string.Explode( "This is a sentence.", " " )
 
 PrintTable( Words )
 
+--[[
+Output:
 > 1 = This
 > 2 = is
 > 3 = a
 > 4 = sentence.
+]]
 ```
 
 ## string.TimeToString
@@ -27,5 +30,8 @@ Returns a nicely formatted string of the given time. For example:
 ```lua
 Print( string.TimeToString( 130 ) )
 
+--[[
+Output:
 > 2 minutes and 10 seconds
+]]
 ```
