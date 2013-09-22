@@ -64,9 +64,9 @@ If you want to create plugins for Shine, see these pages.
 * [Network messages for plugins](https://github.com/Person8880/Shine/wiki/Plugin-network-messages)
 
 ### Libraries
-* [Hook Library](https://github.com/Person8880/Shine/wiki/Hook-Library)
-* [Maths Library](https://github.com/Person8880/Shine/wiki/Maths-Library)
-* [Player Library](https://github.com/Person8880/Shine/wiki/Player-Library)
-* [String Library](https://github.com/Person8880/Shine/wiki/String-Library)
-* [Table Library](https://github.com/Person8880/Shine/wiki/Table-Library)
-* [Timer Library](https://github.com/Person8880/Shine/wiki/Timer-Library)
+* [Hook](https://github.com/Person8880/Shine/wiki/Hook-Library)
+* [Maths](https://github.com/Person8880/Shine/wiki/Maths-Library)
+* [Player](https://github.com/Person8880/Shine/wiki/Player-Library)
+* [String](https://github.com/Person8880/Shine/wiki/String-Library)
+* [Table](https://github.com/Person8880/Shine/wiki/Table-Library)
+* [Timer](https://github.com/Person8880/Shine/wiki/Timer-Library)
