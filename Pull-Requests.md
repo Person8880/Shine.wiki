@@ -102,3 +102,34 @@ end
 Where possible, please use the functions included with the mod rather than making your own or using NS2 functions. For example, if you want a list of all players, use `Shine.GetAllPlayers()`, or if you want to convert a time to a nicely formatted string, use `string.TimeToString()`.
 
 For things that require precise timing, use the [timer library](https://github.com/Person8880/Shine/wiki/Timer-Library). For everything included with Shine to aid developing, [see here](https://github.com/Person8880/Shine/wiki#for-developers).
+
+Also, where functions are going to be used often, localise the functions instead of calling them from the global scope. For example:
+
+```lua
+local Notify = Shared.Message
+local SharedTime = Shared.GetTime
+local StringFormat = string.format
+
+Notify( StringFormat( "The shared time is: %s.", SharedTime() )
+```
+
+## String usage
+Please avoid using the concatenate operator `..` excessively. It is messy and creates garbage data that the `string.format` and `table.concat` functions do not.
+
+Good:
+
+```lua
+local Notify = Shared.Message
+local StringFormat = string.format
+
+local Time = Shared.GetTime()
+local Traceback = debug.traceback()
+
+Notify( StringFormat( "The shared time is: %s.\n%s.", Time, Traceback ) )
+```
+
+Bad:
+
+```lua
+Shared.Message( "The shared time is: "..Shared.GetTime().."\n"..debug.traceback() )
+```
