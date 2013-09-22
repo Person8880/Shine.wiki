@@ -67,4 +67,5 @@ If you want to create plugins for Shine, see these pages.
 * [Hook Library](https://github.com/Person8880/Shine/wiki/Hook-Library)
 * [Player Library](https://github.com/Person8880/Shine/wiki/Player-Library)
 * [String Library](https://github.com/Person8880/Shine/wiki/String-Library)
+* [Table Library](https://github.com/Person8880/Shine/wiki/Table-Library)
 * [Timer Library](https://github.com/Person8880/Shine/wiki/Timer-Library)
