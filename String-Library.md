@@ -3,7 +3,7 @@ The string library included with Shine extends the `string` table with extra use
 
 ## string.Explode
 
-    string.Explode( string String, string Separator )
+    string.Explode( String, string Separator )
 
 Separates the given string, using the given separator. For example:
 
@@ -21,6 +21,12 @@ Output:
 ]]
 ```
 
+## string.IsValidUTF8
+
+    string.IsValidUTF8( String )
+
+Returns true if the given string is a valid UTF-8 encoded string. Some inputs passed through the "OnPlayerType" event are not valid UTF-8.
+
 ## string.TimeToString
 
     string.TimeToString( number Time )
@@ -35,3 +41,33 @@ Output:
 > 2 minutes and 10 seconds
 ]]
 ```
+
+## string.UTF8Length
+
+    string.UTF8Length( String )
+
+Returns the number of UTF-8 characters in the string. This is useful to get the real number of characters in a string, as the `string.len` function and the `#` operator return the number of bytes, not the number of characters.
+
+## string.UTF8Lower
+
+    string.UTF8Lower( String )
+
+Lowercases the string including many UTF-8 characters that the standard `string.lower` would miss.
+
+## string.UTF8Reverse
+
+    string.UTF8Reverse( String )
+
+Returns the string reversed including UTF-8 characters, which would not be output correctly with the standard `string.reverse`.
+
+## string.UTF8Sub
+
+    string.UTF8Sub( String, LowerBound[, UpperBound ])
+
+Behaves the same as `string.sub`, but taking one UTF-8 character as one unit instead of one byte.
+
+## string.UTF8Upper
+
+    string.UTF8Upper( String )
+
+Uppercases the string including many UTF-8 characters that the standard `string.upper` would miss.
