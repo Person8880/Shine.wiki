@@ -1,0 +1,99 @@
+Feel free to submit pull requests with features you want added to the mod. However, please try to follow the code style in the mod as it'll make it easier for me to accept and merge in.
+
+# Style guide
+Indentation should be with tabs, not spaces. Line endings are in the Windows format, make sure you do not change them.
+
+## Variable naming
+Variable names should use camel case starting with an upper case letter. For example:
+
+```lua
+local Plugin = {}
+
+--This is correct.
+local VariableName = "Hi"
+
+function Plugin:EatCake()
+
+end
+
+Plugin.NextCake = 0
+
+--These are not.
+local variableName = "Hi"
+local variablename = "Hi"
+local variable_name = "Hi"
+
+function Plugin:eatCake()
+
+end
+
+Plugin.nextCake = 0
+```
+
+Also, try to avoid massively long variable names, e.g
+
+```lua
+--Yes
+local Description = "This is a description."
+--No
+local DescriptionOfTheMeaningOfLife = "This is a description."
+```
+
+## If pyramids
+Please avoid massive if statement pyramids unless there is no way around it. For example:
+
+```lua
+--Avoid this
+function Bleh( Stuff, Cake, Cookie )
+    if Stuff then
+        if Cake then
+            if Cookie then
+                print( "Yay." )
+            end
+        end
+    end
+end
+
+--Instead do this
+function Bleh( Stuff, Cake, Cookie )
+    if not Stuff or not Cake or not Cookie then return end
+
+    print( "Yay." )
+end
+```
+
+## Spacing
+Avoid cramming code into the minimum amount of lines, this makes it hard to read.
+
+This is bad:
+
+```lua
+local NextCake = 0
+local function DoStuff()
+    local Time = Shared.GetTime()
+    if Time < NextCake then return end
+    NextCake = Time + 5
+    print( "Here, have some cake." )
+end
+```
+
+This is better:
+
+
+```lua
+local NextCake = 0
+
+local function DoStuff()
+    local Time = Shared.GetTime()
+    if Time < NextCake then return end
+
+    NextCake = Time + 5
+
+    print( "Here, have some cake." )
+end
+```
+
+## Function usage
+Where possible, please use the functions included with the mod rather than making your own or using NS2 functions. For example, if you want a list of all players, use `Shine.GetAllPlayers()`, or if you want to convert a time to a nicely formatted string, use `string.TimeToString()`.
+
+For things that require precise timing, use the [timer library](https://github.com/Person8880/Shine/wiki/Timer-Library). For everything included with Shine to aid developing, [see here](https://github.com/Person8880/Shine/wiki#for-developers).
