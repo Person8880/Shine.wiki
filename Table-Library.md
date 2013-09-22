@@ -1,0 +1,113 @@
+## Overview
+The table library included with Shine extends the `table` library with extra useful functions.
+
+## PrintTable
+
+    PrintTable( Table[, Indent ])
+
+Prints the contents of the table to the console, including all sub table's contents too.
+
+## table.Average
+
+    table.Average( Array )
+
+Returns the average value in the given array. The array should contain elements that are able to be added together and divided by the number of elements. For example:
+
+```lua
+local Primes = { 2, 3, 5, 7 }
+
+Print( table.Average( Primes ) )
+
+--[[
+Output:
+> 4.25
+]]
+```
+
+## table.ChooseRandom
+
+    table.ChooseRandom( Array )
+
+Chooses a random key - value pair from the given array, with every key having an equal chance of being chosen. For example:
+
+```lua
+local Value, Key = table.ChooseRandom{ 1, 2, 3, 4 }
+```
+
+## table.Copy
+
+    table.Copy( Table[, LookupTable ])
+
+Returns a deep copy of the given table, where the main table and any sub-tables are all copied. Will only copy a sub-table once however. For example:
+
+```lua
+local CookieData = {
+    MilkChocolateChip = "Nice.",
+    WhiteChocolateChip = "Best."
+}
+local Table = { 
+    Cake = "Great",
+    CookieData = CookieData
+}
+
+local Copy = table.Copy( Table )
+
+Print( tostring( Copy.CookieData == CookieData ) )
+--> false
+```
+
+## table.Count
+
+    table.Count( Table )
+
+Returns the number of keys in the given table. Useful for tables that aren't indexed by numbers, as the `#` operator would return 0.
+
+## table.Empty
+
+    table.Empty( Table )
+
+Empties the given table, removing everything from it. It does not return the table, it alters the table passed to it directly.
+
+## table.FixArray
+
+    table.FixArray( Array )
+
+Restores the given array, moving elements down wherever there are holes so that it is one continuous sequence of keys. For example:
+
+```lua
+local BadArray = { 1, nil, 3, 4, nil, nil, 7 }
+
+PrintTable( BadArray )
+
+--[[
+Output:
+> 1 = 1
+> 3 = 3
+> 4 = 4
+> 7 = 7
+]]
+
+table.FixArray( BadArray )
+
+PrintTable( BadArray )
+
+--[[
+Output:
+1 = 1
+2 = 3
+3 = 4
+4 = 7
+]]
+```
+
+## table.Shuffle
+
+    table.Shuffle( Array )
+
+Shuffles the elements of the given array. This edits the given array directly.
+
+## table.ToString
+
+    table.ToString( Table )
+
+Returns a string that represents the given table's contents. This string looks the same as the output of `PrintTable`.
