@@ -9,7 +9,6 @@ Variable names should use camel case starting with an upper case letter. For exa
 Bad:
 
 ```lua
---These are not.
 local variableName = "Hi"
 local variablename = "Hi"
 local variable_name = "Hi"
@@ -24,8 +23,6 @@ Plugin.nextCake = 0
 Good:
 
 ```lua
-local Plugin = {}
-
 local VariableName = "Hi"
 
 function Plugin:EatCake()
