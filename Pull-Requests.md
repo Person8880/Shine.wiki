@@ -6,20 +6,6 @@ Indentation should be with **tabs, not spaces**. Line endings are in the **Windo
 ## Variable naming
 Variable names should use camel case starting with an upper case letter. For example:
 
-Good:
-
-```lua
-local Plugin = {}
-
-local VariableName = "Hi"
-
-function Plugin:EatCake()
-
-end
-
-Plugin.NextCake = 0
-```
-
 Bad:
 
 ```lua
@@ -35,13 +21,27 @@ end
 Plugin.nextCake = 0
 ```
 
+Good:
+
+```lua
+local Plugin = {}
+
+local VariableName = "Hi"
+
+function Plugin:EatCake()
+
+end
+
+Plugin.NextCake = 0
+```
+
 Also, try to avoid massively long variable names, e.g
 
 ```lua
---Yes
-local Description = "This is a description."
 --No
 local DescriptionOfTheMeaningOfLife = "This is a description."
+--Yes
+local Description = "This is a description."
 ```
 
 ## If pyramids
@@ -84,7 +84,6 @@ end
 
 This is better:
 
-
 ```lua
 local NextCake = 0
 
@@ -116,6 +115,12 @@ Notify( StringFormat( "The shared time is: %s.", SharedTime() )
 ## String usage
 Please avoid using the concatenate operator `..` excessively. It is messy and creates garbage data that the `string.format` and `table.concat` functions do not.
 
+Bad:
+
+```lua
+Shared.Message( "The shared time is: "..Shared.GetTime().."\n"..debug.traceback() )
+```
+
 Good:
 
 ```lua
@@ -126,10 +131,4 @@ local Time = Shared.GetTime()
 local Traceback = debug.traceback()
 
 Notify( StringFormat( "The shared time is: %s.\n%s.", Time, Traceback ) )
-```
-
-Bad:
-
-```lua
-Shared.Message( "The shared time is: "..Shared.GetTime().."\n"..debug.traceback() )
 ```
