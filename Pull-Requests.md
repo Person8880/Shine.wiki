@@ -6,10 +6,11 @@ Indentation should be with **tabs, not spaces**. Line endings are in the **Windo
 ## Variable naming
 Variable names should use camel case starting with an upper case letter. For example:
 
+Good:
+
 ```lua
 local Plugin = {}
 
---This is correct.
 local VariableName = "Hi"
 
 function Plugin:EatCake()
@@ -17,7 +18,11 @@ function Plugin:EatCake()
 end
 
 Plugin.NextCake = 0
+```
 
+Bad:
+
+```lua
 --These are not.
 local variableName = "Hi"
 local variablename = "Hi"
