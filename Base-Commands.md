@@ -35,8 +35,7 @@ FriendlyFireScale | Sets a scale multiplier on friendly fire damage.
 
 Command | Chat Command | Arguments | Description
 ------- | ------------ | --------- | -----------
-sh_help | N/A | \<command\> | Tells you what the given command does.
-sh_helplist | N/A | N/A | Lists all commands you can run and their help text.
+sh_help | N/A | \<searchterm\> | Displays all matching commands you can run and their chat command and help text. Leave the search term blank to get a list of all commands you can run.
 sh_loadplugin | N/A | \<plugin\> | Loads or reloads the given plugin.
 sh_unloadplugin | N/A | \<plugin\> | Unloads the given plugin.
 sh_listplugins | N/A | N/A | Lists all enabled plugins.
