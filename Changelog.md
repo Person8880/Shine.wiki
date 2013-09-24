@@ -2,7 +2,7 @@
 ### Revision 126 - 24/09/13
 - Added a workaround for a flaw in the Server.GetNumPlayers() function that will hopefully prevent players without reserved slot access from joining reserved slots.
 
-- Client side errors are now reported to my web server when clients disconnect. If you do not want your client to report errors, then type "sh_errorreport 0" into the console. This option is saved.
+- Client side errors are now reported to my web server when clients disconnect. If you do not want your client to report errors, then type **"sh_errorreport 0"** into the console. This option is saved.
 
 - Added the "workshopupdater" plugin, contributed by lancehilliard on GitHub. This plugin will check for updates to installed mods in a regular interval. If it finds an out of date mod, it will inform players and can auto-cycle the map if the server's empty or after a set time. See here for more information: https://github.com/Person8880/Shine/wiki/Workshop-Updater
 
