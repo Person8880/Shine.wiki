@@ -54,6 +54,7 @@ These are all the plugins that are shipped with Shine.
 * [Vote random](https://github.com/Person8880/Shine/wiki/Vote-Random)
 * [Vote surrender](https://github.com/Person8880/Shine/wiki/Vote-Surrender)
 * [Welcome messages](https://github.com/Person8880/Shine/wiki/Welcome-messages)
+* [Workshop updater](https://github.com/Person8880/Shine/wiki/Workshop-Updater)
 
 ## For developers
 If you want to create plugins for Shine, see these pages.
