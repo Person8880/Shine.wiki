@@ -1,4 +1,15 @@
 ## Workshop addon changelog
+### Revision 126 - 24/09/13
+- Added a workaround for a flaw in the Server.GetNumPlayers() function that will hopefully prevent players without reserved slot access from joining reserved slots.
+
+- Client side errors are now reported to my web server when clients disconnect. If you do not want your client to report errors, then type "sh_errorreport 0" into the console. This option is saved.
+
+- Added the "workshopupdater" plugin, contributed by lancehilliard on GitHub. This plugin will check for updates to installed mods in a regular interval. If it finds an out of date mod, it will inform players and can auto-cycle the map if the server's empty or after a set time. See here for more information: https://github.com/Person8880/Shine/wiki/Workshop-Updater
+
+- The sh_helplist command has been removed. In its place is an improved sh_help command, which searches for commands matching your input. If you type sh_help alone, you will get the list of all commands you can run, separated out into separate pages if there's more than 25. This was also contributed by lancehilliard.
+
+- The MotD window now has a button to allow you to re-open the page in the Steam overlay, and to set it to always open there instead of the in-game window.
+
 ### Revision 125 - 20/09/13
 - Fixed a script error in the logging plugin.
 - Should definitely have fixed any remaining bugs in ELO sorting in the voterandom plugin.
