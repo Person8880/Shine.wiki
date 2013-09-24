@@ -37,6 +37,18 @@ Shine.Timer.Create( "10 Second Count", 1, 10, function()
 end )
 ```
 
+## Shine.Timer.Pause
+
+    Shine.Timer.Pause( string UniqueID )
+
+Pauses the timer with the given ID.
+
+## Shine.Timer.Resume
+
+    Shine.Timer.Resume( string UniqueID )
+
+Resumes the timer with the given ID if it was paused.
+
 ## Shine.Timer.Destroy
 
     Shine.Timer.Destroy( string UniqueID )
