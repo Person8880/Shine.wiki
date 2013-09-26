@@ -1,4 +1,9 @@
 ## Workshop addon changelog
+### Revision 127 - 26/09/13
+- Fixed client side script errors in the votemenu and the chatbox when changing screen resolution.
+- Fixed the map vote plugin denying map cycling from other plugins.
+- Fixed the sh_forcerandom command respawning everyone.
+
 ### Revision 126 - 24/09/13
 - Added a workaround for a flaw in the Server.GetNumPlayers() function that will hopefully prevent players without reserved slot access from joining reserved slots.
 
