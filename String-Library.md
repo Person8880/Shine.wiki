@@ -23,7 +23,7 @@ Output:
 
 ## string.IsValidUTF8
 
-    string.IsValidUTF8( String )
+    string.IsValidUTF8( Character )
 
 Returns true if the given character is a valid UTF-8 encoded character. Some inputs passed through the "OnPlayerType" event are not valid UTF-8.
 
