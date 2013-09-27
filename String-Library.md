@@ -25,7 +25,7 @@ Output:
 
     string.IsValidUTF8( String )
 
-Returns true if the given string is a valid UTF-8 encoded string. Some inputs passed through the "OnPlayerType" event are not valid UTF-8.
+Returns true if the given character is a valid UTF-8 encoded character. Some inputs passed through the "OnPlayerType" event are not valid UTF-8.
 
 ## string.TimeToString
 
