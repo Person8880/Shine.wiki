@@ -1,4 +1,9 @@
 ## Workshop addon changelog
+### Revision 128 - 28/09/13
+- Fixed the end of map vote cycling to the next map in the cycle 20 seconds in.
+- Fixed a script error to do with screen text.
+- Fixed a script error in the namefilter plugin when names were not valid UTF-8.
+
 ### Revision 127 - 26/09/13
 - Fixed client side script errors in the votemenu and the chatbox when changing screen resolution.
 - Fixed the map vote plugin denying map cycling from other plugins.
