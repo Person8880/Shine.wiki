@@ -50,7 +50,7 @@ SetGameState( Gamerules, NewState, OldState )
 
 ShouldCycleMap() --Return false to stop the map cycling, called when the map cycle system wants to know if it can cycle the map.
 
-Think( DeltaTime )
+Think( DeltaTime ) --Called every server tick.
 
 UpdatePregame( Gamerules, TimePassed ) --Return a value to override the default function.
 ```
@@ -69,7 +69,7 @@ PlayerType( Char ) --Called for typing into text elements, return true to halt t
 
 StartChat( TeamOnly ) --Called when the player is starting to text chat.
 
-Think( DeltaTime ) --UpdateClient NS2 event.
+Think( DeltaTime ) --Called every frame rendered.
 ```
 
 ## Shine.Hook.Add
