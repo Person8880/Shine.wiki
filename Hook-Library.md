@@ -3,8 +3,9 @@ The hook library provides a more advanced hooking mechanism for NS2's event hook
 
 ## Available hooks:
 You can add more events using the `SetupClassHook` and `SetupGlobalHook` functions.
+
+### Server hooks
 ```lua
---Server hooks:
 CanPlayerHearPlayer( Gamerules, Listener, Speaker ) --Return true to allow, false to deny.
 
 CastVoteByPlayer( Gamerules, VoteID, Player ) --Return a value to stop the vote.
@@ -52,8 +53,12 @@ ShouldCycleMap() --Return false to stop the map cycling, called when the map cyc
 Think( DeltaTime )
 
 UpdatePregame( Gamerules, TimePassed ) --Return a value to override the default function.
+```
+### Client hooks:
 
---Client hooks:
+```lua
+ClientDisconnected( Reason ) --Called when the local client disconnects from the server.
+
 OnMapLoad() --Called once the map's loaded.
 
 OnResolutionChanged( OldX, OldY, NewX, NewY ) --Called on screen resolution change.
