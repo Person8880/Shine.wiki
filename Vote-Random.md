@@ -49,7 +49,7 @@ The file should be called “VoteRandom.json” and should be placed in the dire
 |InstantForce|For time based random forcing, this will instantly shuffle the teams when a vote for random teams passes.|
 |BlockTeams|Sets whether to block team changing when random teams are enabled (either for an entire round, or for the duration set).|
 |BalanceMode|Sets the method the plugin should use to balance the teams. See the explanation above for each mode.|
-|FallbackMode|If you are using ELO based sorting, then this method will be used if the ELO sorting fails (unable to connect to NS2Stats).|
+|FallbackMode|If you are using ELO based sorting, then this method will be used if the ELO sorting fails (unable to connect to NS2Stats). If you are using skill rank sorting, this method will be used to sort those with a 0 skill rank.|
 |VoteTimeout|After this many seconds with no votes, the vote count is reset to 0 if it never passed.|
 |AlwaysEnabled|Forces teams to be shuffled at the start of each round and disables the vote.|
 |MaxStoredRounds|For score or KDR based sorting, this is how many rounds worth of data to keep stored for use in balancing.|
