@@ -10,9 +10,9 @@ CanPlayerHearPlayer( Gamerules, Listener, Speaker ) --Return true to allow, fals
 
 CastVoteByPlayer( Gamerules, VoteID, Player ) --Return a value to stop the vote.
 
-CheckGameStart( Gamerules )
+CheckGameStart( Gamerules ) --Use this and UpdatePregame to alter game starting rules.
 
-ClientConnect( Client )
+ClientConnect( Client ) --Called the moment a client spawns into the game.
 
 ClientConfirmConnect( Client ) --Called when the client first presses a button after joining.
 
@@ -26,7 +26,7 @@ EndGame( Gamerules, WinningTeam )
 
 JoinTeam( Gamerules, Player, NewTeam, Force ) --Return a team number to alter the new team, return false to halt.
 
-MapChange()
+MapChange() --Called the moment before the map is changed.
 
 OnBuildingRecycled( Building, ID )
 
