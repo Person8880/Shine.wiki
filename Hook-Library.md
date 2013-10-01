@@ -46,6 +46,8 @@ PlayerNameChange( Player, NewName, OldName )
 
 PlayerSay( Client, MessageTable ) --Return a string to change the message contents.
 
+PostJoinTeam( Gamerules, Player, OldTeam, NewTeam, Force, ShineForce ) --Called after a successful team join.
+
 SetGameState( Gamerules, NewState, OldState )
 
 ShouldCycleMap() --Return false to stop the map cycling, called when the map cycle system wants to know if it can cycle the map.
