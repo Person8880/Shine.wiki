@@ -1,4 +1,10 @@
 ## Workshop addon changelog
+### Revision 129 - 04/10/13
+- The chatbox is now enabled by default.
+- Fixed large space buildup at the bottom of the chatbox when larger messages are replaced with smaller ones.
+- Added workarounds for two UWE bugs, one in PlayerRanking.lua at the end of a game, and one regarding switching teams which broke random sorting.
+- The sh_gag command now mutes both text and voice chat.
+
 ### Revision 128 - 28/09/13
 - Fixed the end of map vote cycling to the next map in the cycle 20 seconds in.
 - Fixed a script error to do with screen text.
