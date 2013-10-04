@@ -32,7 +32,7 @@ LogCommanderLogin | Sets if commanders logging in and out of command structures 
 LogTeamJoins | Sets if players joining teams is logged.
 LogNameChanges | Sets if name changes are logged.
 LogKills | Sets if kills are logged.
-LogConnections | Sets if players connecting and disconnected is logged.
+LogConnections | Sets if players connecting and disconnecting is logged.
 
 ## Log files
 The log files are stored in **config://shine/logs** by default and will be made one per day. The name will correspond to the date they represent and will respect your date format given in the Shine base config.
