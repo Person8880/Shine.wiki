@@ -1,4 +1,9 @@
 ## Workshop addon changelog
+### Revision 130 - 05/10/13
+- Fixed longer than intended delay when starting to type in the chatbox.
+- Fixed a script error when using sh_help from the server console.
+- Fixed a script error in the ready room plugin when a player is not being AFK tracked.
+
 ### Revision 129 - 04/10/13
 - The chatbox is now enabled by default.
 - Fixed large space buildup at the bottom of the chatbox when larger messages are replaced with smaller ones.
