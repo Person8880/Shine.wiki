@@ -1,4 +1,14 @@
 ## Workshop addon changelog
+### Revision 131 - 10/10/13
+Chatbox changes:
+- Vastly imrpoved scaling at lower resolutions, it no longer takes up the entire screen.
+- Added opacity slider to control how opaque most of the chatbox is.
+- Changing resolutions no longer completely breaks it and properly resizes it to the new resolution.
+
+Other:
+- Added a third mode to the MotD plugin. When set, players get the text message MotD when they join, but open the webpage if they use the vote menu or !motd command.
+- Fixed the mouse cursor not hiding if you opened the web page MotD again without closing it first.
+
 ### Revision 130 - 05/10/13
 - Fixed longer than intended delay when starting to type in the chatbox.
 - Fixed a script error when using sh_help from the server console.
