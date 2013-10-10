@@ -1,7 +1,7 @@
 ## Workshop addon changelog
 ### Revision 131 - 10/10/13
 Chatbox changes:
-- Vastly imrpoved scaling at lower resolutions, it no longer takes up the entire screen.
+- Vastly improved scaling at lower resolutions, it no longer takes up the entire screen.
 - Added opacity slider to control how opaque most of the chatbox is.
 - Changing resolutions no longer completely breaks it and properly resizes it to the new resolution.
 
