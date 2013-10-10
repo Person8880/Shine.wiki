@@ -24,9 +24,16 @@ The default config file should look something like this:
 
 The file should be called "MotD.json" and should be placed in the directory defined as your plugin config directory (default is config://shine/plugins).
 
+### Modes
+The MotD plugin has three modes available:
+
+1. Text based only. Shows your set messages to players that join.
+2. Web page only. Opens your set web page when players join.
+3. Hybrid. Shows your set messages to players that join, but opens your set web page when they open the MotD from the vote menu or using !motd.
+
 |Option|Description|
 |------|-----------|
-|Mode|Determines whether to display text messages or load a web page. Uses text messages by default. Set it to 2 to use a web page as a MotD instead.|
+|Mode|Choose one of the modes above.|
 |URL|If Mode is set to 2, this is the URL that will be loaded as the MotD.|
 |MessageText|Contains the lines of text you wish to display to the client. This should not exceed 5 lines, otherwise some of it may be cut off.|
 |Accepted|A list of all players that have accepted the MotD. You can manually add players to it if you want.|
