@@ -26,7 +26,7 @@ The latest changes to the mod will be listed here or on the workshop's change no
 To load the mod, add `-mods "706d242"` to your server's launch options. If you have other mods already there, then simple add 706d242 on the end, i.e `-mods "aa8da96 706d242"`. 
 
 Also ensure in your MapCycle.json file, there is a "mods" entry, and that "706d242" is also there, i.e
-```json
+```
 "mods": [ "706d242" ]
 ```
 
