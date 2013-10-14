@@ -8,7 +8,8 @@ The default config file should look like this:
 ```
 {
     "CountdownTime": 15,
-    "ForceTeams": false
+    "ForceTeams": false,
+    "EveryoneReady": false
 }
 ```
 The file should be called “TournamentMode.json” and should be placed in the directory defined as your plugin config directory (default is config://shine/plugins).
@@ -17,6 +18,7 @@ Option | Description
 ------ | -----------
 CountdownTime | Sets how long to wait after both teams are ready before the game should start.
 ForceTeams | Sets whether to rejoin a player onto their team if they reconnect.
+EveryoneReady | Sets whether everyone on both teams needs to ready up, or only the commanders.
 
 ## Commands
 
