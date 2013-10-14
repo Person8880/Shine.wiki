@@ -1,4 +1,11 @@
 ## Workshop addon changelog
+### Revision 132 - 14/10/13
+- Fixed some bugs in the AFK kick plugin that would cause it to report incorrect information to other plugins. This caused voterandom to sometimes put everyone into the ready room.
+- Fixed a script error in the pingtracker plugin.
+- Fixed the tournament mode plugin not allowing readying up after a round reset.
+- Added the "EveryoneReady" option to the tournament mode plugin. When set to true, every player on both teams must be ready to start the round.
+- Connection logs now also log the IP address and classic Steam ID of the connected player.
+
 ### Revision 131 - 10/10/13
 Chatbox changes:
 - Vastly improved scaling at lower resolutions, it no longer takes up the entire screen.
