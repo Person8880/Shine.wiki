@@ -1,4 +1,9 @@
 ## Workshop addon changelog
+### Revision 133 - 19/10/13
+- Fixed sh_listmaps not listing all installed maps.
+- Added an error notification for when sh_goto or sh_bring fails to find a valid location.
+- Addressed an issue that could cause the mouse cursor to remain when logging out of a command structure.
+
 ### Revision 132 - 14/10/13
 - Fixed some bugs in the AFK kick plugin that would cause it to report incorrect information to other plugins. This caused voterandom to sometimes put everyone into the ready room.
 - Fixed a script error in the pingtracker plugin.
