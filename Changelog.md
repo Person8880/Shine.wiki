@@ -1,4 +1,11 @@
 ## Workshop addon changelog
+### Revision 134 - 01/11/13
+- Added "sh_friendlyfire" command. Sets the scale of friendly fire, setting it to 0 will disable friendly fire. This will save to your config file when set.
+- Fixed script errors in GUI for mods that remove the CommanderUI_* functions.
+- Fixed numerous minor script errors.
+- Fixed sh_csay not working from the server console.
+- Fixed allowing the fallback mode of vote random to be the Hive mode which would cause a stack overflow as it tried to infinitely call the fallback mode.
+
 ### Revision 133 - 19/10/13
 - Fixed sh_listmaps not listing all installed maps.
 - Added an error notification for when sh_goto or sh_bring fails to find a valid location.
