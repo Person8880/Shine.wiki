@@ -35,7 +35,11 @@ The base config file will be stored in **config://shine/BaseConfig.json** or **c
     "RefreshInterval": 60,
     "SilentChatCommands": true,
     "EqualsCanTarget": false,
+    "NotifyOnCommand": false,
+    "NotifyAnonymous": true,
+    "NotifyAdminAnonymous": false,
     "ChatName": "Admin",
+    "ConsoleName": "Admin",
     "AddTag": true,
     "ReportErrors": true
 }
@@ -57,6 +61,10 @@ RefreshUsers | If set to true, then Shine will automatically refresh users from 
 RefreshInterval | How long in seconds between user data refreshes. I do not recommend setting this too low.
 SilentChatCommands | This determines whether to globally silence chat commands, i.e typing !kick <player> will not show "!kick <player>" in the chat. If this is disabled, then you can still run a command silently by starting it with /.
 EqualsCanTarget | Determines whether two players of equal immunity can target each other or not.
+NotifyOnCommand | Determines whether to notify players when an admin runs certain commands, such as kicking a player.
+NotifyAnonymous | Determines whether players with lower immunity to the admin running a command should see the admin's name. If set to true, they'll see the "ChatName" name, when set to false, they'll see the admin's player name.
+NotifyAdminAnonymous | Determines whether players with a greater or equal immunity to the admin running a command should see the admin's name.
 ChatName | Determines the name applied to all notifications from Shine that use a name.
+ConsoleName | Determines the name to use for when the server console is used to run a command or speak.
 AddTag | Determines whether to automatically apply the server tag "shine" to your server. This helps me see which servers are running it. You can disable it by setting it to false if you want to.
 ReportErrors | Determines whether errors in the mod will be reported to my web server at the end of a round. This helps me track and fix errors.
