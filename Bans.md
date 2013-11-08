@@ -15,6 +15,10 @@ To add a ban for a player that's not in your server, you can either use the inga
     "DefaultBanTime": 60,
     "GetBansFromWeb": false,
     "BansURL": "",
+    "BansSubmitURL": "",
+    "BansSubmitArguments": {},
+    "MaxSubmitRetries": 3,
+    "SubmitTimeout": 5,
     "Banned": {
       "123456": {
         "UnbanTime": 1357055089,
@@ -43,6 +47,10 @@ Option | Description
 DefaultBanTime | Time in minutes to ban by default if you do not give a time.
 GetBansFromWeb | If set to true, the ban list will be loaded from the URL given in BansURL.
 BansURL | URL to get ban data from is GetBansFromWeb is set to true.
+BansSubmitURL | URL to submit bans and unbans to.
+BansSubmitArguments | Extra arguments to send in the POST request. For example, a private key to authenticate.
+MaxSubmitRetries | Sets how many times should the plugin retry sending a ban/unban request if it timed out.
+SubmitTimeout | How long, in seconds, with no response before we consider the ban/unban request to be timed out.
 
 ## Commands
 
@@ -53,4 +61,44 @@ sh_unban | !unban | \<steamid\> | Unbans the given Steam ID.
 sh_banid | !banid | \<steamid\> \<duration\> \<reason\> | Bans the given Steam ID for the given duration and reason. Player does not have to be in the server (though if they are they will be kicked out).
 sh_listbans | N/A | N/A | Lists all stored bans to your console.
 
+## Web API
+To submit bans to your website, you need to setup a script that takes the input the bans plugin gives it, and returns a fixed result.
 
+Bans will be made effective immediately upon running the ban command, it won't wait for the web server. However, if the web server returns a JSON response with:
+```
+{
+    "success": false
+}
+```
+then the ban will be removed. Timeouts to the web server will make it retry. If it reaches the max retries with no response, it assumes the ban should stay and won't try again. You'll need to run the command again to get it to the web server if it didn't.
+
+Ban data is submitted as follows:
+```
+http://www.yoursite.com/submit.php?bandata={JSON data here}&unban=0&youextrakeys=stuff
+```
+where bandata is the JSON format:
+```
+{
+    "Name": "Player's name",
+    "Duration": 3600,
+    "UnbanTime": 9999999,
+    "BannedBy": "Me",
+    "BannerID": 123456,
+    "Reason": "Witty reason here.",
+    "Issued": 900000
+}
+```
+The `UnbanTime` and `Issued` entries are timestamps.
+
+For unbans, data is submitted as follows:
+```
+http://www.yoursite.com/submit.php?id=123456&unban=1&yourextrakeys=stuff
+```
+where `id` is the NS2ID to be unbanned. As for bans, return JSON:
+
+```
+{
+    "success": true
+}
+```
+to allow the unban to pass, or set `success` to false to get it to reinstate the ban.
