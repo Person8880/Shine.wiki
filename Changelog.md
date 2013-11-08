@@ -1,4 +1,17 @@
 ## Workshop addon changelog
+### Revision 135 - 08/11/13
+- The bans plugin can be configured to submit bans to your website when banning/unbanning. I'll update the bans plugin page here with how to set up the web side of things: https://github.com/Person8880/Shine/wiki/Bans
+
+- Shine can now load separate config files for different gamemodes. For the BaseConfig.json, make a new file called BaseConfig_gamename.json, and for plugins, make a new folder in your plugin config folder with the gamemode's name, then place configs inside. See here: https://github.com/Person8880/Shine/wiki/Gamemode-configs
+
+- You can now set multiple badges per user, not just group.
+- Added command notification system. Enable it with "NotifyOnCommand": true in the base config, by default it is off (old behaviour).
+- The annotate command is now run when using sh_unstuck to assist map makers.
+- KDR sorting counts assists as half a kill.
+- Vote surrender networks the time after a round that it can start a vote so the vote concede button shows up in the X menu at the right time.
+- Added the option "WarnMinPlayers" to the afkkick plugin. If the server is at or above this many players, but below "MinPlayers", then players will be warned/move to the ready room when AFK, but not kicked.
+- Fixed bugs preventing the basecommands plugin from working with the Factions mod.
+
 ### Revision 134 - 01/11/13
 - Added "sh_friendlyfire" command. Sets the scale of friendly fire, setting it to 0 will disable friendly fire. This will save to your config file when set.
 - Fixed script errors in GUI for mods that remove the CommanderUI_* functions.
