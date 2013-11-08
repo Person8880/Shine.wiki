@@ -8,6 +8,7 @@ The default config file should look something like this:
 {
     "KickTime": 15,
     "MinPlayers": 10,
+    "WarnMinPlayers": 5,
     "Warn": true,
     "WarnTime": 5,
     "MoveToReadyRoomOnWarn": false,
@@ -25,6 +26,7 @@ Option | Description
 ------ | -----------
 KickTime | Controls how long (in minutes) a player has to be AFK before being kicked out.
 MinPlayers | Controls how many players should be present in the server before starting to kick AFK players.
+WarnMinPlayers | Controls how many players should be present in the server before starting to warn, but not kick, players.
 Warn | Controls whether players should be warned about being kicked.
 WarnTime | Controls how long (in minutes) a player has to be AFK before being warned.
 MoveToReadyRoomOnWarn | Sets whether the player should be moved to the ready room when they are warned.
