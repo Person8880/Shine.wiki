@@ -6,7 +6,12 @@ For the base config, Shine will look for:
 ```
 config_path/shine/BaseConfig_gamename.json
 ```
-where `gamename` is the name of the gamemode, `factions` would be one example.
+where `gamename` is the name of the gamemode.
+
+For example, to load a different base config for the `factions` mod, make the file:
+```
+config_path/shine/BaseConfig_factions.json
+```
 
 ## Plugin configs
 For plugin configs, Shine will look for:
@@ -14,3 +19,8 @@ For plugin configs, Shine will look for:
 plugin_path/gamename/PluginConfig.json
 ```
 where again, `gamename` is the name of the gamemode, `plugin_path` is where you have set plugin configs to save, and `PluginConfig` is the name of the plugin's config file.
+
+For example, to load a different afk kick config for the `factions` mod, make the file:
+```
+plugin_path/factions/AFKKick.json
+```
