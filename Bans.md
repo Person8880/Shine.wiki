@@ -73,9 +73,9 @@ Bans will be made effective immediately upon running the ban command, it won't w
 then the ban will be removed. Timeouts to the web server will make it retry. If it reaches the max retries with no response, it assumes the ban should stay and won't try again. You'll need to run the command again to get it to the web server if it didn't.
 
 Ban data is submitted as follows:
-```
-http://www.yoursite.com/submit.php?bandata={JSON data here}&unban=0&youextrakeys=stuff
-```
+
+`http://www.yoursite.com/submit.php?bandata={JSON data here}&unban=0&youextrakeys=stuff`
+
 where bandata is the JSON format:
 ```
 {
@@ -91,9 +91,9 @@ where bandata is the JSON format:
 The `UnbanTime` and `Issued` entries are timestamps.
 
 For unbans, data is submitted as follows:
-```
-http://www.yoursite.com/submit.php?id=123456&unban=1&yourextrakeys=stuff
-```
+
+`http://www.yoursite.com/submit.php?id=123456&unban=1&yourextrakeys=stuff`
+
 where `id` is the NS2ID to be unbanned. As for bans, return JSON:
 
 ```
