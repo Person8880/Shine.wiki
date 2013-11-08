@@ -11,6 +11,7 @@
 - Vote surrender networks the time after a round that it can start a vote so the vote concede button shows up in the X menu at the right time.
 - Added the option "WarnMinPlayers" to the afkkick plugin. If the server is at or above this many players, but below "MinPlayers", then players will be warned/move to the ready room when AFK, but not kicked.
 - Fixed bugs preventing the basecommands plugin from working with the Factions mod.
+- Renamed the "Random" button to "Shuffle", as it is not necessarily randomising teams.
 
 ### Revision 134 - 01/11/13
 - Added "sh_friendlyfire" command. Sets the scale of friendly fire, setting it to 0 will disable friendly fire. This will save to your config file when set.
