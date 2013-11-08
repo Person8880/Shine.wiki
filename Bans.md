@@ -74,7 +74,7 @@ then the ban will be removed. Timeouts to the web server will make it retry. If 
 
 Ban data is submitted as follows:
 
-`http://www.yoursite.com/submit.php?bandata={JSON data here}&unban=0&youextrakeys=stuff`
+`http://www.yoursite.com/submit.php?bandata={JSON data here}&unban=0&yourextrakeys=stuff`
 
 where bandata is the JSON format:
 ```
