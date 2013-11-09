@@ -1,6 +1,8 @@
 ## Overview
 The default config files are loaded whenever the gamemode is "ns2", that is the normal game. However, when a mod that changes the gamemode loads, Shine will look for config files specific to that gamemode. If they do not exist, it will fallback to the default files.
 
+This system will help with hosting servers that switch between gamemodes, rather than those that host a single gamemode.
+
 ## Base config
 For the base config, Shine will look for:
 ```
