@@ -49,7 +49,7 @@ GetBansFromWeb | If set to true, the ban list will be loaded from the URL given 
 BansURL | URL to get ban data from is GetBansFromWeb is set to true.
 BansSubmitURL | URL to submit bans and unbans to.
 BansSubmitArguments | Extra arguments to send in the POST request. For example, a private key to authenticate.
-MaxSubmitRetries | Sets how many times should the plugin retry sending a ban/unban request if it timed out.
+MaxSubmitRetries | Sets how many times the plugin should retry sending a ban/unban request if it timed out.
 SubmitTimeout | How long, in seconds, with no response before we consider the ban/unban request to be timed out.
 
 ## Commands
