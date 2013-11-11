@@ -5,8 +5,6 @@ If you have a bans file from the **default NS2** bans system or from **DAK**, **
 
 Web bans files can either be the default **NS2 BannedPlayers.json** format or the **Shine bans plugin config** format (note that bans must be in the "Banned" sub-table for the Shine format, so just copy the bans config file to your website if you use the Shine format).
 
-Note that web bans are read only. Shine has no way of sending bans to your website, mainly because I do not know exactly how people would want it done. If you have a method that's easy for server owners to implement on the website side then I can get Shine to work with it.
-
 ## Config
 To add a ban for a player that's not in your server, you can either use the ingame command **sh_banid**, or add it to the file manually. A typical ban config file will look like this:
 
