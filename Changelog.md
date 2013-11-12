@@ -1,4 +1,11 @@
 ## Workshop addon changelog
+### Revision 137 - 12/11/13
+- Fixed the base config not being able to update with new keys.
+- Fixed the bans plugin not updating its config if you had it set to load bans from the web.
+- Fixed players being put on a random team by the ready room plugin when specator is disabled and an end of map vote is in progress.
+- Fixed a few script errors.
+- Prevented the chatbox from opening in the main menu.
+
 ### Revision 135/136 - 08/11/13
 - The bans plugin can be configured to submit bans to your website when banning/unbanning. I'll update the bans plugin page here with how to set up the web side of things: https://github.com/Person8880/Shine/wiki/Bans
 
