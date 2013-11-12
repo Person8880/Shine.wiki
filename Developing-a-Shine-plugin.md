@@ -1,6 +1,13 @@
 ## Overview
 One of my design goals with Shine was to make it easy to extend. To this end, I'll document how to make a plugin with Shine.
 
+## Before you start
+If you want to add new plugins to Shine, you need to make your own Steam Workshop mod, with the folder:
+```
+lua/shine/extensions
+```
+In this folder, place all the plugins you want to add. Run your mod alongside the main Shine mod and your plugins will be loaded.
+
 ## Shared and client side plugins
 New to revision 85, Shine now supports the loading of plugin files on the client as well as the server. For current server side plugins, no change is necessary. However, plugins that need a client side part need to be created differently.
 
