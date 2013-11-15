@@ -9,6 +9,7 @@ The default config will look something like this:
 {
     "AllTalk": false,
     "AllTalkPreGame": false,
+    "AllTalkSpectator": false,
     "EjectVotesNeeded": 0.5,
     "DisableLuaRun": false,
     "Interp": 100,
@@ -24,6 +25,7 @@ Option | Description
 ------ | -----------
 AllTalk | Enables all talk, use this if you want all talk to always be enabled.
 AllTalkPreGame | Enables all talk during the pre game time, where both teams are waiting for commanders to be chosen. Once the game is about to start, it is disabled. Make sure the other setting is false when using this, otherwise all talk will always be enabled.
+AllTalkSpectator | Enables hearing all teams chat when in spectator.
 EjectVotesNeeded | Sets the percentage of players on a team needed to vote to eject a commander. The default is 50%.
 DisableLuaRun | If set to true, the "sh_luarun" command will not be created.
 Interp | Sets the interpolation time in milliseconds. Don't change it unless you know what you're doing.
