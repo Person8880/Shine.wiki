@@ -1,7 +1,7 @@
 ## Workshop addon changelog
 ### Revision 138 - 15/11/13
 - Fixed chatbox breaking with Mendasp's custom HUD mod.
-- Added "AllTalkSpectator" option. When set to true, it allows spectators to hear both playing team's voice chat.
+- Added "AllTalkSpectator" option to the basecommands plugin. When set to true, it allows spectators to hear both playing team's voice chat.
 - Minor script error fixes.
 
 ### Revision 137 - 12/11/13
