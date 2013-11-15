@@ -1,4 +1,9 @@
 ## Workshop addon changelog
+### Revision 138 - 15/11/13
+- Fixed chatbox breaking with Mendasp's custom HUD mod.
+- Added "AllTalkSpectator" option. When set to true, it allows spectators to hear both playing team's voice chat.
+- Minor script error fixes.
+
 ### Revision 137 - 12/11/13
 - Fixed the base config not being able to update with new keys.
 - Fixed the bans plugin not updating its config if you had it set to load bans from the web.
