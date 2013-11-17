@@ -4,7 +4,7 @@ This plugin should be enabled if you're using the "Player Badges" mod from the w
 It has no config or commands, just enable it if you want the player badges to read from Shine's users.
 
 ## Assigning badges to groups
-To assign a badge to a group, add either a `"Badge"` filed, or a `"Badges"` filed to the group's data. For example:
+To assign a badge to a group, add either a `"Badge"` field, or a `"Badges"` field to the group's data. For example:
 
 ```
 "SuperAdmin": {
