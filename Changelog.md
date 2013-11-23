@@ -1,4 +1,10 @@
 ## Workshop addon changelog
+### Revision 139 - 23/11/13
+- Fixed map vote plugin breaking on incorrectly formatted map cycle file.
+- Fixed the workshop updater plugin failing to cycle the map if players were in the server and the number of notification set had passed.
+- Added the option "BlockAfterTime" to the vote random plugin. When set to a positive value, it will block voting for team shuffling after the set amount of minutes into a round.
+- Hopefully addressed a game freeze issue for some people when using the chatbox.
+
 ### Revision 138 - 15/11/13
 - Fixed chatbox breaking with Mendasp's custom HUD mod.
 - Added "AllTalkSpectator" option to the basecommands plugin. When set to true, it allows spectators to hear both playing team's voice chat.
