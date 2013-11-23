@@ -34,7 +34,8 @@ The default config file should look like this:
     "AlwaysEnabled": false,
     "MaxStoredRounds": 3,
     "IgnoreCommanders": false,
-    "IgnoreSpectators": false
+    "IgnoreSpectators": false,
+    "BlockAfterTime": 0
 }
 ```
 
@@ -55,6 +56,7 @@ The file should be called “VoteRandom.json” and should be placed in the dire
 |MaxStoredRounds|For score or KDR based sorting, this is how many rounds worth of data to keep stored for use in balancing.|
 |IgnoreCommanders|Sets whether to ignore commanders when sorting.|
 |IgnoreSpectators|Sets whether to ignore spectators when sorting.|
+|BlockAfterTime|If set to a value greater than 0, it will block votes for shuffling teams after this many minutes into a round.|
 
 ## Commands
 |Command|Chat Command|Arguments|Description|
