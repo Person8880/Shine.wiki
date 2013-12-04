@@ -63,6 +63,32 @@ IsBlacklist | If it is a blacklist, then it is a list of commands the group *can
 Commands | Adding commands here will either allow or disallow the group from using them, depending on the IsBlacklist setting.
 Immunity | Sets the groups immunity level. Higher immunity levels are immune to lower levels.
 
+## Group inheritance
+From revision 140 onwards, you can now set up groups that inherit permissions from other groups. For example:
+
+```
+"SuperAdmin": {
+  "IsBlacklist": false,
+  "Immunity": 100,
+  "Commands": [ "sh_unban", "sh_veto" ],
+  "InheritsFrom": [ "Admin" ]
+},
+"Admin": {
+  "IsBlacklist": false,
+  "Immunity": 50,
+  "Commands": [ "sh_ban" ],
+  "InheritsFrom": [ "Mod" ]
+},
+"Mod": {
+  "IsBlacklist": false,
+  "Immunity": 10,
+  "Commands": [ "sh_kick" ]
+}
+```
+Here, the `SuperAdmin` group has access to **sh_unban, sh_veto, sh_kick** and **sh_ban** due to inheritance. As you can see, inheritance is recursive, so a group inherits not only the groups set in its "InheritsFrom" array, but all the groups those inherit from too, and so on.
+
+You do not need to worry about cycles in inheritance, they will be dealt with properly.
+
 ## User setup
 The users table is indexed by NS2ID, the ingame Steam ID number, not STEAM_0:X:Y. To get this number from the traditional STEAM_0:X:Y value, the formula is:
 
