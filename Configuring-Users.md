@@ -85,9 +85,11 @@ From revision 140 onwards, you can now set up groups that inherit permissions fr
   "Commands": [ "sh_kick" ]
 }
 ```
-Here, the `SuperAdmin` group has access to **sh_unban, sh_veto, sh_kick** and **sh_ban** due to inheritance. As you can see, inheritance is recursive, so a group inherits not only the groups set in its "InheritsFrom" array, but all the groups those inherit from too, and so on.
+Here, the "SuperAdmin" group has access to **sh_unban, sh_veto, sh_kick** and **sh_ban** due to inheritance. As you can see, inheritance is recursive, so a group inherits not only the groups set in its "InheritsFrom" array, but all the groups those inherit from too, and so on.
 
 You do not need to worry about cycles in inheritance, they will be dealt with properly.
+
+Note that permissions inherit only from groups that share the same white/blacklist setting. So if the top group is a whitelist, then it will only inherit permissions from lower groups that are also whitelists, and vice-versa.
 
 ## User setup
 The users table is indexed by NS2ID, the ingame Steam ID number, not STEAM_0:X:Y. To get this number from the traditional STEAM_0:X:Y value, the formula is:
