@@ -6,6 +6,7 @@
 - Fixed the mapvote plugin not always reporting that it is changing the map to other plugins.
 - Added team colouring to the generic disconnect messages in the welcome messages plugin.
 - You can now request user data using POST and send extra keys for authentication.
+- The afk kick plugin should now prevent AFK players from being moved onto teams by the game's built in randomise ready room vote.
 
 ### Revision 139 - 23/11/13
 - Fixed map vote plugin breaking on incorrectly formatted map cycle file.
