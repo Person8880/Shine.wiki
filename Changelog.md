@@ -5,6 +5,7 @@
 - Added the ability to add inheritance to user groups, so groups can be constructed from sub-groups to allow for easier group construction.
 - Fixed the mapvote plugin not always reporting that it is changing the map to other plugins.
 - Added team colouring to the generic disconnect messages in the welcome messages plugin.
+- You can now request user data using POST and send extra keys for authentication.
 
 ### Revision 139 - 23/11/13
 - Fixed map vote plugin breaking on incorrectly formatted map cycle file.
