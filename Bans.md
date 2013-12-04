@@ -15,6 +15,7 @@ To add a ban for a player that's not in your server, you can either use the inga
     "BansURL": "",
     "BansSubmitURL": "",
     "BansSubmitArguments": {},
+    "GetBansWithPOST": false,
     "MaxSubmitRetries": 3,
     "SubmitTimeout": 5,
     "Banned": {
@@ -78,6 +79,7 @@ where bandata is the JSON format:
 ```
 {
     "Name": "Player's name",
+    "ID": 654321,
     "Duration": 3600,
     "UnbanTime": 9999999,
     "BannedBy": "Me",
@@ -90,9 +92,18 @@ The `UnbanTime` and `Issued` entries are timestamps.
 
 For unbans, data is submitted as follows:
 
-`http://www.yoursite.com/submit.php?id=123456&unban=1&yourextrakeys=stuff`
+`http://www.yoursite.com/submit.php?unbandata={JSON data here}&unban=1&yourextrakeys=stuff`
 
-where `id` is the NS2ID to be unbanned. As for bans, return JSON:
+where `unbandata` is the JSON format:
+```
+{
+    "ID": 654321,
+    "UnbannerID": 123456
+}
+```
+Note that "UnbannerID" may be 0 for automatic ban removals.
+
+As for bans, return JSON:
 
 ```
 {
