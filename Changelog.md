@@ -1,4 +1,11 @@
 ## Workshop addon changelog
+### Revision 140 - 04/12/13
+- Fixed the chatbox not accepting non-ASCII characters.
+- Improved the bans submissions format, see the bans wiki page.
+- Added the ability to add inheritance to user groups, so groups can be constructed from sub-groups to allow for easier group construction.
+- Fixed the mapvote plugin not always reporting that it is changing the map to other plugins.
+- Added team colouring to the generic disconnect messages in the welcome messages plugin.
+
 ### Revision 139 - 23/11/13
 - Fixed map vote plugin breaking on incorrectly formatted map cycle file.
 - Fixed the workshop updater plugin failing to cycle the map if players were in the server and the number of notifications set had passed.
