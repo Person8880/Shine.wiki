@@ -33,6 +33,8 @@ The base config file will be stored in **config://shine/BaseConfig.json** or **c
     "UsersURL": "http://www.yoursite.com/users.json",
     "RefreshUsers": false,
     "RefreshInterval": 60,
+    "GetUsersWithPOST": false,
+    "UserRetrieveArguments": {},
     "SilentChatCommands": true,
     "EqualsCanTarget": false,
     "NotifyOnCommand": false,
@@ -59,6 +61,8 @@ GetUsersFromWeb | This determines whether the users file should be loaded from a
 UsersURL | If GetUsersFromWeb is enabled, then this is where Shine will attempt to retrieve the users file from.
 RefreshUsers | If set to true, then Shine will automatically refresh users from the web.
 RefreshInterval | How long in seconds between user data refreshes. I do not recommend setting this too low.
+GetUsersWithPOST | If set to true, user data will be requested using POST.
+UserRetrieveArguments | If "GetUsersWithPOST" is true, then these arguments will be sent in the POST request.
 SilentChatCommands | This determines whether to globally silence chat commands, i.e typing !kick <player> will not show "!kick <player>" in the chat. If this is disabled, then you can still run a command silently by starting it with /.
 EqualsCanTarget | Determines whether two players of equal immunity can target each other or not.
 NotifyOnCommand | Determines whether to notify players when an admin runs certain commands, such as kicking a player.
