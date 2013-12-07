@@ -60,7 +60,7 @@ sh_ban | !ban | \<player\> \<duration\> \<reason\> | Bans the given player for t
 sh_unban | !unban | \<steamid\> | Unbans the given Steam ID.
 sh_banid | !banid | \<steamid\> \<duration\> \<reason\> | Bans the given Steam ID for the given duration and reason. Player does not have to be in the server (though if they are they will be kicked out).
 sh_listbans | N/A | N/A | Lists all stored bans to your console.
-sh_forcebansync | Forces the plugin to request bans from your website.
+sh_forcebansync | N/A | N/A | Forces the plugin to request bans from your website.
 
 ## Web API
 To submit bans to your website, you need to setup a script that takes the input the bans plugin gives it, and returns a fixed result.
