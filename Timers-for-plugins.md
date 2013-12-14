@@ -12,7 +12,7 @@ To create a simple timer, use:
 ```
 Plugin:SimpleTimer( Delay, Func )
 ```
-where the arguments are the same as for `Shine.Timer.Create`.
+where the arguments are the same as for `Shine.Timer.Simple`.
 
 To destroy a timer, use:
 ```
