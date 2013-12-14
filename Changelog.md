@@ -1,4 +1,13 @@
 ## Workshop addon changelog
+### Revision 141 - 14/12/13
+- Fixed some conflicts when the ready room plugin assigned players to teams.
+- The AFK plugin will track immune player's AFK time, but not warn or kick them. This ensures team sorting doesn't move them out of the ready room.
+- Added a second level of immunity for the AFK kick plugin, "sh_afk_partial". With this immunity, the player is warned (and moved to the ready room if the plugin is set to do so), but not kicked.
+- Fixed the sh_loadplugin command failing to load server side plugins that were not originally set to load in the base config.
+- Added "sh_setresslots" command, to adjust reserved slot count in game.
+- Hopefully fixed welcome messages generic messages not always having team colouring.
+- Updated plugin API with easier timer system, so that plugins no longer leak timers when disabled.
+
 ### Revision 140 - 04/12/13
 - Fixed the chatbox not accepting non-ASCII characters.
 - Improved the bans submissions format, see the bans wiki page.
