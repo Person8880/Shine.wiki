@@ -30,3 +30,9 @@ Finally, to check for a timer's existence, use:
 ```
 Plugin:TimerExists( Name )
 ```
+
+## Cleanup
+The base class cleanup function is responsible for cleaning up timers when the plugin is disabled. If you want to destroy all timers yourself, use:
+```
+Plugin:DestroyAllTimers()
+```
