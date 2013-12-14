@@ -8,12 +8,16 @@ If a player without reserved slot access attempts to connect to a reserved slot,
 ### TakeSlotInstantly = true
 This is the default mode. As an example:
 
-The server has a real max of 24 players, and is set to use 2 reserved slots. When the server is at 10/24, the server browser shows 10/22. A player with reserved slot access joins. The server browser now shows 11/23, as this player has used a reserved slot and increased the max player count. At 18/24, another reserved slot user joins, and the server browser now says 19/24. Now 5 more players can connect, regardless of reserved slot access, and fill the server to 24/24. The server browser will also show 24/24 at max capacity.
+The server has a real max of 24 players, and is set to use 2 reserved slots. When the server is at 10/24, the server browser shows 10/22. A player with reserved slot access joins. The server browser now shows 11/23, as this player has used a reserved slot and increased the max player count.
+
+At 18/24, another reserved slot user joins, and the server browser now says 19/24. Now 5 more players can connect, regardless of reserved slot access, and fill the server to 24/24. The server browser will also show 24/24 at max capacity.
 
 ### TakeSlotInstantly = false
 As an example:
 
-The server has a real max of 24 players, and is set to use 2 reserved slots. When the server is 10/24, the server browser shows 10/22. A player with reserved slot access joins. The server browser now shows 11/22, as it has not yet reached 22 players. When it reaches 22/24, the server browser shows 22/22 and now only reserved slot access players may connect. If reserved slot users connect, the server browser will show 24/22 at max capacity.
+The server has a real max of 24 players, and is set to use 2 reserved slots. When the server is 10/24, the server browser shows 10/22. A player with reserved slot access joins. The server browser now shows 11/22, as it has not yet reached 22 players.
+
+When it reaches 22/24, the server browser shows 22/22 and now only reserved slot access players may connect. If reserved slot users connect, the server browser will show 24/22 at max capacity.
 
 ## Config
 The default config will look something like this:
@@ -36,4 +40,4 @@ The file should be called "ReservedSlots.json" and should be placed in the direc
 
 Command | Chat Command | Arguments | Description
 ------- | ------------ | --------- | -----------
-sh_setresslots | !resslots | <slots> | Sets the number of reserved slots and saves it.
+sh_setresslots | !resslots | \<slots\> | Sets the number of reserved slots and saves it.
