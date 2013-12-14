@@ -71,6 +71,7 @@ If you want to create plugins for Shine, see these pages.
 * [Datatables](https://github.com/Person8880/Shine/wiki/Datatables)
 * [Extending the vote menu](https://github.com/Person8880/Shine/wiki/Extending-the-vote-menu)
 * [Network messages for plugins](https://github.com/Person8880/Shine/wiki/Plugin-network-messages)
+* [Timers for plugins](https://github.com/Person8880/Shine/wiki/Timers-for-plugins)
 
 ### Libraries
 * [Hook](https://github.com/Person8880/Shine/wiki/Hook-Library)
