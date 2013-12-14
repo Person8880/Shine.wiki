@@ -35,4 +35,6 @@ OnlyCheckOnStarted | Controls whether to check only when a game is in progress, 
 IgnoreSpectators | Sets whether to exclude spectators from AFK checks.
 
 ## Immunity
-If you wish to provide immunity to certain players, then give them access to the **sh_afk** command. This is not a console command, but if a user has permission to it they are immune to the AFK check.
+If you wish to provide immunity to certain players, then give them access to the **sh_afk** command. This is not a console command, but if a user has permission to it they are immune to being warned and kicked.
+
+Also, you can instead assign **sh_afk_partial**, which will make a player immune to being kicked, but not immune to being warned.
