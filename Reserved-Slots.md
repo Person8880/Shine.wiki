@@ -5,6 +5,7 @@ In order to get players to be allowed in a reserved slot, you should give them a
 
 If a player without reserved slot access attempts to connect to a reserved slot, they are immediately denied connection, with a "Server is full" message. They do not load the map.
 
+## Available modes
 ### TakeSlotInstantly = true
 This is the default mode. As an example:
 
