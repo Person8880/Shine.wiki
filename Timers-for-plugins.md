@@ -36,3 +36,4 @@ The base class cleanup function is responsible for cleaning up timers when the p
 ```
 Plugin:DestroyAllTimers()
 ```
+Note that this destroys both normal and simple timers.
