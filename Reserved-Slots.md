@@ -31,3 +31,9 @@ The file should be called "ReservedSlots.json" and should be placed in the direc
 |------|-----------|
 |Slots|Determines how many slots to hold as reserved.|
 |TakeSlotInstantly|Determines whether a player with reserved slot access instantly uses up a reserved slot when they join, even if the server is not full.|
+
+## Commands
+
+Command | Chat Command | Arguments | Description
+------- | ------------ | --------- | -----------
+sh_setresslots | !resslots | <slots> | Sets the number of reserved slots and saves it.
