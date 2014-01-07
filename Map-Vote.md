@@ -124,8 +124,8 @@ To define a minimum and/or maximum player count required for a map, you need to 
     "ns2_refinery",
     "ns2_summit",
     "ns2_tram",
-    { "ns2_veil", "max": 14 },
-    { "ns2_descent", "min": 14 }
+    { "map": "ns2_veil", "max": 14 },
+    { "map": "ns2_descent", "min": 14 }
   ],
   "time": 30,
   "mods": [ "706d242" ]
