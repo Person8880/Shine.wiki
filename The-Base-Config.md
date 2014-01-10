@@ -30,7 +30,7 @@ The base config file will be stored in **config://shine/BaseConfig.json** or **c
       "RequestURL": "http://www.yourawesomesite.com/shine/configs.php",
       "UpdateMode": 1,
       "UpdateInterval": 1,
-      "Enabled": true,
+      "Enabled": false,
       "IsBlacklist": false,
       "Plugins": { "afkkick": true, "basecommands": true }
     },
