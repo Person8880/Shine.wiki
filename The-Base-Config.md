@@ -24,6 +24,16 @@ The base config file will be stored in **config://shine/BaseConfig.json** or **c
       "namefilter": false,
       "tournamentmode": false
     },
+    "WebConfigs": {
+      "RequestArguments": { "bleh": "stuff" },
+      "MaxAttempts": 3,
+      "RequestURL": "http://www.yourawesomesite.com/shine/configs.php",
+      "UpdateMode": 1,
+      "UpdateInterval": 1,
+      "Enabled": true,
+      "IsBlacklist": false,
+      "Plugins": { "afkkick": true, "basecommands": true }
+    },
     "EnableLogging": true,
     "LogDir": "config://shine/logs/",
     "DateFormat": "dd-mm-yyyy",
@@ -46,6 +56,11 @@ The base config file will be stored in **config://shine/BaseConfig.json** or **c
     "ReportErrors": true
 }
 ```
+
+## Plugin web configs
+
+For an explanation on what the settings under "WebConfigs" do, see this page:
+[https://github.com/Person8880/Shine/wiki/Plugin-web-configs](https://github.com/Person8880/Shine/wiki/Plugin-web-configs)
 
 ## Config options
 
