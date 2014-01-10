@@ -35,7 +35,10 @@ UpdateInterval | If "UpdateMode" is 2, then this is the time, in minutes, betwee
 You web server needs to respond in a particular way to be able to use this feature.
 
 Shine will send your web server the following:
-    http://www.yourawesomesite.com/shine/configs.php?plugins={JSON array of plugin names}&gamemode={current running gamemode, usually "ns2"}&yourextrakeys=stuff
+
+```
+http://www.yourawesomesite.com/shine/configs.php?plugins={JSON array of plugin names}&gamemode={current running gamemode, usually "ns2"}&yourextrakeys=stuff
+```
 
 In response, Shine expects the following JSON data:
 
