@@ -1,4 +1,11 @@
 ## Workshop addon changelog
+### Revision 142 - 16/01/14 (Shine is over a year old!)
+- Added web config loading. Allows you to load config files for any plugin from a remote web server. See this page for setup details: https://github.com/Person8880/Shine/wiki/Plugin-web-configs
+- Improved chatbox scaling and text scaling at lower resolutions.
+- Fixed plugins that loaded from a gamemode config not saving to the gamemode config if they were edited using commands.
+- Added the ability to set per-map time limits. Add a "time" field to a map's entry in the MapCycle.json file.
+- Badges plugin now inherits badges from inherited groups.
+
 ### Revision 141 - 14/12/13
 - Fixed some conflicts when the ready room plugin assigned players to teams.
 - The AFK plugin will track immune player's AFK time, but not warn or kick them. This ensures team sorting doesn't move them out of the ready room.
