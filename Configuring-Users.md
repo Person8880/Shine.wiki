@@ -91,6 +91,42 @@ You do not need to worry about cycles in inheritance, they will be dealt with pr
 
 Note that permissions inherit only from groups that share the same white/blacklist setting. So if the top group is a whitelist, then it will only inherit permissions from lower groups that are also whitelists, and vice-versa.
 
+## Group command argument restrictions
+From revision 143 onwards, you can now setup groups to only have a restricted access to a command. For example, you might want to limit which plugins a group can load/unload, or you may want to give certain ranks the ability to only ban for a short time.
+
+To set up a command with argument restrictions, create a group with a table something like this:
+
+```
+"LesserAdmin":
+{
+  "IsBlacklist": false,
+  "Immunity": 20,
+  "Commands": [
+    {
+      "Command": "sh_loadplugin",
+      "Allowed": { "1": [ "tournamentmode", "mapvote", "pregame" ] }
+    },
+    {
+      "Command": "sh_unloadplugin",
+      "Allowed": { "1": "tournamentmode" }
+    },
+    {
+      "Command": "sh_ban",
+      "Allowed": {
+        "2": { "Min": 1, "Max": 1440 }
+      }
+    },
+    "sh_kick",
+    "sh_gag"
+  ]
+}
+```
+In the group above, we've set access to a few commands with restrictions. Notice in the "Allowed" table, we use the argument's number as the key, and then the restriction information as its value. You can only restrict string and number arguments.
+
+For string arguments, you can either set a single string to only allow that string as the argument (as in the "sh_unloadplugin" command in the example) or an array of strings to allow (as in the "sh_loadplugin" command in the example).
+
+For number arguments, you can set a "Min" value, and/or a "Max" value, which will auto-clamp the argument the player gives into that range.
+
 ## User setup
 The users table is indexed by NS2ID, the ingame Steam ID number, not STEAM_0:X:Y. To get this number from the traditional STEAM_0:X:Y value, the formula is:
 
