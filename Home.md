@@ -14,10 +14,6 @@ You may configure as many ranks as you like, and can either give them a list of 
 
 For information on configuring Shine and its plugins, see the links below.
 
-## Submitting changes
-If you wish to contribute to the mod, feel free to send in pull requests. Please try to follow the style guide.
-* [Style guide](https://github.com/Person8880/Shine/wiki/Pull-Requests)
-
 ## Latest changes
 The latest changes to the mod will be listed here or on the workshop's change notes page.
 * [Changelog](https://github.com/Person8880/Shine/wiki/Changelog)
@@ -63,6 +59,10 @@ These are all the plugins that are shipped with Shine.
 * [Vote surrender](https://github.com/Person8880/Shine/wiki/Vote-Surrender)
 * [Welcome messages](https://github.com/Person8880/Shine/wiki/Welcome-messages)
 * [Workshop updater](https://github.com/Person8880/Shine/wiki/Workshop-Updater)
+
+## Submitting changes
+If you wish to contribute to the mod, feel free to send in pull requests. Please try to follow the style guide.
+* [Style guide](https://github.com/Person8880/Shine/wiki/Pull-Requests)
 
 ## For developers
 If you want to create plugins for Shine, see these pages.
