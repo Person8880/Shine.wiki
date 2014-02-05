@@ -52,6 +52,7 @@ These are all the plugins that are shipped with Shine.
 * [Pregame](https://github.com/Person8880/Shine/wiki/Pregame)
 * [Ready Room](https://github.com/Person8880/Shine/wiki/Ready-Room)
 * [Reserved Slots](https://github.com/Person8880/Shine/wiki/Reserved-Slots)
+* [Round Limiter](https://github.com/Person8880/Shine/wiki/Round-Limiter)
 * [Server switch](https://github.com/Person8880/Shine/wiki/Server-switch)
 * [Tournament Mode](https://github.com/Person8880/Shine/wiki/Tournament-Mode)
 * [Unstuck](https://github.com/Person8880/Shine/wiki/Unstuck)
