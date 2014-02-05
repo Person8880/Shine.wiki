@@ -49,7 +49,7 @@ Output:
 Returns a digital clock style representation of the time in the form "Minutes:Seconds".
 
 ```lua
-Print( string.TimeToString( 130 ) )
+Print( string.DigitalTime( 130 ) )
 
 --[[
 Output:
