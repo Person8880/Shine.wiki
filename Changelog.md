@@ -8,6 +8,7 @@
 - Added the ability to set per map round limits: https://github.com/Person8880/Shine/wiki/Map-Vote#wiki-defining-per-map-round-or-time-limits
 - Server switch menu accounts for reserved slots when displaying the server population.
 - Added the "StartDelay" option to the pregame plugin. When set to a time (in seconds) greater than 0, it will force a delay at the start of a map before the game can start.
+- Added two options to the workshop updater plugin. "ForceMapvote", if set to true, will immediately call a map vote when a mod needs updating. "ForceMapvoteAtRoundEnd", if set to true, will instead force a map vote at the round's end if a mod needs updating.
 - Fixed tournament mode breaking things when disabled using sh_unloadplugin.
 - Fixed reserved slots not changing the tag when a client with a reserved slot disconnects.
 
