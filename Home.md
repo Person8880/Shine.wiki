@@ -31,10 +31,7 @@ Shine has two base configuration files, BaseConfig.json and UserConfig.json. The
 * [Configuring users](https://github.com/Person8880/Shine/wiki/Configuring-Users)
 * [Plugin configs](https://github.com/Person8880/Shine/wiki/Plugin-configs)
 * [Gamemode configs](https://github.com/Person8880/Shine/wiki/Gamemode-configs)
-
-## General information
 * [Command syntax](https://github.com/Person8880/Shine/wiki/Command-syntax)
-* [Using Shine with other mods](https://github.com/Person8880/Shine/wiki/Using-Shine-with-other-mods)
 
 ## Plugin information
 These are all the plugins that are shipped with Shine.
