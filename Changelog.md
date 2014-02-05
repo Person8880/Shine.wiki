@@ -7,7 +7,7 @@
 - Added per map round limits.
 - Server switch menu accounts for reserved slots when displaying the server population.
 - Added the "StartDelay" option to the pregame plugin. When set to a time (in seconds) greater than 0, it will force a delay at the start of a map before the game can start.
-- Fixed tournament mode breaking things when disabled.
+- Fixed tournament mode breaking things when disabled using sh_unloadplugin.
 - Fixed reserved slots not changing the tag when a client with a reserved slot disconnects.
 
 ### Revision 142 - 16/01/14 (Shine is over a year old!)
