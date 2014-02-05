@@ -1,6 +1,6 @@
 ## Workshop addon changelog
 ### Revision 143 - 05/02/14
-- - Added the ability to set per command access restrictions. See this page for an explanation: https://github.com/Person8880/Shine/wiki/Configuring-Users#wiki-group-command-argument-restrictions
+- Added the ability to set per command access restrictions. See this page for an explanation: https://github.com/Person8880/Shine/wiki/Configuring-Users#wiki-group-command-argument-restrictions
 - Added the round limiter plugin from Ghoul.
 - Added a standard method to check for whether a plugin is enabled, and to acquire its table.
 - Replaced sv_say with sh_say.
