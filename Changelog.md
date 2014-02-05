@@ -5,7 +5,7 @@
 - Added a standard method to check for whether a plugin is enabled, and to acquire its table.
 - Replaced sv_say with sh_say.
 - Added commands to change interp and move rate live.
-- Added per map round limits.
+- Added the ability to set per map round limits.
 - Server switch menu accounts for reserved slots when displaying the server population.
 - Added the "StartDelay" option to the pregame plugin. When set to a time (in seconds) greater than 0, it will force a delay at the start of a map before the game can start.
 - Fixed tournament mode breaking things when disabled using sh_unloadplugin.
