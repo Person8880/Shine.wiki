@@ -28,6 +28,14 @@ JoinTeam( Gamerules, Player, NewTeam, Force ) --Return a team number to alter th
 
 MapChange() --Called the moment before the map is changed.
 
+MapLoadEntity( MapName, GroupName, Values )
+
+MapPostLoad() --Called after the server has finished loading the map.
+
+MapPreLoad() --Called just before the server is going to load the map.
+
+NS2EventHook( Name, Func ) --Called when an event is being hooked with the built in system. Return true and a replacement function to override.
+
 OnBuildingRecycled( Building, ID )
 
 OnCommanderNotify( Commander, LocationID, TechID )
