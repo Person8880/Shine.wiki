@@ -1,4 +1,15 @@
 ## Workshop addon changelog
+### Revision 143 - 05/02/14
+- Added the round limiter plugin from Ghoul.
+- Added a standard method to check for whether a plugin is enabled, and to acquire its table.
+- Replaced sv_say with sh_say.
+- Added commands to change interp and move rate live.
+- Added per map round limits.
+- Server switch menu accounts for reserved slots when displaying the server population.
+- Added the ability to force a delay at the start of a map before the game can start to allow players to load.
+- Fixed tournament mode breaking things when disabled.
+- Fixed reserved slots not changing the tag when a client with a reserved slot disconnects.
+
 ### Revision 142 - 16/01/14 (Shine is over a year old!)
 - Added web config loading. Allows you to load config files for any plugin from a remote web server. See this page for setup details: https://github.com/Person8880/Shine/wiki/Plugin-web-configs
 - Improved chatbox scaling and text scaling at lower resolutions.
