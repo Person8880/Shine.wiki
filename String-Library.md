@@ -42,6 +42,21 @@ Output:
 ]]
 ```
 
+## string.DigitalTime
+
+    string.DigitalTime( number Time )
+
+Returns a digital clock style representation of the time in the form "Minutes:Seconds".
+
+```lua
+Print( string.TimeToString( 130 ) )
+
+--[[
+Output:
+> 02:10
+]]
+```
+
 ## string.UTF8Length
 
     string.UTF8Length( String )
