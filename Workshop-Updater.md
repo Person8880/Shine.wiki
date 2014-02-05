@@ -20,7 +20,9 @@ The default config looks something like this:
     "CheckInterval": 60,
     "RepeatNotifications": true,
     "NotifyInterval": 180,
-    "ForceMapChangeAfterNotifications": 5
+    "ForceMapChangeAfterNotifications": 5,
+    "ForceMapvote": false,
+    "ForceMapvoteAtRoundEnd": false
 }
 ```
 
@@ -32,3 +34,5 @@ The file should be called "WorkshopUpdater.json" and should be placed in the dir
 |RepeatNotifications|If true, notifications will repeat at the interval defined in "NotifyInterval".|
 |NotifyInterval|Number of seconds between each repeated update notification.|
 |ForceMapChangeAfterNotifications|Number of update notifications after which to cycle the map even if players are present and/or playing. Set to 0 to disable. If this is set higher than 1, be sure to set "RepeatNotifications" to true.|
+|ForceMapvote|If set to true, a map vote will be called when a mod is out of date.|
+|ForceMapvoteAtRoundEnd|If set to true, a map vote will be called at the end of the current round when a mod is out of date.|
