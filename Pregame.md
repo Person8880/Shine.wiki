@@ -16,7 +16,8 @@ The default config looks something like this:
     "CountdownTime": 15,
     "RequireComs": 1,
     "AbortIfNoCom": false,
-    "AllowAttackPreGame": true
+    "AllowAttackPreGame": true,
+    "StartDelay": 0
 }
 ```
 
@@ -30,3 +31,4 @@ The file should be called "PreGame.json" and should be placed in the directory d
 |CountdownTime|If you are using the plugin with "RequireComs" set to 1 or 2, then once two commanders are present, the game will start after this amount of time.|
 |AbortIfNoCom|If you are using "RequireComs" 1 or 2, then the countdown to start will be aborted if a commander leaves the chair and this is set to true.|
 |AllowAttackPreGame|If set to false, then attacking is denied for the entire pregame.|
+|StartDelay|If set to a time (in seconds) greater than 0, it will force the game to wait this long after a map change until a game can start.|
