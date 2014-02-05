@@ -133,3 +133,25 @@ To define a minimum and/or maximum player count required for a map, you need to 
 ```
 
 For maps you want to limit, make them a table entry in the maps list, and set the "min" and "max" values.
+
+## Defining per map round or time limits
+To define a round or time limit for specific maps, you again need to edit your "MapCycle.json" file.
+
+```
+{
+  "mode": "order",
+  "maps": [ 
+    "ns2_biodome",
+    "ns2_docking",
+    "ns2_mineshaft",
+    "ns2_refinery",
+    "ns2_summit",
+    "ns2_tram",
+    { "map": "ns2_veil", "time": 45 },
+    { "map": "ns2_descent", "rounds": 2 }
+  ],
+  "time": 30,
+  "mods": [ "706d242" ]
+}
+```
+Here we've set ns2_veil to have a 45 minute time limit instead of the global 30, and we've set ns2_descent to have a fixed 2 round limit.
