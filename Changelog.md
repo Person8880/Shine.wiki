@@ -1,4 +1,8 @@
 ## Workshop addon changelog
+### Revision 144 - 06/02/14
+- Fixed counting issues in the vote surrender plugin.
+- Fixed reserved slot count being incorrectly reported after a client with a reserved slot disconnects.
+
 ### Revision 143 - 05/02/14
 - Added the ability to set per command access restrictions. See this page for an explanation: https://github.com/Person8880/Shine/wiki/Configuring-Users#wiki-group-command-argument-restrictions
 - Added the round limiter plugin from Ghoul.
