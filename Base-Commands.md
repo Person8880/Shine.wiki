@@ -15,7 +15,8 @@ The default config will look something like this:
     "Interp": 100,
     "MoveRate": 30,
     "FriendlyFire": false,
-    "FriendlyFireScale": 1
+    "FriendlyFireScale": 1,
+    "FriendlyFirePreGame": true
 }
 ```
 
@@ -32,6 +33,7 @@ Interp | Sets the interpolation time in milliseconds. Don't change it unless you
 MoveRate | Sets the move rate. Uncertain if this has an effect, but try it and see. Again, only if you know what you're doing.
 FriendlyFire | Sets whether friendly fire should be enabled.
 FriendlyFireScale | Sets a scale multiplier on friendly fire damage.
+FriendlyFirePreGame | Sets whether to allow friendly fire before a round has started.
 
 ## Commands
 
