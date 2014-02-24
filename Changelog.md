@@ -1,4 +1,10 @@
 ## Workshop addon changelog
+### Revision 145 - 24/02/14
+- Fixed counting issues with the AFK kick plugin and map votes.
+- Shuffle and map votes now give more descriptive errors when a vote cannot be made.
+- Removed reliance on an NS2 function that would rarely add extra players that did not exist to the player list when shuffling which would cause team imbalances.
+- Added the "WinCondition" option to the round limiter plugin to set how to determine the winner. The default value of 1 is the current score based. 2 is the team with the most captured RTs at the end, and 3 is the team that collected the most team resources over the round.
+
 ### Revision 144 - 06/02/14
 - Fixed counting issues in the vote surrender plugin.
 - Fixed reserved slot count being incorrectly reported after a client with a reserved slot disconnects.
