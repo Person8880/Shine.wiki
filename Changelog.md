@@ -1,4 +1,10 @@
 ## Workshop addon changelog
+### Revision 146 - 19/03/14
+- The round limiter now explains how it chooses the winner.
+- Tech points count as 2 RTs when using the most RTs winner method.
+- Added "sh_who" command to check ranking information about a single player, or all players.
+- Added strict type checking to all chat message functions to eliminate Shine as the cause of gaps in the message table, and to avoid the chatbox erroring out.
+
 ### Revision 145 - 24/02/14
 - Fixed counting issues with the AFK kick plugin and map votes.
 - Shuffle and map votes now give more descriptive errors when a vote cannot be made.
