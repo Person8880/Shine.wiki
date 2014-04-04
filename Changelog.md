@@ -1,4 +1,8 @@
 ## Workshop addon changelog
+### Revision 147 - 04/04/14
+- Workshop updater now uses the Steam API to check for mod updates, condensing multiple HTTP requests into 1 (thanks Ghoul).
+- Made certain plugins ignore bots when counting players, which was causing unexpected behaviour.
+
 ### Revision 146 - 19/03/14
 - The round limiter now explains how it chooses the winner.
 - Tech points count as 2 RTs when using the most RTs winner method.
