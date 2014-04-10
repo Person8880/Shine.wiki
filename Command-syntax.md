@@ -12,7 +12,16 @@ For example,
 
     sh_forcerandom ^
 
-would put you on a random team.
+would put you onto a random team.
+
+## Targeting a specific NS2/Steam ID
+The default targeting will look through game ID, NS2/Steam ID and name to target (in that order). If you want to be sure of who you are targeting, you can use $<ID> to target a specific Steam/NS2 ID.
+
+For example,
+
+    sh_forcerandom $123456
+
+would put the player with NS2 ID 123456 onto a random team.
 
 ## Teams
 For commands that require you to specify a team, just use 'alien' or 'marine' or any variation of them (as long as it's a single word). Shine will sort out the team number stuff for you so you don't have to know that Aliens are team 2 and Marines are team 1.
@@ -42,7 +51,7 @@ For example,
 will force everyone in the ready room to a random team.
 
 ## Selecting entire user groups
-You can select everyone in a certain user group with %groupname. To select all those who aren't in a set user group, use %guest.
+You can select everyone in a certain user group with %groupname. To select all those who aren't in a set user group, use %guest. **Note: groups with spaces in their name will not work with this.**
 
 For example,
 
