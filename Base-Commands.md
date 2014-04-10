@@ -68,5 +68,5 @@ sh_ungag | !ungag | \<player\> | Allows the given player to use text chat again 
 sh_cheats | !cheats | N/A | Enables or disables cheats on the server.
 sh_forceroundstart | !forceroundstart | N/A | Forces the round to start.
 sh_friendlyfire | !ff or !friendlyfire | \<scale\> | Sets and saves the friendly fire scale. Set to 0 to disable.
-sh_interp | !interp | <interpolation time> | Sets the interpolation time (in ms) to use and saves it (default is 100).
-sh_moverate | !moverate | <rate> | Sets the move rate and saves it (default is 30).
+sh_interp | !interp | \<interpolation time\> | Sets the interpolation time (in ms) to use and saves it (default is 100).
+sh_moverate | !moverate | \<rate\> | Sets the move rate and saves it (default is 30).
