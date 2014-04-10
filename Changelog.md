@@ -1,4 +1,12 @@
 ## Workshop addon changelog
+### Revision 148 - 10/04/14
+- Fixed workshop updater saying "nil" was updated when receiving a bad response from the Steam API.
+- Fixed JSON syntax errors in config files causing Shine to fail to load properly. It will now display a warning when a syntax error is found, and load the default version of the config.
+- Added team names and targetting directives for Marine vs Marine. You can use @blue and @orange to target the two teams, and use blue and orange as team names for commands that take a team argument.
+- Made name matching smarter. It now matches the player that has the given part of their name furthest to the left. E.g, matching "pers" when there are players with names "Person8880" and "Vipers" will pick out "Person8880" every time.
+- Added the $ directive to target using Steam/NS2 ID only. For example, $123456 targets the player with NS2 ID 123456.
+- Fixed a few issues requested by plugin/mod authors.
+
 ### Revision 147 - 04/04/14
 - Workshop updater now uses the Steam API to check for mod updates, condensing multiple HTTP requests into 1 (thanks Ghoul).
 - Made certain plugins ignore bots when counting players, which was causing unexpected behaviour.
