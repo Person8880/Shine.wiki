@@ -1,4 +1,12 @@
 ## Workshop addon changelog
+### Revision 149 - 25/04/14
+- The badge plugin now supports Badges+ mod's badge rows.
+- The pregame plugin now works with MvM.
+- Fixed some phrasing issues with notifications in MvM.
+- Kick votes can no longer be called on players with a higher immunity than the player calling the vote.
+- The AFK kick plugin now ignores players waiting for team balance.
+- Fixed a few bugs when a plugin fails to load, and specifically with the mapvote plugin when it failed to load because of a bad map cycle.
+
 ### Revision 148 - 10/04/14
 - Fixed workshop updater saying "nil" was updated when receiving a bad response from the Steam API.
 - Fixed JSON syntax errors in config files causing Shine to fail to load properly. It will now display a warning when a syntax error is found, and load the default version of the config.
