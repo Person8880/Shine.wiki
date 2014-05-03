@@ -30,3 +30,19 @@ You can also assign badges to users individually. It works the same as for group
     "Badge": "nyancat"
 },
 ```
+
+### Assigning badges to rows (for the Badges+ mod)
+To assign badges to rows, use the following format for the "Badges" table:
+
+```
+"Badges": {
+    "1": [
+        "nyancat"
+    ],
+    "2": [
+        "unicorn"
+    ]
+}
+```
+
+where the number index is the badge row, and each row contains a list of badges in it. You can assign up to 10 rows, with 5 being the middle (default) row.
