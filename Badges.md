@@ -37,10 +37,12 @@ To assign badges to rows, use the following format for the "Badges" table:
 ```
 "Badges": {
     "1": [
-        "nyancat"
+        "nyancat",
+        "heart"
     ],
     "2": [
-        "unicorn"
+        "unicorn",
+        "marine"
     ]
 }
 ```
