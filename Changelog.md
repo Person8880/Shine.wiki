@@ -1,4 +1,11 @@
 ## Workshop addon changelog
+### Revision 150 - 03/05/14
+- Fixed a script error when trying to suspend/resume an unloaded plugin.
+- Fixed an oversight that meant non-ranked players couldn't start a kick vote against another non-ranked player.
+- Updated support for Badges+ mod.
+- Removed annotate command when using sh_unstuck.
+- Sped up permission checking for groups with inheritance.
+
 ### Revision 149 - 25/04/14
 - The badge plugin now supports Badges+ mod's badge rows.
 - The pregame plugin now works with MvM.
