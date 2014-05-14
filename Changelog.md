@@ -1,4 +1,9 @@
 ## Workshop addon changelog
+### Revision 151 - 14/05/14
+- Added temporary fix for "unknown" entries in the Steam browser.
+- Server player info requests (the server switch menu) are now cached to speed things up.
+- Cleaned up the vote random plugin, made certain notifications more consistent.
+
 ### Revision 150 - 03/05/14
 - Fixed a script error when trying to suspend/resume an unloaded plugin.
 - Fixed an oversight that meant non-ranked players couldn't start a kick vote against another non-ranked player.
