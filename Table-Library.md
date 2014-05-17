@@ -17,7 +17,7 @@ Iterates through the given table's keys randomly, so that every time you call it
 
     SortedPairs( Table[, Descending ])
 
-Iterates through the given table in alphabetical A - Z order based on the keys. The table should only contain string keys. Descending reverses the order to Z - A.
+Iterates through the given table in alphabetical A - Z order based on the keys. The table should only contain string keys. Descending = true reverses the order to Z - A.
 
 ## table.Average
 
