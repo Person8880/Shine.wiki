@@ -9,9 +9,7 @@ Shine.AdminMenu
 
 Note that like the vote menu, this is all client side only.
 
-Also note, that when I say GUI objects, I mean SGUI objects. Do not attempt to use the game's basic GUIObjects, that is not what this system uses. See here for the basics of this system:
-
-https://github.com/Person8880/Shine/wiki/Shine%27s-GUI-System
+Also note, that when I say GUI objects, I mean SGUI objects. Do not attempt to use the game's basic GUIObjects, that is not what this system uses. [See here for the basics of this system.](https://github.com/Person8880/Shine/wiki/Shine%27s-GUI-System).
 
 ## Plugin:AddAdminMenuCommand
 This will add a command to the admin menu's commands tab.
