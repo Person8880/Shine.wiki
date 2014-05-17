@@ -49,6 +49,8 @@ When the tab is selected, the `OnInit` function will be run. It will be passed t
 
 The `OnCleanup` function is run when the tab is being switched away. This function should be responsible for saving anything about the GUI elements you want to restore when the tab is switched back to. It should also remove any timers/hooks you may have set up for your tab.
 
+**IMPORTANT NOTE:** GUI elements are destroyed immediately after `OnCleanup` is executed. You should not attempt to use the destroyed objects after this function has been run.
+
 Example:
 
 ```lua
