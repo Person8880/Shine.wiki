@@ -51,7 +51,7 @@ As far as I know, there's no way around this. You must make sure you never paren
 The controls that use stencils are:
 
 * Panels when Panel:SetScrollable() is set.
-* Category panels use stencils.
+* CategoryPanels use stencils.
 * TabPanels use stencils for the tab list.
 * Lists use stencils.
 * TextEntries use stencils.
