@@ -57,7 +57,7 @@ Example:
 
 ```lua
 function Plugin:SetupAdminMenuCommands()
-    self:AddAdminMenuTab( "Maps", {
+    self:AddAdminMenuTab( "Awesome Tab", {
         OnInit = function( Panel, Data )
             --Create your GUI objects here, and make sure they're parented to Panel.
             if Data and Data.ImportantInformation then
