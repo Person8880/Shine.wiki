@@ -7,6 +7,18 @@ The table library included with Shine extends the `table` library with extra use
 
 Prints the contents of the table to the console, including all sub table's contents too.
 
+## RandomPairs
+
+    RandomPairs( Table[, Descending ])
+
+Iterates through the given table's keys randomly, so that every time you call it, the order of iteration will be different.
+
+## SortedPairs
+
+    SortedPairs( Table[, Descending ])
+
+Iterates through the given table in alphabetical A - Z order based on the keys. The table should only contain string keys. Descending reverses the order to Z - A.
+
 ## table.Average
 
     table.Average( Array )
