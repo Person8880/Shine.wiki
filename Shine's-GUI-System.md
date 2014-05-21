@@ -43,6 +43,24 @@ SecondButton:SetupFromTable{
 
 Both buttons above will be identically sized and placed.
 
+## Removing an SGUI control
+If the control has a parent:
+
+```lua
+Control:SetParent()
+Control:Destroy()
+```
+
+The use of set parent is necessary when destroying a parented object so that it does not skip destroying its GUI objects. Removing an object with children removes all their GUI objects for them (part of NS2's GUI object system), so the differentiation between removing one element and removing all of them is needed.
+
+For a control with no parent:
+
+```lua
+Control:Destroy()
+```
+
+Note that if this control has children, they are all destroyed along with it.
+
 ## Limitations
 There is a single, very important and very disappointing limitation with GUI in NS2. You cannot place a culled object inside another culled object. For instance, you cannot place a text entry control inside a panel with a scrollbar that is culling objects outside its size.
 
