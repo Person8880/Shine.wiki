@@ -40,10 +40,10 @@ function Plugin:SetupAdminMenuCommands()
 end
 ```
 
-## Plugin:AddTab
+## Plugin:AddAdminMenuTab
 This will add a new tab to the admin menu. This tab will only exist if the plugin is active. If the plugin is disabled, this tab will be removed.
 
-    Plugin:AddTab( string Name, table Data )
+    Plugin:AddAdminMenuTab( string Name, table Data )
 
 The name is the text that will appear on the tab's button. The Data table must contain an `OnInit` function value, and may also contain an `OnCleanup` function.
 
