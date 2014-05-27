@@ -1,4 +1,25 @@
 ## Workshop addon changelog
+### Revision 152 - Shine 1.0 27/05/14
+This is probably the biggest update I have done for this mod. After this update, any further updates will most likely be only fixes for small issues.
+
+- Added in game administration menu. Give access to "sh_adminmenu" and bind a key to it (or just type it in the console, or !menu in chat) to use.
+
+- Fixed the AFK kick plugin checking team spectators.
+
+- Fixed the namefilter plugin not passing the right arguments when banning a player.
+
+- Added third optional boolean argument to "sh_loadplugin" and "sh_unloadplugin". If true, the state of the plugin will be saved to the base config file.
+
+- Fixed a few leftover counting errors.
+
+- The map vote plugin now checks to make sure maps in the map cycle and forced maps list are string values.
+
+- GUI buttons now behaves in the standard way of not pressing a button until you release the mouse on it.
+
+- The MotD window can now be typed in (supports ASCII characters only, no unicode).
+
+- Improved various aspects for plugin developers, including an easy interface to add to the admin menu and a set of mostly finished GUI controls.
+
 ### Revision 151 - 14/05/14
 - Added temporary fix for "unknown" entries in the Steam browser.
 - Server player info requests (the server switch menu) are now cached to speed things up.
