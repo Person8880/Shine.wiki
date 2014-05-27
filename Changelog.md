@@ -1,4 +1,7 @@
 ## Workshop addon changelog
+### Revision 153 - 27/05/14
+- Hotfix for silly logic error.
+
 ### Revision 152 - Shine 1.0 27/05/14
 This is probably the biggest update I have done for this mod. After this update, any further updates will most likely be only fixes for small issues.
 
