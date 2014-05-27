@@ -14,7 +14,7 @@ This is probably the biggest update I have done for this mod. After this update,
 
 - The map vote plugin now checks to make sure maps in the map cycle and forced maps list are string values.
 
-- GUI buttons now behaves in the standard way of not pressing a button until you release the mouse on it.
+- GUI buttons now behave in the standard way of not pressing a button until you release the mouse on it.
 
 - The MotD window can now be typed in (supports ASCII characters only, no unicode).
 
