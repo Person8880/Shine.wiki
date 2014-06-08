@@ -21,7 +21,7 @@ Returns a table of name->value pairs containing all upvalues in the given functi
 
 ## Shine.SetUpValue
 
-    Shine.SetUpValue( Function, Name, NewValue, Recursive )
+    Shine.SetUpValue( Function, Name, NewValue[, Recursive ] )
 
 Sets the upvalue with the name `Name` in `Function` to the value `NewValue`. If `Recursive` is true, then it will search the function upvalues of `Function` and replace a matching upvalue in those too.
 
@@ -29,7 +29,7 @@ Returns the replaced upvalue, or nil if it was not found.
 
 ## Shine.SetUpValues
 
-    Shine.SetUpValues( Function, Values, Recursive )
+    Shine.SetUpValues( Function, Values[, Recursive ] )
 
 Sets all upvalues in `Function` provided as name->value pairs in `Values` to the values given. If `Recursive` is true, then the same is done for function upvalues of `Function`.
 
