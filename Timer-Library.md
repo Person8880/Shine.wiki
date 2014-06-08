@@ -5,7 +5,7 @@ All timer functions are contained in:
 
     Shine.Timer
 
-Delays are in seconds. Timers are available on both the server and the client.
+Delays are in seconds. Timers are available on both the server and the client. Timer callbacks receive the timer object as an argument. You can either use the Shine.Timer/Plugin functions to manipulate timers by name, or you can store the timer object returned by the timer creation functions and use them as objects.
 
 ## Shine.Timer.Simple
 
@@ -16,7 +16,7 @@ Creates a simple timer, which is essentially a delayed action. Runs only once af
 ### Example:
 
 ```lua
-Shine.Timer.Simple( 1, function()
+Shine.Timer.Simple( 1, function( Timer )
     Shared.Message( "Hello there, it's been 1 second since you asked me to run!" )
 end )
 ```
@@ -31,7 +31,7 @@ Creates a timer that runs for the given number of times (Reps) with the given de
 
 ```lua
 local Time = 10
-Shine.Timer.Create( "10 Second Count", 1, 10, function()
+Shine.Timer.Create( "10 Second Count", 1, 10, function( Timer )
     Shared.Message( tostring( Time ) )
     Time = Time - 1
 end )
