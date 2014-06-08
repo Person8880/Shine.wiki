@@ -74,6 +74,7 @@ If you want to create plugins for Shine, see these pages.
 * [Extending the admin menu](https://github.com/Person8880/Shine/wiki/Extending-the-Admin-Menu)
 
 ### Libraries
+* [Debug](https://github.com/Person8880/Shine/wiki/Debug-Library)
 * [Hook](https://github.com/Person8880/Shine/wiki/Hook-Library)
 * [Maths](https://github.com/Person8880/Shine/wiki/Maths-Library)
 * [Player](https://github.com/Person8880/Shine/wiki/Player-Library)
