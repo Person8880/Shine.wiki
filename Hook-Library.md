@@ -182,3 +182,27 @@ Shine.Hook.SetupGlobalHook( "print", "OnLuaPrint", function( OldFunc, ... )
     return OldFunc( ... )
 end )
 ```
+
+## Shine.Hook.ReplaceLocalFunction
+
+    Shine.Hook.ReplaceLocalFunction( function ContainerFunction, string FunctionName, function ReplacementFunction[, table DifferingValues, boolean Recurisive ] )
+
+Takes the local function named `FunctionName` that `ContainerFunction` has, and replaces it with `ReplacementFunction`.
+
+In doing so, `ReplacementFunction` receives all upvalues that the original function has. If you pass in `DifferingValues`, then the upvalues with names in this table will be replaced in your replacement function with the values given.
+
+This function returns the replaced local function.
+
+### Example
+
+```lua
+local GetCriticalHivePosition
+local AssignPlayerToEgg
+local OldUpdateAlienSpectators
+
+local function UpdateAlienSpectators( self )
+    --Do your cool replacement stuff here.
+end
+
+OldUpdateAlienSpectators = Shine.Hook.ReplaceLocalFunction( AlienTeam.Update, "UpdateAlienSpectators", UpdateAlienSpecators )
+```
