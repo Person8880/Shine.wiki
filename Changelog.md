@@ -1,10 +1,11 @@
 ## Workshop addon changelog
-### Revision 155 - 08/06/14
+### Revision 155/156 - 08/06/14
 - Prevented other mods from breaking network message behaviour when they incorrectly override network message sending (NS2+...).
 - Messages from sh_say now show up in the web admin.
 - If an action cannot be performed, the vote menu will now not play the button press sound to avoid confusion.
 - Improved the timer library for developers.
 - Improved the debug library for developers.
+- Fixed minor script error relating to button sounds.
 
 ### Revision 153/154 - 27/05/14
 - Hotfix for silly logic error.
