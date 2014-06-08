@@ -5,7 +5,9 @@ All timer functions are contained in:
 
     Shine.Timer
 
-Delays are in seconds. Timers are available on both the server and the client. Timer callbacks receive the timer object as an argument. You can either use the Shine.Timer/Plugin functions to manipulate timers by name, or you can store the timer object returned by the timer creation functions and use them as objects.
+Delays are in seconds. Timers are available on both the server and the client.
+
+Timer callbacks receive the timer object as an argument. You can either use the Shine.Timer/Plugin functions to manipulate timers by name, or you can store the timer object returned by the timer creation functions and use them as objects.
 
 ## Shine.Timer.Simple
 
