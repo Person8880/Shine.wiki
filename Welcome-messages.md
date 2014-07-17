@@ -25,6 +25,8 @@ The default config should look something like this:
   }
 ```
 
+The file should be called "WelcomeMessages.json" and should be placed in the directory defined as your plugin config directory (default is config://shine/plugins).
+
 |Option|Description|
 |------|-----------|
 |MessageDelay|Sets how many seconds to wait after a client connects before displaying their welcome message.|
