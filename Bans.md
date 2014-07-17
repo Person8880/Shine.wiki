@@ -41,6 +41,8 @@ If you place bans in the "Banned" table in the same way as "123456" is, you can 
 
 If you are loading bans from the web, you can use the default NS2 format to add bans or the format above.
 
+The file should be called "Bans.json" and should be placed in the directory defined as your plugin config directory (default is config://shine/plugins). 
+
 Option | Description
 ------ | -----------
 DefaultBanTime | Time in minutes to ban by default if you do not give a time.
