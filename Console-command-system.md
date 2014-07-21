@@ -37,6 +37,15 @@ All types can have a custom error message if not set to optional. This is done b
 
 Numbers can have a minimum `Min = Value`, maximum `Max = Value` and be set to round off `Round = true`. Strings can be set to take from the entire line as one string `TakeRestOfLine = true` and have a max length `MaxLength = Value`.
 
+## Help text
+You can also specify the text that should show when the command is listed using "sh_help".
+
+```lua
+CommandObj:Help( HelpText )
+```
+
+Here `HelpText` should be a short description of what the command does and the arguments it expects.
+
 ## Client commands
 Shine also supports creating commands on the client, but the argument types are more limited. Creating client commands must be done on the client side, in client.lua or shared.lua.
 
