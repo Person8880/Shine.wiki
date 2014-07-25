@@ -14,6 +14,9 @@ The default config will look something like this:
     "DisableLuaRun": false,
     "Interp": 100,
     "MoveRate": 30,
+    "TickRate": 30,
+    "SendRate": 20,
+    "BWLimit": 25,
     "FriendlyFire": false,
     "FriendlyFireScale": 1,
     "FriendlyFirePreGame": true
