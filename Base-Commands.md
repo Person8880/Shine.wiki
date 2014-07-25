@@ -69,5 +69,16 @@ sh_ungag | !ungag | \<player\> | Allows the given player to use text chat again 
 sh_cheats | !cheats | N/A | Enables or disables cheats on the server.
 sh_forceroundstart | !forceroundstart | N/A | Forces the round to start.
 sh_friendlyfire | !ff or !friendlyfire | \<scale\> | Sets and saves the friendly fire scale. Set to 0 to disable.
+
+## Server rate commands (for build 267)
+These commands affect the performance and bandwidth usage of your server. Consider carefully what you set them to. If you don't know what they are, then leave them as default.
+
+There are some inter-dependent rates. The commands will automatically warn you if you tried to set them out of the allowed range.
+
+Command | Chat Command | Arguments | Description
+------- | ------------ | --------- | -----------
 sh_interp | !interp | \<interpolation time\> | Sets the interpolation time (in ms) to use and saves it (default is 100).
 sh_moverate | !moverate | \<rate\> | Sets the move rate and saves it (default is 30).
+sh_tickrate | !tickrate | \<rate\> | Sets the tick rate and saves it (default is 30).
+sh_bwlimit | !bwlimit | \<limit in kb/s\> | Sets the bandwidth limit per player and saves it (default is 25kb/s).
+sh_sendrate | !sendrate | \<rate\> | Sets the rate to send updates to clients and saves it.
