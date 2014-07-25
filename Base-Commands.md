@@ -52,6 +52,7 @@ sh_kick | !kick | \<player\> | Kicks the given player from the server.
 sh_status | N/A | N/A | Prints a list of all connected players and their information.
 sh_who | N/A | \<optional player\> | Prints ranking information of all connected players, or the given player.
 sh_changelevel | !map | \<mapname\> | Changes the map to the given map name.
+sh_cyclemap | !cyclemap | N/A | Changes the map to the next in the map cycle.
 sh_listmaps | N/A | N/A | Lists all maps found on the server.
 sh_reset | !reset | N/A | Resets the game round.
 sh_rr | !rr | \<players\> | Moves the given player(s) to the ready room.
