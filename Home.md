@@ -40,6 +40,7 @@ These are all the plugins that are shipped with Shine.
 * [Badges](https://github.com/Person8880/Shine/wiki/Badges)
 * [Bans](https://github.com/Person8880/Shine/wiki/Bans)
 * [Base commands](https://github.com/Person8880/Shine/wiki/Base-Commands)
+* [Commander bans](https://github.com/Person8880/Shine/wiki/Commander-Bans)
 * [Fun commands](https://github.com/Person8880/Shine/wiki/Fun-Commands)
 * [Logging](https://github.com/Person8880/Shine/wiki/Logging)
 * [Map vote](https://github.com/Person8880/Shine/wiki/Map-Vote)
