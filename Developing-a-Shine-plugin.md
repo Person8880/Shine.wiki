@@ -35,13 +35,13 @@ https://github.com/Person8880/Shine/wiki/Datatables
 ## Plugin loading
 How a plugin is loaded depends on which state(s) it is using.
 
-### Server side only plugin loading process goes like this:
+### Server side only
 1. Load plugin's Lua file.
 2. Check to make sure the plugin registered itself with Shine:RegisterExtension().
 3. If it's defined HasConfig = true, run Plugin:LoadConfig().
 4. Run Plugin:Initialise(), if this returns true, the plugin is assumed to have loaded successfully.
 
-### Shared plugins, (i.e plugins with a shared.lua file) will load differently:
+### Shared plugins, (i.e plugins with a shared.lua file)
 1. Load the shared.lua file in the plugin's folder.
 2. Check to make sure the plugin registered itself.
 3. On the server, load server.lua if it exists, with the global value 'Plugin' set to the table registered in the shared.lua file. On the client, load client.lua if it exists, with the global value 'Plugin' set to the table registered in the shared.lua file.
@@ -51,7 +51,7 @@ The load process then stops here, and waits for the server to confirm that the p
 4. If either side has defined Plugin.HasConfig = true, then run Plugin:LoadConfig().
 5. Run Plugin:Initialise(), if this returns true, the plugin is assumed to have loaded successfully.
 
-### Client only plugins (i.e plugins with only a client.lua file) will again load differently.
+### Client only plugins (i.e plugins with only a client.lua file)
 1. Load the client.lua file in the plugin's folder.
 2. Wait to be told to enable. A client side command can be used to enable the plugin.
 3. Enabling works as before, running Plugin:LoadConfig() if Plugin.HasConfig = true and returning Plugin:Initialise().
@@ -119,11 +119,13 @@ end
 ```
 
 ### Plugin:Cleanup()
-This function is called when the plugin is unloaded. By default, it removes any commands bound to the plugin with Plugin:BindCommand(). If you have more to cleanup, then you will want to define the function and call the base class cleanup to clean up your bound commands, i.e
+This function is called when the plugin is unloaded. By default, it removes any commands bound to the plugin with Plugin:BindCommand() and any timers created using the plugin timer functions.
+
+If you have more to cleanup, then you will want to define the function and call the base class cleanup to clean up your bound commands, i.e
 
 ```lua
 function Plugin:Cleanup()
-    --Cleanup your extra stuff like timers, data etc.
+    --Cleanup your extra stuff like data etc.
 
     self.BaseClass.Cleanup( self )
 end
@@ -164,7 +166,7 @@ function Plugin:CreateCommands()
 end
 ```
 
-Commands created using `Plugin:BindCommand()` will be removed for you on plugin shutdown providing you didn't define `Plugin:Cleanup()` or you call the base class cleanup in it (see the Plugin:Cleanup() section above).
+Commands created using `Plugin:BindCommand()` will be removed for you on plugin unload providing you didn't define `Plugin:Cleanup()` or you call the base class cleanup in it (see the Plugin:Cleanup() section above).
 
 I cover the console/chat command system in [greater detail here.](https://github.com/Person8880/Shine/wiki/Console-command-system)
 
