@@ -167,3 +167,44 @@ end
 Commands created using `Plugin:BindCommand()` will be removed for you on plugin shutdown providing you didn't define `Plugin:Cleanup()` or you call the base class cleanup in it (see the Plugin:Cleanup() section above).
 
 I cover the console/chat command system in [greater detail here.](https://github.com/Person8880/Shine/wiki/Console-command-system)
+
+## Plugin inheritance
+New to revision 157, plugins can now inherit values from another plugin, allowing for easier development of plugins that do similar things. Plugins can even inherit in a chain, there's nothing stopping you from inheriting from a plugin that also inherits.
+
+To inherit from another plugin, you need to pass a third table argument to `Shine:RegisterExtension()` as follows:
+
+```lua
+Shine:RegisterExtension( "myawesomeplugin", Plugin, {
+    Base = "baseplugin"
+} )
+```
+
+### Blacklisting keys
+
+Sometimes you might want to ignore some specific functions/values from the parent plugin, for instance, a hook that the parent has but the child plugin doesn't want. To do this, add a `BlacklistKeys` field to the table as follows:
+
+```lua
+Shine:RegisterExtension( "myawesomeplugin", Plugin, {
+    Base = "baseplugin",
+    --This plugin will not use the ClientConnect or ClientDisconnect functions from the parent plugin.
+    BlacklistKeys = {
+        ClientConnect = true,
+        ClientDisconnect = true
+    }
+} )
+```
+
+### Whitelisting keys
+
+Alternatively, you can set a specific whitelist of keys so that the plugin only inherits those values and no others. To do this, add a `WhitelistKeys` field to the table as follows:
+
+```lua
+Shine:RegisterExtension( "myawesomeplugin", Plugin, {
+    Base = "baseplugin",
+    --This plugin will ONLY use the ClientConnect and ClientDisconnect functions from the parent plugin.
+    WhitelistKeys = {
+        ClientConnect = true,
+        ClientDisconnect = true
+    }
+} )
+```
