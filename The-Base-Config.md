@@ -75,7 +75,6 @@ ActiveExtensions | This determines which plugins to load on startup. You may loa
 EnableLogging | This enables Shine's logging system, which stores log files by date in the LogDir directory.
 LogDir | If Shine's logging system is enabled, then log files will be stored here. Make sure you keep the trailing /.
 DateFormat | This determines how Shine should format the date in logs. For Americans, you would use mm-dd-yyyy.
-TimeOffset | This determines the time offset from GMT/UTC for log files.
 ExtensionDir | This determines where to save the config files for Shine's plugins.
 GetUsersFromWeb | This determines whether the users file should be loaded from a URL instead of locally.
 UsersURL | If GetUsersFromWeb is enabled, then this is where Shine will attempt to retrieve the users file from.
