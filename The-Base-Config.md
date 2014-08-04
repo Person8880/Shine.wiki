@@ -24,6 +24,7 @@ The base config file will be stored in **config://shine/BaseConfig.json** or **c
       "namefilter": false,
       "tournamentmode": false
     },
+
     "WebConfigs": {
       "RequestArguments": { "bleh": "stuff" },
       "MaxAttempts": 3,
@@ -34,17 +35,20 @@ The base config file will be stored in **config://shine/BaseConfig.json** or **c
       "IsBlacklist": false,
       "Plugins": { "afkkick": true, "basecommands": true }
     },
+
     "EnableLogging": true,
     "LogDir": "config://shine/logs/",
     "DateFormat": "dd-mm-yyyy",
-    "TimeOffset": 0,
+
     "ExtensionDir": "config://shine/plugins/",
+
     "GetUsersFromWeb": false,
     "UsersURL": "http://www.yoursite.com/users.json",
     "RefreshUsers": false,
     "RefreshInterval": 60,
     "GetUsersWithPOST": false,
     "UserRetrieveArguments": {},
+
     "SilentChatCommands": true,
     "EqualsCanTarget": false,
     "NotifyOnCommand": false,
@@ -52,6 +56,7 @@ The base config file will be stored in **config://shine/BaseConfig.json** or **c
     "NotifyAdminAnonymous": false,
     "ChatName": "Admin",
     "ConsoleName": "Admin",
+
     "AddTag": true,
     "ReportErrors": true
 }
