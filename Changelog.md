@@ -14,6 +14,7 @@
 - Fixed script error when gagging/ungagging from the server console.
 - Fixed bug that would in rare circumstances cause the map vote plugin to not add any maps to a map vote.
 - Fixed map vote plugin forever retaining more last maps than asked for if you lower the amount to store after it has stored more than that amount.
+- Numerous other small improvements.
 
 Developer changes
 - Plugins can now inherit from other plugins, so that you can reduce the amount of work for similar plugins.
