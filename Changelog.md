@@ -1,7 +1,7 @@
 ## Workshop addon changelog
 ### Revision 157 - 05/08/14
 - Fixed error when trying to sort an empty list.
-- Fixed EndGame hooks in logging and tournament not handling draws correctly.
+- Fixed EndGame hooks in the logging and tournamentmode plugins not handling draws correctly.
 - Added a more clear error message when you try to target yourself with a command that does not allow it.
 - Added support for font precaching (thanks Ghoul).
 - Added commands for tweaking the server rates (thanks Ghoul).
