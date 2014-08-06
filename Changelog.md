@@ -1,4 +1,9 @@
 ## Workshop addon changelog
+### Revision 158 - 06/08/14
+- Fixed moverate and interp settings not being applied properly.
+- Fixed some notifications getting overlapped by other chat messages.
+- Minor improvements to the team shuffling system. When using the Hive ranking data, players are placed onto the team they can help the most when joining mid-game. Also, if there is a team imbalance, players on the larger team can switch to the smaller team even if teams are set to be blocked.
+
 ### Revision 157 - 05/08/14
 - Fixed error when trying to sort an empty list.
 - Fixed EndGame hooks in the logging and tournamentmode plugins not handling draws correctly.
