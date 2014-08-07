@@ -84,4 +84,4 @@ sh_interp | !interp | \<interpolation time\> | Sets the interpolation time (in m
 sh_moverate | !moverate | \<rate\> | Sets the move rate and saves it (default is 30).
 sh_tickrate | !tickrate | \<rate\> | Sets the tick rate and saves it (default is 30).
 sh_bwlimit | !bwlimit | \<limit in kb/s\> | Sets the bandwidth limit per player and saves it (default is 25kb/s).
-sh_sendrate | !sendrate | \<rate\> | Sets the rate to send updates to clients and saves it.
+sh_sendrate | !sendrate | \<rate\> | Sets the rate to send updates to clients and saves it (default is 20).
