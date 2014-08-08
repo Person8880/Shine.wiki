@@ -1,4 +1,9 @@
 ## Workshop addon changelog
+### Revision 159 - 08/08/14
+- Hopefully fixed vote menu buttons sometimes being unresponsive.
+- Commands with mandatory arguments now show their help text if you enter just the command into the console.
+- Improved error reporting code.
+
 ### Revision 158 - 06/08/14
 - Fixed moverate and interp settings not being applied properly.
 - Fixed some notifications getting overlapped by other chat messages.
