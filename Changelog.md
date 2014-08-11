@@ -1,4 +1,7 @@
 ## Workshop addon changelog
+### Revision 160 - 11/08/14
+- Fixed weird chatbox error.
+
 ### Revision 159 - 08/08/14
 - Hopefully fixed vote menu buttons sometimes being unresponsive.
 - Commands with mandatory arguments now show their help text if you enter just the command into the console.
