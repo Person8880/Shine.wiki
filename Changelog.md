@@ -1,4 +1,10 @@
 ## Workshop addon changelog
+### Revision 162 - 17/08/14
+- Fixed another weird chatbox bug.
+
+### Revision 161 - 15/08/14
+- Fixed a typo in working out which team to assign a player based on Hive skill.
+
 ### Revision 160 - 11/08/14
 - Fixed weird chatbox error.
 
