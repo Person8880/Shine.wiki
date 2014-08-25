@@ -2,7 +2,7 @@
 ### Revision 163 - 25/08/14
 - Updated ConfigFileUtility.lua to match 268's changes.
 - Text entry carets are now white.
-- Fixed a script error in the bans plugin when attempting to unban a player using the admin menu.
+- Fixed a rare script error in the bans plugin when attempting to unban a player using the admin menu.
 - Added warnings for when a user group's "Commands" entry is incorrect.
 
 ### Revision 162 - 17/08/14
