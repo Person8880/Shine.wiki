@@ -1,4 +1,9 @@
 ## Workshop addon changelog
+### Revision 164 - 01/09/14
+- Fixed occasional error when the AFK kicker moves a player to the ready room.
+- Made the mapvote notifications a bit cleaner.
+- Updated the notification functions so they can use the full UTF8 aware message length the game uses.
+
 ### Revision 163 - 25/08/14
 - Updated ConfigFileUtility.lua to match 268's changes.
 - Text entry carets are now white.
