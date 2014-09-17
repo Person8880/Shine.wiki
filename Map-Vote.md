@@ -36,29 +36,40 @@ The default config looks something like this:
     "IgnoreAutoCycle": {
       "ns2_descent": true
     },
+    "GetMapsFromMapCycle": true,
     "ExcludeLastMaps": 0,
     "AllowExtend": true,
     "ExtendTime": 15,
     "AlwaysExtend": true,
+
     "PercentToStart": 0.6,
     "PercentToFinish": 0.8,
+
     "MaxRevotes": 1,
     "ChooseRandomOnTie": true,
     "TieFails": false,
+
     "VoteDelay": 10,
+
     "ShowVoteChoices": true,
     "MaxOptions": 4,
+
     "VoteLength": 2,
     "ChangeDelay": 10,
+
     "MinPlayers": 10,
+
     "EnableNextMapVote": true,
-    "EnableRTV": true,
     "NextMapVote": 1,
     "MaxExtends": 1,
-    "GetMapsFromMapCycle": true,
+    
+    "EnableRTV": true,
+
     "ForceChange": 60,
+
     "CycleOnEmpty": false,
     "EmptyPlayerCount": 0,
+
     "RoundLimit": 0
 }
 ```
@@ -67,13 +78,20 @@ The file should be called "MapVote.json" and should be placed in the directory d
 
 ## Config Options
 
+### Map options
 Option | Description
 ------ | -----------
 GetMapsFromMapCycle|If true, then the votemaps are taken from the map cycle list directly.
 Maps|If GetMapsFromMapCycle is false, then this is the list of maps that can be voted for.
 ForcedMaps|These maps will always be an option in a map vote.
+DontExtend|Maps in this table ignore the AlwaysExtend setting and are never allowed to be extended.
 IgnoreAutoCycle|These maps will not be cycled to unless they were voted as the next map.
 ExcludeLastMaps|Sets how many previous maps to exclude from map votes.
+
+### Voting options
+
+Option | Description
+------ | -----------
 EnableNextMapVote|Decides whether to hold a vote for the next map.
 EnableRTV|Decides whether to allow players to 'rock the vote' (vote to change the map at any time).
 NextMapVote|The percentage of the way through the current map the next map vote should be held. For example, a value of 0.5 with a 30 minute map time would display the vote after 15 minutes. The default value is 1, which will hold the next map vote at the end of the map rather than after a fixed time.
@@ -81,21 +99,44 @@ MinPlayers|Minimum number of players needed on the server before map change voti
 PercentToStart|Percentage of the server population needing to vote for a map change vote before one begins. The default value of 0.6 means 60%.
 PercentToFinish|RTV votes will end early if this percentage of players have voted. The default value is 80%.
 MaxOptions|Maximum number of maps to provide as voting options per vote.
-AllowExtend|Sets whether to allow the current map into the vote or not.
-AlwaysExtend|Sets whether to always have the current map as a vote option.
-DontExtend|Maps in this table ignore the AlwaysExtend setting and are never allowed to be extended.
-ExtendTime|Time in minutes to extend the current map if it is chosen as the next map.
-MaxExtends|Maximum number of times the current map can be extended before it is no longer an option.
 VoteLength|Time in minutes a map vote should last before determining the winner.
 ShowVoteChoices|Determines whether to broadcast when a player makes a choice in the vote.
+
+### Vote result options
+Option | Description
+------ | -----------
 TieFails|Determines whether a tied result should fail the vote.
 ChooseRandomOnTie|If TieFails is false and this is true, then a random map out of those that tied will be chosen as the winner.
 MaxRevotes|If both TieFails and ChooseRandomOnTie are false, then a revote is called on a tied vote. This controls how many revotes are allowed before giving up.
+
+### Vote delay options
+
+Option | Description
+------ | -----------
 ChangeDelay|Time in seconds after a map vote before changing the map.
 VoteDelay|Time in minutes after a map change or failed vote before allowing another vote.
 ForceChange|Time in seconds left in the current map which should force a change to the next one. The default of 60 means that if a round ends with less than 1 minute remaining, the map will change.
+
+### Extending map options
+
+Option | Description
+------ | -----------
+AllowExtend|Sets whether to allow the current map into the vote or not.
+AlwaysExtend|Sets whether to always have the current map as a vote option.
+ExtendTime|Time in minutes to extend the current map if it is chosen as the next map.
+MaxExtends|Maximum number of times the current map can be extended before it is no longer an option.
+
+### Empty map cycling options
+
+Option | Description
+------ | -----------
 CycleOnEmpty|Sets whether the map should automatically advance to the next in the cycle if the server is empty and the map is past its timelimit.
 EmptyPlayerCount|When there is less than or equal to this many players on the server, the "CycleOnEmpty" setting considers the server empty.
+
+### Round limit options
+
+Option | Description
+------ | -----------
 RoundLimit|Sets the maximum number of rounds allowed on the map. This overrides time based cycling and forces there to be this many rounds before a map cycle/vote.
 
 ## Commands
