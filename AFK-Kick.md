@@ -12,6 +12,7 @@ The default config file should look something like this:
     "Warn": true,
     "WarnTime": 5,
     "MoveToReadyRoomOnWarn": false,
+    "MoveToSpectateOnWarn": false,
     "Delay": 1,
     "OnlyCheckOnStarted": false,
     "IgnoreSpectators": false
@@ -29,7 +30,8 @@ MinPlayers | Controls how many players should be present in the server before st
 WarnMinPlayers | Controls how many players should be present in the server before starting to warn, but not kick, players.
 Warn | Controls whether players should be warned about being kicked.
 WarnTime | Controls how long (in minutes) a player has to be AFK before being warned.
-MoveToReadyRoomOnWarn | Sets whether the player should be moved to the ready room when they are warned.
+MoveToReadyRoomOnWarn | Sets whether players should be moved to the ready room when they are warned.
+MoveToSpectateOnWarn | Sets whether players should be moved to spectate when they are warned. If this is enabled, MoveToReadyRoomOnWarn cannot be enabled.
 Delay | Controls how long (in minutes) after a player joins the plugin should wait before starting to check them.
 OnlyCheckOnStarted | Controls whether to check only when a game is in progress, or all the time.
 IgnoreSpectators | Sets whether to exclude spectators from AFK checks.
