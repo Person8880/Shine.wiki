@@ -1,4 +1,9 @@
 ## Workshop addon changelog
+### Revision 165 - 21/09/14
+- Improved the sorting algorithm for team shuffling.
+- Guests can now target groups/users with a negative immunity (for badge groups so they can still be vote kicked).
+- Added "MoveToSpectateOnWarn" option to the AFK kick plugin.
+
 ### Revision 164 - 01/09/14
 - Fixed occasional error when the AFK kicker moves a player to the ready room.
 - Made the mapvote notifications a bit cleaner.
