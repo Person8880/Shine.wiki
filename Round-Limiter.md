@@ -1,7 +1,7 @@
 ## Overview
 This plugin allows you to force rounds to end after a set max amount of time. If this plugin ends the round the team with a greater overall score wins.
 
-This plugin was contributed by [BrightPaul](https://github.com/BrightPaul).
+This plugin was contributed by [GhoulofGSG9](https://github.com/GhoulofGSG9).
 
 ## Default config
 The default config looks something like this:
