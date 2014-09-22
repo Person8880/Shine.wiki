@@ -1,4 +1,7 @@
 ## Workshop addon changelog
+### Revision 166 - 22/09/14
+- Fixed a silly oversight which broke team shuffling.
+
 ### Revision 165 - 21/09/14
 - Improved the sorting algorithm for team shuffling.
 - Guests can now target groups/users with a negative immunity (for badge groups so they can still be vote kicked).
