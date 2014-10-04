@@ -155,6 +155,8 @@ To add a default group, make a "DefaultGroup" entry in the user config file like
 
 If you want a named group to inherit from the default group, add the `"InheritFromDefault": true` option to it. Note that the default group **cannot inherit from other groups**.
 
+Also, be careful with the "IsBlacklist" setting in the default group. **I highly advise leaving it as false. A blacklist is not suited for such a high risk, low permission group unless you want everyone to be an admin.**
+
 ## User setup
 The users table is indexed by NS2ID, the ingame Steam ID number, not STEAM_0:X:Y. To get this number from the traditional STEAM_0:X:Y value, the formula is:
 
