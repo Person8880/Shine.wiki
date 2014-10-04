@@ -129,6 +129,32 @@ For number arguments, you can set a "Min" value, and/or a "Max" value, which wil
 
 For inheriting these restrictions, whitelist groups will take the first entry in the tree of groups for argument restriction. Blacklist groups will take the last entry in the tree. So if a whitelist group has full access for a command in the top group, then restricted access below, anyone in the top group has full access. If a blacklist group has full access in the top group, but restricted in the bottom, then anyone in the top group has the bottom group's restricted access.
 
+## Using a default group
+From revision 167 onwards, you can now set up a default user group. This group will be assigned to everyone who does not have a group set in the users list. You can use this group to globally assign badges, provide less strict access to commands and as a base group for other groups.
+
+To add a default group, make a "DefaultGroup" entry in the user config file like this:
+
+```
+{
+  "Groups": {
+
+  },
+  "Users": {
+
+  },
+  "DefaultGroup": {
+    "IsBlacklist": false,
+    "Immunity": 0,
+    "Commands": [ ],
+    "Badges": [ ]
+  }
+}
+```
+
+**Make sure the default group entry is outside the groups table.** Otherwise you will just be creating a group with the name "DefaultGroup" which is not the same thing. The reason the group must be defined in this way is to ensure there are no name clashes with the other named groups.
+
+If you want a named group to inherit from the default group, add the `"InheritFromDefault": true` option to it. Note that the default group **cannot inherit from other groups**.
+
 ## User setup
 The users table is indexed by NS2ID, the ingame Steam ID number, not STEAM_0:X:Y. To get this number from the traditional STEAM_0:X:Y value, the formula is:
 
