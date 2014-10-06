@@ -32,7 +32,7 @@ UpdateMode | Sets how the configs should be updated. 1 means only load them on m
 UpdateInterval | If "UpdateMode" is 2, then this is the time, in minutes, between timed updates.
 
 ## Web response
-You web server needs to respond in a particular way to be able to use this feature.
+Your web server needs to respond in a particular way to be able to use this feature.
 
 Shine will send your web server the following:
 
