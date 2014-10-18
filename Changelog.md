@@ -2,7 +2,7 @@
 ### Revision 167 - 18/10/14
 - AFK time is reset when a player speaks in text or voice chat.
 - Fixed the AFK kick plugin breaking if you disabled it then enabled it again on the same map.
-- Added a default user group system so you can assign permissions/badges to everyone without a specific group.
+- [Added a default user group system so you can assign permissions/badges to everyone without a specific group.](https://github.com/Person8880/Shine/wiki/Configuring-Users#using-a-default-group)
 - Bans plugin now syncs with the default NS2 bans file (thanks Ghoul).
 - Improved bans plugin getting bans from the web, data is now cached like every other web-based system.
 - Users can now be assigned using the Steam2 (STEAM_0:X:YYYY) and Steam3 ([U:1:YYYY]) formats.
