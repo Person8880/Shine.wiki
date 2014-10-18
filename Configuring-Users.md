@@ -137,10 +137,10 @@ To add a default group, make a "DefaultGroup" entry in the user config file like
 ```
 {
   "Groups": {
-
+      ...
   },
   "Users": {
-
+      ...
   },
   "DefaultGroup": {
     "IsBlacklist": false,
