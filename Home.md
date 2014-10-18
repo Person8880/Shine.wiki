@@ -82,3 +82,6 @@ If you want to create plugins for Shine, see these pages.
 * [String](https://github.com/Person8880/Shine/wiki/String-Library)
 * [Table](https://github.com/Person8880/Shine/wiki/Table-Library)
 * [Timer](https://github.com/Person8880/Shine/wiki/Timer-Library)
+
+## Objects
+* [Map](https://github.com/Person8880/Shine/wiki/Map)
