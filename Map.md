@@ -1,7 +1,7 @@
 ## Overview
 The map object is a way to store key-value pairs which need to be iterated through often.
 
-Unlike a standard table, this construct iterates using a simple incrementing number that goes through its set of keys. This avoids pairs, which stops LuaJIT from JIT compiling the code.
+Unlike a standard table, this construct iterates using a simple incrementing number that goes through its set of keys. This avoids pairs, which would stop LuaJIT from JIT compiling the code.
 
 To get a new map, use:
 
