@@ -1,4 +1,10 @@
 ## Workshop addon changelog
+### Revision 168 - 19/10/14
+- Fixed RTV votes that extend the map having no cooldown time on the next vote.
+- Fixed plugins that failed to load due to a Lua error potentially being left in a half-enabled state.
+- Fixed plugins that disabled other plugins when loading disrupting the behaviour of those plugins if they are manually enabled later.
+- Tournament mode now will only disable the pregame and readyroom plugins when it is enabled (it used to disable mapvote and afkkick too).
+
 ### Revision 167 - 18/10/14
 - AFK time is reset when a player speaks in text or voice chat.
 - Fixed the AFK kick plugin breaking if you disabled it then enabled it again on the same map.
