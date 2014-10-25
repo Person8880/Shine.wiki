@@ -32,8 +32,6 @@ AllTalkPreGame | Enables all talk during the pre game time, where both teams are
 AllTalkSpectator | Enables hearing all teams chat when in spectator.
 EjectVotesNeeded | Sets the percentage of players on a team needed to vote to eject a commander. The default is 50%.
 DisableLuaRun | If set to true, the "sh_luarun" command will not be created.
-Interp | Sets the interpolation time in milliseconds. Don't change it unless you know what you're doing.
-MoveRate | Sets the move rate. Uncertain if this has an effect, but try it and see. Again, only if you know what you're doing.
 FriendlyFire | Sets whether friendly fire should be enabled.
 FriendlyFireScale | Sets a scale multiplier on friendly fire damage.
 FriendlyFirePreGame | Sets whether to allow friendly fire before a round has started.
