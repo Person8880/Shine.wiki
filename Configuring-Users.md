@@ -158,13 +158,12 @@ If you want a named group to inherit from the default group, add the `"InheritFr
 Also, be careful with the "IsBlacklist" setting in the default group. **I highly advise leaving it as false. A blacklist is not suited for such a high risk, low permission group unless you want everyone to be an admin.**
 
 ## User setup
-The users table is indexed by NS2ID, the ingame Steam ID number, not STEAM_0:X:Y. To get this number from the traditional STEAM_0:X:Y value, the formula is:
+The users table can be indexed by:
+- NS2's in game ID (which is basically the Y number in the Steam3 ID).
+- The Steam2 format (STEAM_0:X:Y).
+- The Steam3 format ([U:1:Y]).
 
-```
-NS2ID = Y * 2 + X
-```
-
-To add a user with NS2ID "123456" to the admin group, you would add:
+To add a user with NS2ID "123456" to the "Admin" group, you would add:
 ```
 "123456": {
     "Group": "Admin"
