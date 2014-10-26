@@ -1,4 +1,9 @@
 ## Workshop addon changelog
+### Revision 169 - 26/10/14
+- Fixed some plugins having their hooks called twice.
+- Fixed plugins that erorred when being disabled getting stuck in a half-enabled state.
+- Fixed a few other minor errors.
+
 ### Revision 168 - 19/10/14
 - Fixed RTV votes that extend the map having no cooldown time on the next vote.
 - Fixed plugins that failed to load due to a Lua error potentially being left in a half-enabled state.
