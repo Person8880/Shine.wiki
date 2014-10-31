@@ -1,4 +1,9 @@
 ## Workshop addon changelog
+### Revision 170 - 31/10/14
+- Shine is now on the NS2: Combat workshop, and should be fully compatible. Please report any issues you find!
+- Fixed shared plugins without a client.lua file not being registered as shared and thus not loading/unloading the client side when manually loaded/unloaded.
+- Fixed the default group allowing an "InheritsFrom" entry which then breaks it.
+
 ### Revision 169 - 26/10/14
 - Fixed some plugins having their hooks called twice.
 - Fixed plugins that erorred when being disabled getting stuck in a half-enabled state.
