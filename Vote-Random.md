@@ -11,7 +11,7 @@ The vote random plugin offers a vote to force shuffle the teams either for a set
 
 4. Past KDR based. Same as the score based, except it stores and uses each player's kill to death ratio to balance the teams. Anyone with a past KDR of 0 is randomised. Assists count for half a kill.
 
-5. Using the game's built in skill ranking. This ranking is tracked in some servers and is a fairly reliable data source for balancing. However, the game sometimes has issues getting the ranking data and may leave everyone with a 0 skill rank. This is a problem with the game, not Shine.
+5. Using the game's built in skill ranking. This ranking is tracked in some servers and is a fairly reliable data source for balancing. However, the game sometimes has issues getting the ranking data and may leave everyone with a 0 skill rank. This is a problem with the game, not Shine. **This mode is not available in NS2: Combat.**
 
 For score and KDR based, data is stored in a JSON file for the past 3 rounds by default. This means that balancing works even after map changes, as it still has the last rounds of data.
 
