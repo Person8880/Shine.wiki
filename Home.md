@@ -1,6 +1,6 @@
-Shine is a modular administration mod for Natural Selection 2.
+Shine is a modular administration mod for Natural Selection 2 and NS2: Combat.
 
-The Steam Workshop mod ID for Shine is: **706d242**
+The Steam Workshop mod ID for Shine is: **706d242** for Natural Selection 2, and **13f20431** for NS2: Combat.
 
 Please report all bugs either on the Workshop page or preferably here:
 https://github.com/Person8880/Shine/issues
@@ -19,11 +19,16 @@ The latest changes to the mod will be listed here or on the workshop's change no
 * [Changelog](https://github.com/Person8880/Shine/wiki/Changelog)
 
 ## Setting up
-To load the mod, add `-mods "706d242"` to your server's launch options. If you have other mods already there, then simple add 706d242 on the end, i.e `-mods "aa8da06 706d242"`. 
+To load the mod, add `-mods "706d242"` for Natural Selection 2, or `-mods "13f20431"` for NS2: Combat to your server's launch options. If you have other mods already there, then simply add 706d242/13f20431 on the end, i.e `-mods "aa8da06 706d242"`.
 
-Also ensure in your MapCycle.json file, there is a "mods" entry, and that "706d242" is also there, i.e
+Also ensure in your MapCycle.json file, there is a "mods" entry, and that "706d242"/"13f20431" is also there, i.e
+For Natural Selection 2:
 ```
 "mods": [ "706d242" ]
+```
+For NS2: Combat:
+```
+"mods": [ "13f20431" ]
 ```
 
 Shine has two base configuration files, BaseConfig.json and UserConfig.json. They are explained in the pages below. Plugins have their own configuration files stored separately.
@@ -40,19 +45,19 @@ These are all the plugins that are shipped with Shine.
 * [Badges](https://github.com/Person8880/Shine/wiki/Badges)
 * [Bans](https://github.com/Person8880/Shine/wiki/Bans)
 * [Base commands](https://github.com/Person8880/Shine/wiki/Base-Commands)
-* [Commander bans](https://github.com/Person8880/Shine/wiki/Commander-Bans)
+* [Commander bans (NS2 only)](https://github.com/Person8880/Shine/wiki/Commander-Bans)
 * [Fun commands](https://github.com/Person8880/Shine/wiki/Fun-Commands)
 * [Logging](https://github.com/Person8880/Shine/wiki/Logging)
 * [Map vote](https://github.com/Person8880/Shine/wiki/Map-Vote)
 * [Message of the day](https://github.com/Person8880/Shine/wiki/Message-of-the-Day)
 * [Name filter](https://github.com/Person8880/Shine/wiki/Name-Filter)
 * [Ping Tracker](https://github.com/Person8880/Shine/wiki/Ping-Tracker)
-* [Pregame](https://github.com/Person8880/Shine/wiki/Pregame)
+* [Pregame (NS2 only)](https://github.com/Person8880/Shine/wiki/Pregame)
 * [Ready Room](https://github.com/Person8880/Shine/wiki/Ready-Room)
 * [Reserved Slots](https://github.com/Person8880/Shine/wiki/Reserved-Slots)
 * [Round Limiter](https://github.com/Person8880/Shine/wiki/Round-Limiter)
 * [Server switch](https://github.com/Person8880/Shine/wiki/Server-switch)
-* [Tournament Mode](https://github.com/Person8880/Shine/wiki/Tournament-Mode)
+* [Tournament Mode (NS2 only)](https://github.com/Person8880/Shine/wiki/Tournament-Mode)
 * [Unstuck](https://github.com/Person8880/Shine/wiki/Unstuck)
 * [Vote random](https://github.com/Person8880/Shine/wiki/Vote-Random)
 * [Vote surrender](https://github.com/Person8880/Shine/wiki/Vote-Surrender)
