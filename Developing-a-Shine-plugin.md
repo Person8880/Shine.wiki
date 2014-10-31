@@ -76,6 +76,8 @@ Plugin.CheckConfig = true --Should we check for missing/unused entries when load
 Plugin.CheckConfigTypes = true --Should we check the types of values in the config to make sure they match our default's types?
 
 Plugin.DefaultState = false --Should the plugin be enabled when it is first added to the config?
+
+Plugin.NS2Only = false --Set to true to disable the plugin in NS2: Combat if you want to use the same code for both games in a mod.
 ```
 
 You can also load configs from the web or some other method, you will need to create your own Plugin:LoadConfig() function which will override the default. This function is called before Initialise and should not depend on anything other than the file it is loading from.
