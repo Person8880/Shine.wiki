@@ -3,6 +3,8 @@ The commander bans plugin provides a way to ban players from becoming a team's c
 
 Similar in function to the bans plugin, except for loading bans from the web. Use the [web configs](https://github.com/Person8880/Shine/wiki/Plugin-web-configs) system for that.
 
+**This plugin only works in Natural Selection 2. It will not load in NS2: Combat.**
+
 ## Config
 To add a ban for a player that's not in your server, you can either use the ingame command **sh_commbanid**, or add it to the file manually. A typical config file will look like this:
 
