@@ -3,6 +3,8 @@ The tournament mode plugin provides a basic system for competitive games. It wai
 
 A rough version of the plugin was contributed by [GhoulofGSG9](https://github.com/GhoulofGSG9).
 
+**This plugin only works in Natural Selection 2. It will not load in NS2: Combat.**
+
 ## Config
 The default config file should look like this:
 ```
