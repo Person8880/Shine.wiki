@@ -3,7 +3,7 @@
 - Shine is now on the NS2: Combat workshop, and should be fully compatible. Please report any issues you find!
 - Fixed shared plugins without a client.lua file not being registered as shared and thus not loading/unloading the client side when manually loaded/unloaded.
 - Fixed the default group allowing an "InheritsFrom" entry which then breaks it.
-- Reserved slots now uses the new Server.GetNumPlayersTotal function to more accurately determine how many players are in the server.
+- Reserved slots now uses the new Server.GetNumPlayersTotal function to more accurately determine how many players are in the server. NS2: Combat does not currently have this function, and so will use the old, less accurate method.
 
 ### Revision 169/170 - 26/10/14
 - Fixed some plugins having their hooks called twice.
