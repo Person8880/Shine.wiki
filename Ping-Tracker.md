@@ -5,6 +5,8 @@ The "MaxJitter" setting controls the maximum average change in ping between meas
 
 This stops people with constantly spiking ping from remaining on the server, as they are more likely to be warping around, but their average ping will likely be below the "MaxPing" setting.
 
+The plugin will wait 30 seconds after a player has loaded in before it starts to track their ping to give it time to settle.
+
 ## Config
 The default config looks something like this:
 
