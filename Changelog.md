@@ -1,4 +1,9 @@
 ## Workshop addon changelog
+### Revision 172 - 3/11/14
+- Fixed a harmless rrror when tournament mode is disabled on startup.
+- The mapvote plugin now clamps the voting time so it can never be 0.
+- Fixed off by one error in the reserved slots plugin due to a weird design decision in the new player count function.
+
 ### Revision 171 - 31/10/14
 - Shine is now on the NS2: Combat workshop, and should be fully compatible. Please report any issues you find!
 - Fixed shared plugins without a client.lua file not being registered as shared and thus not loading/unloading the client side when manually loaded/unloaded.
