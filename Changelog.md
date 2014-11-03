@@ -2,7 +2,7 @@
 ### Revision 172 - 3/11/14
 - Fixed a harmless rrror when tournament mode is disabled on startup.
 - The mapvote plugin now clamps the voting time so it can never be 0.
-- Fixed off by one error in the reserved slots plugin due to a weird design decision in the new player count function.
+- Fixed off by one error in the reserved slots plugin due to a weird design decision in the new player count function. This was preventing servers from filling the last slot.
 
 ### Revision 171 - 31/10/14
 - Shine is now on the NS2: Combat workshop, and should be fully compatible. Please report any issues you find!
