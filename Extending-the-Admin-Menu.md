@@ -14,13 +14,15 @@ Also note, that when I say GUI objects, I mean SGUI objects. Do not attempt to u
 ## Plugin:AddAdminMenuCommand
 This will add a command to the admin menu's commands tab.
 
-    Plugin:AddAdminMenuCommand( string Category, string Name, string Command, boolean MultiplePlayers[, DoClick ])
+    Plugin:AddAdminMenuCommand( string Category, string Name, string Command, boolean MultiplePlayers[, DoClick, string Tooltip ])
 
 The category should be the same for all your plugin's commands, ideally, the name of the plugin in a nice format. The second argument is the text that will be displayed on the button. The third argument is the console command to run, e.g. "sh_commandhere".
 
 The MultiplePlayers boolean determines if the command expects a single player, or can accept multiple players. If set to false, the menu will warn the player when they try to run the command on more than one player.
 
-Lastly, the final argument is optional. If not specified, the button will simply run the given command on the selected player(s) with no extra arguments. Alternatively, you can pass in a table of Name -> Argument pairs to add a sub-menu to the button. This will give the player these options when they click your button. You can also pass in a function, which takes the button being pressed and the rows selected as its arguments which will be called on click instead.
+DoClick is optional. If not specified, the button will simply run the given command on the selected player(s) with no extra arguments. Alternatively, you can pass in a table of Name -> Argument pairs to add a sub-menu to the button. This will give the player these options when they click your button. You can also pass in a function, which takes the button being pressed and the rows selected as its arguments which will be called on click instead.
+
+Tooltip is also optional. If specified, the button will use the given text as a tooltip.
 
 Example:
 
@@ -30,13 +32,16 @@ This is how the fun commands plugin loads its commands.
 function Plugin:SetupAdminMenuCommands()
     local Category = "Fun Commands"
 
-    self:AddAdminMenuCommand( Category, "Go To", "sh_goto", false )
-    self:AddAdminMenuCommand( Category, "Bring", "sh_bring", false )
-    self:AddAdminMenuCommand( Category, "Slay", "sh_slay", false )
+    self:AddAdminMenuCommand( Category, "Go To", "sh_goto", false, nil,
+        "Teleports you to the selected player." )
+    self:AddAdminMenuCommand( Category, "Bring", "sh_bring", false, nil,
+        "Brings the selected player to you." )
+    self:AddAdminMenuCommand( Category, "Slay", "sh_slay", false, nil,
+        "Kills the selected player." )
     self:AddAdminMenuCommand( Category, "Darwin Mode", "sh_darwin", true, {
         "Enable", "true",
         "Disable", "false"
-    } )
+    }, "Toggles invulnerability and infinite\nammo on the selected player(s)." )
 end
 ```
 
