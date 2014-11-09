@@ -3,7 +3,7 @@ The map object is a way to store key-value pairs which need to be iterated throu
 
 Unlike a standard table, this construct iterates using a simple incrementing number that goes through its set of keys. This avoids pairs, which would stop LuaJIT from JIT compiling the code.
 
-Also unlike a standard table, iterating is always in the order that key-value pairs were added.
+Also unlike a standard table, iterating is always dependent the order that key-value pairs were added.
 
 To get a new map, use:
 
@@ -49,10 +49,19 @@ local LacksTaste = FoodOpinionMap:IsEmpty()
 ```
 
 ### Map:Iterate()
-Use it in a generic for statement to iterate the map easily.
+Use it in a generic for statement to iterate the map easily. This iterates from oldest key-value pair to most recent.
 
 ```lua
 for Food, Opinion in FoodOpinionMap:Iterate() do
+    print( Food, Opinion )
+end
+```
+
+### Map:IterateBackwards()
+If insertion-order is important to you, and you want to go backwards from most recent to oldest key-value pair, then this iterator will do that.
+
+```lua
+for Food, Opinion in FoodOpinionMap:IterateBackwards() do
     print( Food, Opinion )
 end
 ```
