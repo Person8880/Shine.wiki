@@ -196,3 +196,27 @@ To define a round or time limit for specific maps, you again need to edit your "
 }
 ```
 Here we've set ns2_veil to have a 45 minute time limit instead of the global 30, and we've set ns2_descent to have a fixed 2 round limit.
+
+## Making maps have different chances to be picked for a vote
+From revision 173 onwards, it is now possible to define a relative "chance" for a map to be picked as a vote option. The value goes in the "MapCycle.json" file.
+
+This "chance" value should be a number between 0 and 1. The default value for a map with no chance value set is 1. A value of 0 means the map will never be picked. Note that the precision is only down to 0.1, so for example: a value of 0.1 and 0.15 are the same.
+
+```
+{
+  "mode": "order",
+  "maps": [ 
+    "ns2_biodome",
+    "ns2_docking",
+    "ns2_mineshaft",
+    "ns2_refinery",
+    "ns2_summit",
+    "ns2_tram",
+    { "map": "ns2_veil", "chance": 0.5 },
+    { "map": "ns2_descent", "chance": 0.1 }
+  ],
+  "time": 30,
+  "mods": [ "706d242" ]
+}
+```
+This file would set the chance for veil to be picked to 0.5, and the chance for descent to be 0.1. All other maps would have a chance of 1.
