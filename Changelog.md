@@ -1,4 +1,9 @@
 ## Workshop addon changelog
+### Revision 173 - 10/11/14
+- Added tooltips to most buttons in the admin menu to help explain what they do.
+- Fixed a few minor script errors.
+- [You can now set a "chance" amount on maps for the map vote plugin. This value determines the relative chance a map will be chosen for a vote compared to the others. By default, all maps have an equal chance of 1.](https://github.com/Person8880/Shine/wiki/Map-Vote#making-maps-have-different-chances-to-be-picked-for-a-vote)
+
 ### Revision 172 - 3/11/14
 - Fixed a harmless error when tournament mode is disabled on startup.
 - The mapvote plugin now clamps the voting time so it can never be 0.
