@@ -49,6 +49,7 @@ sh_luarun | !luarun | \<lua\> | Runs the given Lua code on the server. Be carefu
 sh_rcon | !rcon | \<command\> | Runs the given command in the server console.
 sh_password | !password | \<password\> | Sets the server password.
 sh_alltalk | !alltalk | \<true/false\> | Enables or disables alltalk. Leave the argument blank to toggle it.
+sh_alltalkpregame | !alltalkpregame | \<true/false\> | Enables or disables alltalk for the pre-game. Leave the argument blank to toggle it.
 sh_kick | !kick | \<player\> | Kicks the given player from the server.
 sh_status | N/A | N/A | Prints a list of all connected players and their information.
 sh_who | N/A | \<optional player\> | Prints ranking information of all connected players, or the given player.
