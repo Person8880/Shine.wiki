@@ -7,7 +7,7 @@ The vote random plugin offers a vote to force shuffle the teams either for a set
 
 2. Past scores based. When a round ends, all player's scores are saved. When the random vote is called later, the past round's scores are used to balance the teams. Anyone with no past score on record or with a past score of 0 is randomised.
 
-3. NS2Stats Elo ranking based. This obviously requires NS2Stats to be installed. It will use the Elo ranking saved for each player from NS2Stats to place the top 8 players evenly between the teams, then use the fallback method to sort the remaining players.
+3. NS2Stats Elo ranking based. This obviously requires NS2Stats to be installed. It will use the Elo ranking saved for each player from NS2Stats to place players with a stored Elo ranking evenly between the teams, then use the fallback method to sort the remaining players that do not have a ranking stored.
 
 4. Past KDR based. Same as the score based, except it stores and uses each player's kill to death ratio to balance the teams. Anyone with a past KDR of 0 is randomised. Assists count for half a kill.
 
