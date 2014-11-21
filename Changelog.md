@@ -1,4 +1,10 @@
 ## Workshop addon changelog
+### Revision 174 - 21/11/14
+- Added the "sh_alltalkpregame" command, which allows you to toggle the "AllTalkPreGame" setting in game.
+- Added "sh_hiveteams", which runs the game's Hive skill based shuffle.
+- Fixed map votes including the current map when "AllowExtend" is false.
+- Fixed a minor script error when attempting to unban a player from commanding that is not banned.
+
 ### Revision 173 - 10/11/14
 - Added tooltips to most buttons in the admin menu to help explain what they do.
 - Fixed a few minor script errors.
