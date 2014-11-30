@@ -5,6 +5,7 @@
 - All permissions are now cached, not just those for groups that inherit from other groups.
 - All code relating to the old NS2Stats mod has been removed.
 
+
 - Fixed commands with `RestOfLine = true` cutting off UTF8 strings early.
 - Fixed `PrintTable` not printing if any of the values contained format strings.
 - Fixed server rates not always being set.
