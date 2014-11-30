@@ -62,6 +62,8 @@ ShouldCycleMap() --Return false to stop the map cycling, called when the map cyc
 
 Think( DeltaTime ) --Called every server tick.
 
+OnFirstThink() --Called on the first think after loading.
+
 UpdatePregame( Gamerules, TimePassed ) --Return a value to override the default function.
 ```
 ### Client hooks:
@@ -161,7 +163,7 @@ Note that here `OldFunc` represents the original function and should be used to 
 
 Hooks into a global function in a similar way to the class hooker. The function name argument can be either something like `"func"` or `"table.function"`.
 
-The `Mode` argument has the same presets as for classes, exluding the "Halt" mode.
+The `Mode` argument has the same presets as for classes.
 
 ### Examples:
 
