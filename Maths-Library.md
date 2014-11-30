@@ -7,6 +7,12 @@ The maths library included with Shine extends the `math` library with extra usef
 
 Returns a number that is clamped between the given min and max values.
 
+## math.ClampEx
+
+    math.ClampEx( number Value[, number Min, number Max] )
+
+Identical to `math.Clamp` when all arguments are present. Otherwise, providing only `Value` returns `Value`, providing `Value` and `Min` performs `math.max( Value, Min )` or providing `Value` and `Max` performs `math.min( Value, Max )`.
+
 ## math.EaseIn
 
     math.EaseIn( number Progress, number Power )
