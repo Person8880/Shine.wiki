@@ -35,7 +35,8 @@ The default config file should look like this:
     "MaxStoredRounds": 3,
     "IgnoreCommanders": false,
     "IgnoreSpectators": false,
-    "BlockAfterTime": 0
+    "BlockAfterTime": 0,
+    "ReconnectLogTime": 0
 }
 ```
 
@@ -57,6 +58,7 @@ The file should be called “VoteRandom.json” and should be placed in the dire
 |IgnoreCommanders|Sets whether to ignore commanders when sorting.|
 |IgnoreSpectators|Sets whether to ignore spectators when sorting.|
 |BlockAfterTime|If set to a value greater than 0, it will block votes for shuffling teams after this many minutes into a round.|
+|ReconnectLogTime|If set to a value greater than 0, it will log players who reconnect within this number of seconds after a shuffle vote passes.|
 
 ## Commands
 |Command|Chat Command|Arguments|Description|
