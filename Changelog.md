@@ -1,4 +1,9 @@
 ## Workshop addon changelog
+### Revision 176 - 20/12/14
+- AFK kicking is now based on how long you've been AFK compared to not AFK. This means that you have to be active for a significant time to remove all the AFK time you accumulate, rather than having it all reset the moment you become active.
+- Removed some old useless code that might cause problems.
+- Removed useless messages about team shuffle duration if the duration is 0.
+
 ### Revision 175 - 30/11/14
 - The vote menu and admin menu now animate on opening. This can be toggled with "sh_animateui".
 - Number argument restrictions can now specify `"Strict": true` to block a player from using the command if they enter a number outside the allowed range instead of just clamping the number into range.
