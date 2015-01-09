@@ -148,7 +148,6 @@ sh_timeleft|!timeleft|N/A|Displays the remaining map time.
 sh_nominate|!nominate|\<map\>|Nominates the given map for the next map vote.
 sh_votemap|!rtv or !votemap or !mapvote|N/A|Votes to begin a map vote.
 sh_vote|!vote|\<map\>|Votes for the given map in the current map vote. Map name does not need the ns2_ bit.
-sh_revote|!revote|\<map\>|Changes your vote to the given map.
 sh_veto|!veto|N/A|Cancels a map change from a successful map vote.
 sh_forcemapvote|!forcemapvote|N/A|Force starts an RTV vote if possible.
 
