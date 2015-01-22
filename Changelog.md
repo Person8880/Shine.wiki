@@ -1,4 +1,10 @@
 ## Workshop addon changelog
+### Revision 177 - 22/01/15
+- Removed sh_revote (sh_vote already does everything it did).
+- Pregame plugin will now show messages similar to the vanilla pregame while waiting for commanders.
+- Fixed a minor layout issue with the chatbox.
+- Updated config file stuff for 273 (thanks Ghoul).
+
 ### Revision 176 - 20/12/14
 - AFK kicking is now based on how long you've been AFK compared to not AFK. This means that you have to be active for a significant time to remove all the AFK time you accumulate, rather than having it all reset the moment you become active.
 - Players that are AFK now have "AFK - " behind their name until they come back.
