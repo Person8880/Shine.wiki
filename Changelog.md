@@ -3,6 +3,7 @@
 - Added option to account for standard deviation when sorting players. May or may not result in better team sorting, try it and see.
 - Fixed script errors relating to the UTF8 functions.
 - Made some minor improvements to the admin menu.
+- Added a button to the vote menu to open the admin menu for those with access to it.
 - Added "CanAlwaysTarget" flag for groups. If set, the group can always be targeted regardless of immunity.
 - Added support for wildcards in string argument restrictions. For example, for sh_rcon you could set "speed *" as a valid argument which would allow someone to change the speed value.
 - Removed a pointless call to GetFileExists in the NS2 ConfigFileUtility code which was breaking Combat.
