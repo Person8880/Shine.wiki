@@ -11,7 +11,8 @@ The config looks something like this:
 {
     "BanLength": 1440,
     "Filters": [
-    	{ "Pattern": "person(8+)0", "Excluded": "123456" }
+    	{ "Pattern": "person(8+)0", "Excluded": "123456" },
+        { "Pattern": "MyAwesomeName", "Excluded": "654321" }
     ],
     "FilterAction": 1
 }
