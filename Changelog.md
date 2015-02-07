@@ -1,4 +1,7 @@
 ## Workshop addon changelog
+### Revision 179 - 05/02/15
+- Update for 275 chat changes.
+
 ### Revision 178 - 29/01/15
 - Added option to account for standard deviation when sorting players. May or may not result in better team sorting, try it and see.
 - Fixed script errors relating to the UTF8 functions.
