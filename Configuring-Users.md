@@ -62,6 +62,7 @@ Option | Description
 IsBlacklist | If it is a blacklist, then it is a list of commands the group *cannot* run. Otherwise it is a list of commands they *can* run.
 Commands | Adding commands here will either allow or disallow the group from using them, depending on the IsBlacklist setting.
 Immunity | Sets the groups immunity level. Higher immunity levels are immune to lower levels.
+CanAlwaysTarget | If set to true, then the immunity level is ignored and members of this group can always be targeted by anyone.
 
 ## Group inheritance
 From revision 140 onwards, you can now set up groups that inherit permissions from other groups. For example:
@@ -123,7 +124,7 @@ To set up a command with argument restrictions, create a group with a table some
 ```
 In the group above, we've set access to a few commands with restrictions. Notice in the "Allowed" table, we use the argument's number as the key, and then the restriction information as its value. You can only restrict string and number arguments.
 
-For string arguments, you can either set a single string to only allow that string as the argument (as in the "sh_unloadplugin" command in the example) or an array of strings to allow (as in the "sh_loadplugin" command in the example).
+For string arguments, you can either set a single string to only allow that string as the argument (as in the "sh_unloadplugin" command in the example) or an array of strings to allow (as in the "sh_loadplugin" command in the example). Also, any string you set can contain "*" to set a wildcard match. For example, "speed *" would match any argument that starts with "speed ".
 
 For number arguments, you can set a "Min" value, and/or a "Max" value, which will auto-clamp the argument the player gives into that range. In the example above, we restricted the duration argument (the 2nd argument of the command, hence the "2") of the "sh_ban" command to be between 1 and 1440 minutes.
 
