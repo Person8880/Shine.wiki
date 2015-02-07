@@ -122,18 +122,18 @@ To set up a command with argument restrictions, create a group with a table some
   ]
 }
 ```
-In the group above, we've set access to a few commands with restrictions. Notice in the "Allowed" table, we use the argument's number as the key, and then the restriction information as its value. You can only restrict string and number arguments.
+In the group above, we've set access to a few commands with restrictions. Notice in the `"Allowed"` table, we use the argument's number as the key, and then the restriction information as its value. You can only restrict string and number arguments.
 
-For string arguments, you can either set a single string to only allow that string as the argument (as in the "sh_unloadplugin" command in the example) or an array of strings to allow (as in the "sh_loadplugin" command in the example). Also, any string you set can contain "*" to set a wildcard match. For example, "speed *" would match any argument that starts with "speed ".
+For string arguments, you can either set a single string to only allow that string as the argument (as in the `"sh_unloadplugin"` command in the example) or an array of strings to allow (as in the `"sh_loadplugin"` command in the example). Also, any string you set can contain `*` to set a wildcard match. For example, `"speed *"` would match any argument that starts with `"speed "`.
 
-For number arguments, you can set a "Min" value, and/or a "Max" value, which will auto-clamp the argument the player gives into that range. In the example above, we restricted the duration argument (the 2nd argument of the command, hence the "2") of the "sh_ban" command to be between 1 and 1440 minutes.
+For number arguments, you can set a `"Min"` value, and/or a `"Max"` value, which will auto-clamp the argument the player gives into that range. In the example above, we restricted the duration argument (the 2nd argument of the command, hence the "2") of the "sh_ban" command to be between 1 and 1440 minutes.
 
 For inheriting these restrictions, whitelist groups will take the first entry in the tree of groups for argument restriction. Blacklist groups will take the last entry in the tree. So if a whitelist group has full access for a command in the top group, then restricted access below, anyone in the top group has full access. If a blacklist group has full access in the top group, but restricted in the bottom, then anyone in the top group has the bottom group's restricted access.
 
 ## Using a default group
 From revision 167 onwards, you can now set up a default user group. This group will be assigned to everyone who does not have a group set in the users list. You can use this group to globally assign badges, provide less strict access to commands and as a base group for other groups.
 
-To add a default group, make a "DefaultGroup" entry in the user config file like this:
+To add a default group, make a `"DefaultGroup"` entry in the user config file like this:
 
 ```
 {
@@ -156,11 +156,11 @@ To add a default group, make a "DefaultGroup" entry in the user config file like
 
 If you want a named group to inherit from the default group, add the `"InheritFromDefault": true` option to it. Note that the default group **cannot inherit from other groups**.
 
-Also, be careful with the "IsBlacklist" setting in the default group. **I highly advise leaving it as false. A blacklist is not suited for such a high risk, low permission group unless you want everyone to be an admin.**
+Also, be careful with the `"IsBlacklist"` setting in the default group. **I highly advise leaving it as false. A blacklist is not suited for such a high risk, low permission group unless you want everyone to be an admin.**
 
 ## User setup
 The users table can be indexed by:
-- NS2's in game ID (which is basically the Y number in the Steam3 ID).
+- NS2's in game ID (which is the Y number in the Steam3 ID).
 - The Steam2 format (STEAM_0:X:Y).
 - The Steam3 format ([U:1:Y]).
 
@@ -171,7 +171,7 @@ To add a user with NS2ID "123456" to the "Admin" group, you would add:
 }
 ```
 
-to the "Users" table.
+to the `"Users"` table.
 
 Option | Description
 ------ | -----------
