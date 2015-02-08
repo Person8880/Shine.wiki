@@ -1,4 +1,7 @@
 ## Workshop addon changelog
+### Revision 180 - 08/02/15
+- Fixed voice chat not removing AFK time during the pregame with the basecommands plugin enabling all talk.
+
 ### Revision 179 - 05/02/15
 - Update for 275 chat changes.
 
