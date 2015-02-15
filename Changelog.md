@@ -1,4 +1,10 @@
 ## Workshop addon changelog
+### Revision 181 - 15/02/15
+- All text entry fields now support selecting text with the mouse and Ctrl + A, as well as Ctrl + Backspace/Ctrl + Delete functionality.
+- Fixed a bunch of annoying little bugs with text entries.
+- Web user loading/reloading now logs correctly.
+- Updated chat values ready for build 275 (thanks Ghoul).
+
 ### Revision 180 - 08/02/15
 - Fixed voice chat not removing AFK time during the pregame with the basecommands plugin enabling all talk.
 
