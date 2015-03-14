@@ -1,4 +1,9 @@
 ## Workshop addon changelog
+### Revision 182 - 14/03/15
+- Fixed shuffling throwing an error if a player has no skill data when sorting.
+- The workshop updater plugin will no longer load if a workshop backup server is configured in ServerConfig.json.
+- Fixed multiple small issues in the mapvote plugin.
+
 ### Revision 181 - 15/02/15
 - All text entry fields now support selecting text with the mouse and Ctrl + A, as well as Ctrl + Backspace/Ctrl + Delete functionality.
 - Fixed a bunch of annoying little bugs with text entries.
