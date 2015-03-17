@@ -1,4 +1,10 @@
 ## Workshop addon changelog
+### Revision 184 - 17/03/15
+- Fixed group command restrictions not working correctly for groups that do not inherit permissions.
+
+### Revision 183 - 16/03/15
+- Fixed the workshop updater not properly disabling itself if there's a backup server set.
+
 ### Revision 182 - 14/03/15
 - Fixed shuffling throwing an error if a player has no skill data when sorting.
 - The workshop updater plugin will no longer load if a workshop backup server is configured in ServerConfig.json.
