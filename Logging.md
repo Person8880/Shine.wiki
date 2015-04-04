@@ -4,7 +4,7 @@ The logging plugin hooks into many events and logs them into Shine's daily log f
 ## Configuration
 The default config file should look something like this:
 
-```
+```json
 {
     "LogRoundStartEnd": true,
     "LogChat": true,
