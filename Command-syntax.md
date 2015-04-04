@@ -87,3 +87,33 @@ will force everyone except you onto a random team. You could also do something l
     sh_rr @alien,!^
 
 which would force the entire alien team except yourself into the ready room.
+
+## Time values
+For commands that take a time value, you can either specify a raw time value as a number, or you can use an easier form depending on where in the command the time value is.
+
+For example, take the `sh_ban` command. It has the arguments `<player> <duration> <reason>`. For the `duration` value, you can either give it a number in minutes, or you can use a short form expression like: 
+
+- `1w` -> Evaluates to 1 week.
+- `2h5m` -> Evaluates to 2 hours and 5 minutes.
+- `3d4h` -> Evaluates to 3 days and 4 hours.
+
+Supported short form time values are:
+
+- `w` - weeks
+- `d` - days
+- `h` - hours
+- `m` - minutes
+- `s` - seconds
+
+If the time value is the last argument of the command, you can also use full sentence time values. For example, take the `sh_settimelimit` command from the mapvote plugin. You can either specify a number in minutes, a short form expression like the above, or you can give it a sentence such as:
+
+- `1 week`
+- `2 hours and 5 minutes`
+- `3 days and 4 hours`
+
+If you're feeling really maths-y, then you can even put negative values in your time expression to subtract from the other values. For example:
+
+- `1 week -1 day` -> 6 days.
+- `2h-30m` - 1 hour and 30 minutes.
+
+This should make expressing time much easier.
