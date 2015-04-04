@@ -23,7 +23,7 @@ When it reaches 22/24, the server browser shows 22/22 and now only reserved slot
 ## Config
 The default config will look something like this:
 
-```
+```json
 {
     "Slots": 2,
     "TakeSlotInstantly": true
