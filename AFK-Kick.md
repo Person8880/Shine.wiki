@@ -4,7 +4,7 @@ This plugin will kick out players that remain AFK for more than the set amount o
 ## Configuration
 The default config file should look something like this:
 
-```
+```json
 {
     "KickTime": 15,
     "MinPlayers": 10,
