@@ -1,4 +1,17 @@
 ## Workshop addon changelog
+### Revision 185 - 04/04/15
+- Added sh_customvote command, calls a vote with the given question.
+- The text entry control now supports selecting whole words by double clicking on them.
+- Commands with error messages now mostly show the error in the chat if run from the chat, or the console if run from the console, rather than always the chat.
+- Running a command through the chat with no arguments now prints the help text to the chat rather than the console.
+
+#### Commands that use time values are now easier to work with:
+- For ban commands, you can now use short form strings, for example `1w` represents 1 week, `2h5m` represents 2 hours and 5 minutes.
+- For the mapvote plugin's round time commands, you can even use full sentence times, such as `1 week` or `2 hours and 5 minutes`.
+- The old behaviour of entering time in minutes as a number is still supported.
+- Added a label under the duration text box in the admin menu when banning through the bans/commbans plugin that displays what the duration you are entering is being interpreted as. This should help avoid any confusion/unintended durations.
+- See [this page](https://github.com/Person8880/Shine/wiki/Command-syntax#time-values) for a full explanation.
+
 ### Revision 184 - 17/03/15
 - Fixed group command restrictions not working correctly for groups that do not inherit permissions.
 
