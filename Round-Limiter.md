@@ -6,7 +6,7 @@ This plugin was contributed by [GhoulofGSG9](https://github.com/GhoulofGSG9).
 ## Default config
 The default config looks something like this:
 
-```
+```json
 {
     "WarningTime": 5,
     "WarningRepeatTimes": 5,
