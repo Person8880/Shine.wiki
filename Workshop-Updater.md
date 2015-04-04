@@ -10,12 +10,14 @@ If the "ForceMapChangeAfterNotifications" config option is set to a non-zero val
 
 The plugin was contributed by [lancehilliard](https://github.com/lancehilliard).
 
+**NOTE: If you have configured a workshop backup server, then this plugin will automatically disable itself.**
+
 ## Config
 The plugin automatically detects which Steam Workshop mods are active on your server, so all that's left is configuring how often you want it to check for updates and, if one is found, how often you want it to display notifications (for the duration of the current map).
 
 The default config looks something like this:
 
-```
+```json
 {
     "CheckInterval": 60,
     "RepeatNotifications": true,
