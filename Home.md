@@ -24,11 +24,11 @@ To load the mod, add `-mods "706d242"` for Natural Selection 2, or `-mods "13f20
 Also ensure in your MapCycle.json file, there is a "mods" entry, and that the ID is also there, i.e
 
 For Natural Selection 2:
-```
+```json
 "mods": [ "706d242" ]
 ```
 For NS2: Combat:
-```
+```json
 "mods": [ "13f20431" ]
 ```
 
