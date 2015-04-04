@@ -6,7 +6,7 @@ This plugin makes use of the built in concede vote, it does not create a separat
 ## Config
 The default config file should look something like this:
 
-```
+```json
 {
     "VoteDelay": 10,
     "MinPlayers": 6,
