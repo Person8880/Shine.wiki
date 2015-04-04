@@ -4,7 +4,7 @@ The unstuck plugin provides players with a way to get out of world geometry they
 ## Config
 The default config file should look something like this:
 
-```
+```json
 {
     "TimeBetweenUse": 30,
     "DistanceToCheck": 6,
