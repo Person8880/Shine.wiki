@@ -7,7 +7,7 @@ For an explanation of the regex syntax (it's Lua's regex, not the same as other 
 ## Config
 The config looks something like this:
 
-```
+```json
 {
     "BanLength": 1440,
     "Filters": [
