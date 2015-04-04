@@ -6,7 +6,7 @@ It has no config or commands, just enable it if you want the player badges to re
 ## Assigning badges to groups
 To assign a badge to a group, add either a `"Badge"` field, or a `"Badges"` field to the group's data. For example:
 
-```
+```json
 "SuperAdmin": {
     "IsBlacklist": true,
     "Immunity": 100,
@@ -24,7 +24,7 @@ To assign a badge to a group, add either a `"Badge"` field, or a `"Badges"` fiel
 ## Assigning badges to users
 You can also assign badges to users individually. It works the same as for groups, except you add the `"Badge"` or `"Badges"` entry to a user's data entry.
 
-```
+```json
 "123456": {
     "Group": "SuperAdmin",
     "Badge": "nyancat"
@@ -34,7 +34,7 @@ You can also assign badges to users individually. It works the same as for group
 ### Assigning badges to rows (for the Badges+ mod)
 To assign badges to rows, use the following format for the "Badges" table:
 
-```
+```json
 "Badges": {
     "1": [
         "nyancat",
