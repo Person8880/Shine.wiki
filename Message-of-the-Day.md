@@ -10,7 +10,7 @@ The HTML MotD will look like this (obviously loading your set URL instead):
 ## Config
 The default config file should look something like this:
 
-```
+```json
 {
     "URL": "http://www.unknownworlds.com/ns2/",
     "Mode": 1,
