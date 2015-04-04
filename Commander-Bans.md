@@ -8,7 +8,7 @@ Similar in function to the bans plugin, except for loading bans from the web. Us
 ## Config
 To add a ban for a player that's not in your server, you can either use the ingame command **sh_commbanid**, or add it to the file manually. A typical config file will look like this:
 
-```
+```json
 {
     "DefaultBanTime": 60,
     "BansSubmitURL": "",
