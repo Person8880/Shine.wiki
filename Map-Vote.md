@@ -16,7 +16,7 @@ Vote menu:
 ## Default Config
 The default config looks something like this:
 
-```
+```json
 {
     "Maps": {
       "ns2_mineshaft": true,
@@ -154,7 +154,7 @@ sh_forcemapvote|!forcemapvote|N/A|Force starts an RTV vote if possible.
 ## Defining min/max player counts
 To define a minimum and/or maximum player count required for a map, you need to edit your MapCycle.json file.
 
-```
+```json
 {
   "mode": "order",
   "maps": [ 
@@ -177,7 +177,7 @@ For maps you want to limit, make them a table entry in the maps list, and set th
 ## Defining per map round or time limits
 To define a round or time limit for specific maps, you again need to edit your "MapCycle.json" file.
 
-```
+```json
 {
   "mode": "order",
   "maps": [ 
@@ -201,7 +201,7 @@ From revision 173 onwards, it is now possible to define a relative "chance" for 
 
 This "chance" value should be a number between 0 and 1. The default value for a map with no chance value set is 1. A value of 0 means the map will never be picked. Note that the precision is only down to 0.1, so for example: a value of 0.1 and 0.15 are the same.
 
-```
+```json
 {
   "mode": "order",
   "maps": [ 
