@@ -13,7 +13,7 @@ The pregame plugin provides a way to customise the pregame time. It offers three
 ## Config
 The default config looks something like this:
 
-```
+```json
 {
     "ShowCountdown": true,
     "PreGameTime": 45,
