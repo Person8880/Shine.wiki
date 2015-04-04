@@ -4,7 +4,7 @@ The ready room plugin provides a way to force players onto a team after a certai
 ## Config
 The default config looks something like this:
 
-```
+```json
 {
     "TrackReadyRoomPlayers": true,
     "MaxIdleTime": 120,
