@@ -8,7 +8,7 @@ An advert will look something like this:
 ## Config
 The default config looks something like this:
 
-```
+```json
 {
     "Interval": 60,
     "Adverts": [ 
@@ -39,7 +39,7 @@ The file should be called "Adverts.json" and should be placed in the directory d
 
 Each advert should be a table as in the default config. There are two values that "Type" can take, "chat" and "csay". If you are using "csay", then you can add an extra key, "Position", with the value "top" or "bottom" to position the text. For example:
 
-```
+```json
 {
     "Message": "Welcome to our awesome server!",
     "R": 255,
