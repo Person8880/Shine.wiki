@@ -4,7 +4,7 @@ Provides a way for clients to switch between pre-defined servers. The plugin wil
 ## Config
 The default config file should look something like this:
 
-```
+```json
 {
     "Servers": [ {
         "Name": "Public #2",
