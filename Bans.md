@@ -8,7 +8,7 @@ Web bans files can either be the default **NS2 BannedPlayers.json** format or th
 ## Config
 To add a ban for a player that's not in your server, you can either use the ingame command **sh_banid**, or add it to the file manually. A typical ban config file will look like this:
 
-```
+```json
 {
     "DefaultBanTime": 60,
     "GetBansFromWeb": false,
@@ -68,7 +68,7 @@ sh_forcebansync | N/A | N/A | Forces the plugin to request bans from your websit
 To submit bans to your website, you need to setup a script that takes the input the bans plugin gives it, and returns a fixed result.
 
 Bans will be made effective immediately upon running the ban command, it won't wait for the web server. However, if the web server returns a JSON response with:
-```
+```json
 {
     "success": false
 }
@@ -80,7 +80,7 @@ Ban data is submitted as follows:
 `http://www.yoursite.com/submit.php?bandata={JSON data here}&unban=0&yourextrakeys=stuff`
 
 where bandata is the JSON format:
-```
+```json
 {
     "Name": "Player's name",
     "ID": 654321,
@@ -99,7 +99,7 @@ For unbans, data is submitted as follows:
 `http://www.yoursite.com/submit.php?unbandata={JSON data here}&unban=1&yourextrakeys=stuff`
 
 where `unbandata` is the JSON format:
-```
+```json
 {
     "ID": 654321,
     "UnbannerID": 123456
@@ -109,7 +109,7 @@ Note that "UnbannerID" may be 0 for automatic ban removals.
 
 As for bans, return JSON:
 
-```
+```json
 {
     "success": true
 }
