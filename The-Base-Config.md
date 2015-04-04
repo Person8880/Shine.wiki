@@ -1,7 +1,7 @@
 ## Default config
 The base config file will be stored in **config://shine/BaseConfig.json** or **config://Shine_BaseConfig.json**. The default will look something like this:
 
-```
+```json
 {
     "ActiveExtensions": {
       "serverswitch": false,
