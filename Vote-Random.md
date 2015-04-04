@@ -20,7 +20,7 @@ If you wish to make a player immune to being forced onto a team, give them acces
 ## Config
 The default config file should look like this:
 
-```
+```json
 {
     "RandomOnNextRound": true,
     "Duration": 15,
