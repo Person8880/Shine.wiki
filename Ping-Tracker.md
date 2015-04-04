@@ -10,7 +10,7 @@ The plugin will wait 30 seconds after a player has loaded in before it starts to
 ## Config
 The default config looks something like this:
 
-```
+```json
 {
     "MeasureInterval": 1,
     "CheckInterval": 60,
