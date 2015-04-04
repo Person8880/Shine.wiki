@@ -8,7 +8,7 @@ If you are loading from the web, Shine will also recognise the **NS2/DAK ServerA
 ## Config
 The default Shine user config file will look something like this:
 
-```
+```json
 {
     "Groups": {
       "SuperAdmin": {
@@ -47,7 +47,7 @@ If you are getting this file locally, it should be called "UserConfig.json" and 
 ## Group setup
 The groups table is indexed by group names, so if you wish to make a new group called "Member", then you would add:
 
-```
+```json
 "Member": {
     "IsBlacklist": false,
     "Immunity": 5,
@@ -67,7 +67,7 @@ CanAlwaysTarget | If set to true, then the immunity level is ignored and members
 ## Group inheritance
 From revision 140 onwards, you can now set up groups that inherit permissions from other groups. For example:
 
-```
+```json
 "SuperAdmin": {
   "IsBlacklist": false,
   "Immunity": 100,
@@ -97,7 +97,7 @@ From revision 143 onwards, you can now setup groups to only have a restricted ac
 
 To set up a command with argument restrictions, create a group with a table something like this:
 
-```
+```json
 "LesserAdmin":
 {
   "IsBlacklist": false,
@@ -135,7 +135,7 @@ From revision 167 onwards, you can now set up a default user group. This group w
 
 To add a default group, make a `"DefaultGroup"` entry in the user config file like this:
 
-```
+```json
 {
   "Groups": {
       ...
@@ -165,7 +165,7 @@ The users table can be indexed by:
 - The Steam3 format ([U:1:Y]).
 
 To add a user with NS2ID "123456" to the "Admin" group, you would add:
-```
+```json
 "123456": {
     "Group": "Admin"
 }
