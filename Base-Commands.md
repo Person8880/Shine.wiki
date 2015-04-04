@@ -5,7 +5,7 @@ The base commands plugin provides quite a few generic and useful commands and sh
 ## Config
 The default config will look something like this:
 
-```
+```json
 {
     "AllTalk": false,
     "AllTalkPreGame": false,
@@ -71,6 +71,7 @@ sh_ungag | !ungag | \<player\> | Allows the given player to use text chat again 
 sh_cheats | !cheats | N/A | Enables or disables cheats on the server.
 sh_forceroundstart | !forceroundstart | N/A | Forces the round to start.
 sh_friendlyfire | !ff or !friendlyfire | \<scale\> | Sets and saves the friendly fire scale. Set to 0 to disable.
+sh_customvote | !customvote | \<question\> | Starts a vote using the NS2 vote system with the given question.
 
 ## Server rate commands (for build 267)
 These commands affect the performance and bandwidth usage of your server. Consider carefully what you set them to. If you don't know what they are, then leave them as default.
