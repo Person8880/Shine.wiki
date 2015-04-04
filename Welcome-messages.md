@@ -8,7 +8,7 @@ Welcome messages will look something like this:
 ## Config
 The default config should look something like this:
 
-```
+```json
 {
     "Users": {
       "90000001": {
