@@ -7,7 +7,7 @@ A rough version of the plugin was contributed by [GhoulofGSG9](https://github.co
 
 ## Config
 The default config file should look like this:
-```
+```json
 {
     "CountdownTime": 15,
     "ForceTeams": false,
