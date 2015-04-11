@@ -1,4 +1,23 @@
 ## Workshop addon changelog
+### Revision 186 - 11/04/15
+#### General
+- Fixed map vote messages showing "blah revoted for blah map" when they're choosing the same map twice or more. It now shows an error message to the player instead, telling them they've already voted for it.
+
+#### Admin menu fixes
+- Fixed popup menus in the commands tab of the admin menu requiring two clicks to re-open if you clicked elsewhere in the menu to close them.
+- Lists now highlight the header that they are sorting by.
+- List scrolling with the mouse wheel now scrolls faster.
+- Lists in the admin menu (with the exception of the commands tab's player list) now remember which rows were selected when switching away and back.
+
+##### Plugins tab
+- Fixed the unload plugin button in the plugins tab of the admin menu being usable on already unloaded plugins.
+- The plugins tab no longer populates if you do not have permission to load or unload plugins.
+
+#### Scaling fixes
+- The chatbox, MOTD window and vote menu now all scale correctly at resolutions greater than 1920x1080.
+- Screen text now also scales correctly at resolutions greater than 1920x1080.
+- Tooltips also now scale their font depending on resolution. Not only for larger than 1920x1080, but also for lower resolutions which should use a smaller font.
+
 ### Revision 185 - 04/04/15
 - Added sh_customvote command, calls a vote with the given question.
 - The text entry control now supports selecting whole words by double clicking on them.
