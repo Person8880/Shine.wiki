@@ -1,4 +1,7 @@
 ## Workshop addon changelog
+### Revision 187 - 15/04/15
+- Fixed NS2 bug where if the ServerConfig.json file had a false entry where the default is a table, startup would fail and no clients would be able to connect.
+
 ### Revision 186 - 11/04/15
 #### General
 - Fixed map vote messages showing "blah revoted for blah map" when they're choosing the same map twice or more. It now shows an error message to the player instead, telling them they've already voted for it.
