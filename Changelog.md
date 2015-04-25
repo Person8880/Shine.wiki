@@ -1,5 +1,5 @@
 ## Workshop addon changelog
-### Revision 188 - 25/04/15
+### Revision 188/189 - 25/04/15
 #### Tournament Mode
 - Fixed the ServerConfig.json settings it changes not being reset at map change thus potentially leaving them altered if it is then disabled next map.
 - You can now use the !ready command to toggle between ready and unready.
@@ -7,6 +7,9 @@
 
 #### Other fixes
 - Fixed plugins that relied on other plugins (such as the commbans plugin) ending up enabled when their parent plugin was enabled.
+
+#### 189 change
+- Fixed a script error related to screen text.
 
 ### Revision 187 - 15/04/15
 - Fixed NS2 bug where if the ServerConfig.json file had a false entry where the default is a table, startup would fail and no clients would be able to connect.
