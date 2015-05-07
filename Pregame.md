@@ -3,9 +3,9 @@ The pregame plugin provides a way to customise the pregame time. It offers three
 
 1. The old mode where you set a fixed pregame length and once that time is up, the game starts. This does not require any commanders to start the game.
 
-2. A second mode, slightly closer to the standard NS2 mode than the third. In this mode, the game will wait until one team has a commander. Once they do, the pregame timer is started. If the other team gets a commander before this timer is up, the game starts after the countdown time. Otherwise, it waits until the pregame timer is up, and then starts the game.
+2. In this mode, the game will wait until one team has a commander. Once they do, either the other team gets a commander and the game starts, or the `"PreGameTime"` duration passes with only one commander and the game starts. Unlike option 3, this mode starts the `"PreGameTime"` timer **after one team has a commander.**
 
-3. A third mode, a mid point between the default NS2 mode where you must have 2 commanders, and the old time limited pregame. In this mode, you set a timeout. If the pregame reaches this timeout with 1 team having a commander and the other not, the game is started. If both teams do not have a commander still, it will still wait until at least 1 team has a commander. If both teams have a commander before the timeout, the game can be given a fixed countdown time after which it starts.
+3. In this mode, once either both teams get a commander, or the `"PreGameTime"` duration has expired and one team has a commander, the game starts. Note that unlike option 2, this mode starts the `"PreGameTime"` timer **immediately from the start of the map/end of the last round.**
 
 **This plugin only works in Natural Selection 2. It will not load in NS2: Combat.**
 
@@ -29,7 +29,7 @@ The file should be called "PreGame.json" and should be placed in the directory d
 
 |Option|Description|
 |------|-----------|
-|RequireComs|Set it to 0 to get the first mode described above. 1 is the second mode, 2 is the third mode.|
+|RequireComs|Defines the mode of operation. Set it to 0 to get the first mode described above. 1 is the second mode, 2 is the third mode.|
 |ShowCountdown|Determines whether to display a countdown on player's screens for when the round will start.|
 |PreGameTime|Determines how long in seconds the pregame should last. When "RequireComs" is 0, the pregame lasts exactly this long. When "RequireComs" is set to 1, this is how long the pregame will last once one team has a commander. When "RequireComs" is set to 2, this is how long to wait before dropping the starting requirement to 1 commander. |
 |CountdownTime|If you are using the plugin with "RequireComs" set to 1 or 2, then once two commanders are present, the game will start after this amount of time.|
