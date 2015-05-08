@@ -32,6 +32,7 @@ Valid types are:
 - "number"
 - "string"
 - "team"
+- "time"
 
 All types can have a custom error message if not set to optional. This is done by adding an `Error = ErrorString` into the parameter table. You can set a parameter to optional with `Optional = true`. You can then set a default value or a function that returns the default value with `Default = Value`.
 
