@@ -44,7 +44,7 @@ How a plugin is loaded depends on which state(s) it is using.
 ### Shared plugins, (i.e plugins with a shared.lua file)
 1. Load the shared.lua file in the plugin's folder.
 2. Check to make sure the plugin registered itself.
-3. On the server, load server.lua if it exists, with the global value 'Plugin' set to the table registered in the shared.lua file. On the client, load client.lua if it exists, with the global value 'Plugin' set to the table registered in the shared.lua file.
+3. On the server, load server.lua if it exists, with the global value `Plugin` set to the table registered in the shared.lua file. On the client, load client.lua if it exists, with the global value `Plugin` set to the table registered in the shared.lua file.
 
 The load process then stops here, and waits for the server to confirm that the plugin is set to enabled in the server's config. If it is, then the last two steps of the load process are:
 
@@ -100,11 +100,13 @@ Plugin.Conflicts = {
 }
 ```
 
-## Required functions
-Once you have the variables above set, you need to define a few mandatory functions. 
+## Entry Points
+Once you have the variables above set, you can define a few entry point functions. **You do not have to define these functions.** If you have nothing to initialise or cleanup in your plugin, you can leave them out and the base plugin's versions will be run for you.
 
-### Plugin:Initialise() 
-In this you should set up the plugin and clear out any values you may have. Once you have set up, set your plugin to enabled and return true. If you have a condition to meet in order for the plugin to be enabled, then you can return false, ErrorString if the condition isn't met. Shine will then print this error in the load process.
+### Plugin:Initialise()
+This function is called when the plugin's config is loaded and Shine wants to enable the plugin.
+
+In this you should set up the plugin and prepare any fields you may need. Once you have set up, set your plugin to enabled and return true. If you have a condition to meet in order for the plugin to be enabled, then you can return false, ErrorString if the condition isn't met. Shine will then print this error in the load process and abort loading the plugin.
 
 Initialise is called after loading the plugin's config, so you can freely access the config from it. Both server and client side plugins need to have this function, and it behaves in the same way on both sides.
 
@@ -128,19 +130,20 @@ If you have more to cleanup, then you will want to define the function and call 
 ```lua
 function Plugin:Cleanup()
     --Cleanup your extra stuff like data etc.
-
+    self.Count = nil
     self.BaseClass.Cleanup( self )
 end
 ```
 
-### Shine:RegisterExtension()
-Finally, at the very bottom of the file after defining everything, you need to register the extension. If you are making a shared plugin with a shared.lua file, you must register the plugin in the shared.lua file. It will then pass the table you've registered here to the client.lua and server.lua files as the global 'Plugin' value.
+## Registering your plugin
+Finally, at the very bottom of the file after defining everything, you need to register the extension.
 
 ```lua
+-- Registers the plugin "example" with the Plugin table.
 Shine:RegisterExtension( "example", Plugin )
 ```
 
-With these functions defined, the rest is up to you.
+If you are making a **shared** plugin with a shared.lua file, you **must** register the plugin in the shared.lua file. It will then pass the table you've registered here to the client.lua and server.lua files as the global `Plugin` value.
 
 ## Hooking with plugins
 Although you can use Shine.Hook.Add() to hook, there's a much nicer way to hook with plugins. Simply take the Shine hook name you want to hook into, and make a method with the same name on the plugin's table.
