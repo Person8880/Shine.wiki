@@ -65,7 +65,7 @@ end
 Shine:RemoveClientCommand( CommandName )
 ```
 
-Note that client commands only work through the console and have no permissions, so anyone can run them. The supported argument types on the client are string, number and boolean.
+Note that client commands only work through the console and have no permissions, so anyone can run them. The supported argument types on the client are "boolean", "number", "string" and "time".
 
 ## Examples
 ### Print to another player's console.
