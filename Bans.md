@@ -115,3 +115,101 @@ As for bans, return JSON:
 }
 ```
 to allow the unban to pass, or set `success` to false to get it to reinstate the ban.
+
+## Web API Example
+Kindly provided by [Turbine1991](https://github.com/Turbine1991).
+
+```php
+<?PHP
+  /*
+    Name: Simple ban handler by NoM.
+    Description: Handles ban and unban queries for writing a shared ban file using Shine.
+    Parameters:
+      filename - String - Optionally specify the name of the ban file, uses  "BannedPlayers.json" by default. (omit quotes)
+      readable - Flag - Format the json output format nicely.
+      shine - Flag - Whether to use a Shine ban file, reverts to vanilla when false.
+    Requirements:
+      Shine
+      Have your existing "BannedPlayers.json" (or Shine's) in your web directory.
+      Enable write permissions to parent directory & "BannedPlayers.json".
+      Configure shine's "Bans.json", providing: "GetBansFromWeb", "BansURL", "BansSubmitURL", "BansSubmitArguments" (optional).
+
+    Test URL:
+      http://URL/handle_ban.php?readable&filename=BannedPlayers.json&unban=0&yourextrakeys=stuff&bandata={%22Name%22:%22Player%27s%20name%22,%22ID%22:%20158344410,%22Duration%22:3600,%22UnbanTime%22:%209999999,%22BannedBy%22:%22Me%22,%22BannerID%22:123456,%22Reason%22:%22Witty%20reason%20here.%22,%22Issued%22:%20900000}
+  */
+
+  //Sanity check
+  if (!isset($_GET['unban']) || !isset($_GET['bandata']))
+    die('Missing ban values.');
+
+  //Retrieve data
+  $filename = isset($_GET['filename'])? $_GET['filename']: 'BannedPlayers.json';
+  $request_unban = intval($_GET['unban']); //Handle unban or ban
+  $request_shine = isset($_GET['shine']); //Use either the shine ban data file structure or vanilla
+
+  $ban_action_data = json_decode($_GET['bandata'], true);
+  $bans_file_readable = isset($_GET['readable']);
+
+  $bans_file = file_get_contents($filename);
+  $bans_config_data = json_decode($bans_file, true); //Store the entire data file in object form; Also maintains table integrity
+  ($request_shine)? $bans_data = &$bans_config_data['Banned']: $bans_data = &$bans_config_data; //Retrieve a reference to the actual bans table (shine stores bans in a sub-table)
+
+
+  //Fix given ban values inconsistencies where applicable
+  $key_id = ($request_shine)? 'ID': 'id';
+
+  if (!$request_shine) {
+    $ban_action_data['time'] = $ban_action_data['UnbanTime']; //Swap Shine's ban entry key "UnbanTime" to vanilla "time"
+    unset($ban_action_data['UnbanTime']);
+  }
+
+  //Make lower-case if not already (shine inconsistency)
+  if (!isset($ban_action_data[$key_id])) {
+    $ban_action_data_temp = Array();
+
+    if (!$request_shine) { //The vanilla bans file contains all lower-case entries
+      foreach ($ban_action_data as $key => $value)
+        $ban_action_data_temp[strtolower($key)] = $value;
+    }
+
+    $ban_action_data = $ban_action_data_temp;
+  }
+
+  //Find any existing entries for player
+  $ban_index = -1;
+  $ban_check_id = $ban_action_data[$key_id];
+  for($i = 0; $i < count($bans_data); $i++) {
+    if ($bans_data[$i][$key_id] == $ban_check_id) {
+      $ban_index = $i;
+      break;
+    }
+  }
+
+  //Remove any existing entry
+  if ($ban_index != -1) {
+    unset($bans_data[$ban_index]);
+    $bans_data = array_values($bans_data);
+  }
+
+  //Add ban if required
+  if (!$request_unban)
+    array_push($bans_data, $ban_action_data);
+
+  //Set json write format (readable or efficient output)
+  $json_format = ($bans_file_readable)? JSON_PRETTY_PRINT: 0;
+
+  //Write & backup
+  $filename_temp = $filename.'Temp.json';
+  $filename_old = '.'.$filename.'Old.json';
+
+  $file_ban = fopen($filename_temp, 'w');
+  fwrite($file_ban, json_encode($bans_config_data, $json_format));
+  fclose($file_ban);
+
+  rename($filename, $filename_old);
+  rename($filename_temp, $filename);
+
+  //Print result as raw json
+  echo '{"success":true}';
+?>
+```
