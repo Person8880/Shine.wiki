@@ -1,5 +1,5 @@
 ## Workshop addon changelog
-### Revision 190 - 21/06/15
+### Revision 190/191 - 21/06/15
 #### General Fixes
 - Hopefully fixed the mapvote plugin moving players into the ready room sometimes failing.
 - Added a message to the mapvote plugin to inform a player of their vote when the global vote messages are disabled.
@@ -10,6 +10,9 @@
 - Fixed tooltips staying on the screen when all SGUI windows are hidden.
 - Fixed screentext not resizing and repositioning after a resolution change.
 - Changed the chatbox layout. There's now much less wasted space.
+
+#### Revision 191 change
+- Fixed script error in permissions when importing NS2-style users.
 
 ### Revision 188/189 - 25/04/15
 #### Tournament Mode
