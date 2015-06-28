@@ -1,4 +1,9 @@
 ## Workshop addon changelog
+### Revision 192 - 28/06/15
+- Fixed votes to change map/shuffle teams having incorrect grammar at one vote left.
+- Fixed the help text for commands showing the string version of the function if no help text is provided.
+- Fixed a bug in the list/panel UI elements where they would not handle shrinking of the scrollbar correctly and potentially leave the view stuck.
+
 ### Revision 190/191 - 21/06/15
 #### General Fixes
 - Hopefully fixed the mapvote plugin moving players into the ready room sometimes failing.
