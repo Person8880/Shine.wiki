@@ -63,5 +63,5 @@ The file should be called “VoteRandom.json” and should be placed in the dire
 ## Commands
 |Command|Chat Command|Arguments|Description|
 |-------|------------|---------|-----------|
-|sh_voterandom|!random or !voterandom or !randomvote|N/A|Votes to force random teams.|
-|sh_enablerandom|!enablerandom|\<true/false\>|Forces random teams (or disables them) without a vote.|
+|sh_voterandom|!random or !voterandom or !randomvote or !shuffle or !voteshuffle or !shufflevote|N/A|Votes to force random teams.|
+|sh_enablerandom|!enablerandom or !enableshuffle|\<true/false\>|Forces random teams (or disables them) without a vote.|
