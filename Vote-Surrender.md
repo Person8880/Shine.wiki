@@ -12,6 +12,7 @@ The default config file should look something like this:
     "MinPlayers": 6,
     "PercentNeeded": 0.75,
     "VoteTimeout": 120,
+    "AllowVoteWithMultipleBases": true
 }
 ```
 
@@ -23,6 +24,7 @@ The file should be called “VoteSurrender.json” and should be placed in the d
 |MinPlayers|Determines how many players must be on a team in order for a player to start a surrender vote.|
 |PercentNeeded|Determines the percentage of players on a team needing to vote to surrender for it to pass.|
 |VoteTimeout|After this many seconds with no votes, the vote count is reset to 0 if it never passed.|
+|AllowVoteWithMultipleBases|If false, then a surrender vote can only be cast if the team has only 1 tech point.|
 
 ## Commands
 |Command|Chat Command|Arguments|Description|
