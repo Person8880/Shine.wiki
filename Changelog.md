@@ -1,4 +1,9 @@
 ## Workshop addon changelog
+### Revision 193 - 29/07/15
+- Fixed chatbox not showing the new rookie/commander tags.
+- Fixed the admin menu resetting the open tab after enabling a plugin that adds a tab.
+- Added new option to vote surrender to prevent voting if the team has more than one tech point (thanks Ghoul).
+
 ### Revision 192 - 28/06/15
 - Fixed votes to change map/shuffle teams having incorrect grammar at one vote left.
 - Fixed the help text for commands showing the string version of the function if no help text is provided.
