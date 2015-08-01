@@ -219,3 +219,37 @@ This "chance" value should be a number between 0 and 1. The default value for a 
 }
 ```
 This file would set the chance for veil to be picked to 0.5, and the chance for descent to be 0.1. All other maps would have a chance of 1.
+
+## Group based voting
+If you want to set a cycle of vote options, then add the following to your MapCycle.json file:
+
+```json
+{
+  "mode": "order",
+  "maps": [ 
+    "ns2_biodome",
+    "ns2_docking",
+    "ns2_mineshaft",
+    "ns2_refinery",
+    "ns2_summit",
+    "ns2_tram",
+    "ns2_veil",
+    "ns2_descent",
+    "ns2_derelict",
+    "ns2_kodiak",
+    "ns2_eclipse"
+  ],
+  "groups": [
+    { "name": "Classic Maps", "maps": [ "ns2_docking", "ns2_tram", "ns2_summit", "ns2_veil" ] },
+    { "name": "Update Maps", "maps": [ "ns2_descent", "ns2_kodiak", "ns2_eclipse", "ns2_biodome", "ns2_derelict" ] },
+    { "name": "Mixed Maps", "maps": [ "ns2_docking", "ns2_derelict", "ns2_summit", "ns2_biodome", "ns2_veil" ] }
+  ],
+  "time": 30,
+  "mods": [ "706d242" ]
+}
+```
+Every map vote will then choose from only those maps in the current group. The group cycles forward after each map change, and starts on the first group in the `"groups"` list.
+
+For example, starting on the group "Classic Maps", the only options available will be "ns2_docking", "ns2_tram", "ns2_summit" and "ns2_veil". Once the map changes, the group will change to "Update Maps". Now the only options will be "ns2_descent", "ns2_kodiak", "ns2_eclipse", "ns2_biodome" and "ns2_derelict".
+
+Note that other rules, such as player counts, chances, number of map choices etc. will all still affect the final map choice set.
