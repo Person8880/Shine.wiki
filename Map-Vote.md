@@ -252,4 +252,4 @@ Every map vote will then choose from only those maps in the current group. The g
 
 For example, starting on the group "Classic Maps", the only options available will be "ns2_docking", "ns2_tram", "ns2_summit" and "ns2_veil". Once the map changes, the group will change to "Update Maps". Now the only options will be "ns2_descent", "ns2_kodiak", "ns2_eclipse", "ns2_biodome" and "ns2_derelict".
 
-Note that other rules, such as player counts, chances, number of map choices etc. will all still affect the final map choice set.
+Note that other rules, such as player counts, chances, number of map choices etc. will all still affect the final map choice set. Also, **this requires the setting `"GetMapsFromMapCycle"` to be set to `true`.**
