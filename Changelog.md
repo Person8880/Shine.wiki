@@ -1,4 +1,7 @@
 ## Workshop addon changelog
+### Revision 195 - 02/08/15
+- Added map grouping to the mapvote plugin. Allows you to create groups of maps to use for votes which cycle through the groups as the map cycles. See [here for more information.](https://github.com/Person8880/Shine/wiki/Map-Vote#group-based-voting)
+
 ### Revision 193/194 - 29/07/15
 - Fixed chatbox not showing the new rookie/commander tags.
 - Fixed the admin menu resetting the open tab after enabling a plugin that adds a tab.
