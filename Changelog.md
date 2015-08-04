@@ -1,4 +1,7 @@
 ## Workshop addon changelog
+### Revision 196 - 04/08/15
+- Worked around a bug in the game engine causing server crashing when using in-game votes.
+
 ### Revision 195 - 02/08/15
 - Added map grouping to the mapvote plugin. Allows you to create groups of maps to use for votes which cycle through the groups as the map cycles. See [here for more information.](https://github.com/Person8880/Shine/wiki/Map-Vote#group-based-voting)
 
