@@ -1,4 +1,7 @@
 ## Workshop addon changelog
+### Revision 197 - 16/08/15
+- Fixed bug with the chatbox where the rookie/commander tag would sit at the bottom of the chatbox constantly.
+
 ### Revision 196 - 04/08/15
 - Worked around a bug in the game engine causing server crashing when using in-game votes.
 
