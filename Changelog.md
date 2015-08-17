@@ -1,4 +1,8 @@
 ## Workshop addon changelog
+### Revision 198 - 17/08/15
+- Fixed the chatbox not showing both the rookie and commander tags when both are present.
+- Fixed script error when changing resolution with the chatbox.
+
 ### Revision 197 - 16/08/15
 - Fixed bug with the chatbox where the rookie/commander tag would sit at the bottom of the chatbox constantly.
 
