@@ -1,4 +1,7 @@
 ## Workshop addon changelog
+### Revision 199 - 03/09/15
+- The bans plugin now disconnects banned players at the point they attempt to connect rather than when they are fully loaded (thanks Ghoul).
+
 ### Revision 198 - 17/08/15
 - Fixed the chatbox not showing both the rookie and commander tags when both are present.
 - Fixed script error when changing resolution with the chatbox.
