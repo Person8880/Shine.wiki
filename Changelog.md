@@ -1,4 +1,8 @@
 ## Workshop addon changelog
+### Revision 200 - 19/09/15
+- Disabled local error logging by default.
+- Made a few minor internal changes.
+
 ### Revision 199 - 03/09/15
 - The bans plugin now disconnects banned players at the point they attempt to connect rather than when they are fully loaded (thanks Ghoul).
 
