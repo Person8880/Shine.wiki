@@ -37,6 +37,7 @@ The base config file will be stored in **config://shine/BaseConfig.json** or **c
     },
 
     "EnableLogging": true,
+    "DebugLogging": false,
     "LogDir": "config://shine/logs/",
     "DateFormat": "dd-mm-yyyy",
 
@@ -73,6 +74,7 @@ Option | Description
 ------ | -----------
 ActiveExtensions | This determines which plugins to load on startup. You may load as many or as few as you want.
 EnableLogging | This enables Shine's logging system, which stores log files by date in the LogDir directory.
+DebugLogging | This enables a local log of all errors that plugins have caused while running.
 LogDir | If Shine's logging system is enabled, then log files will be stored here. Make sure you keep the trailing /.
 DateFormat | This determines how Shine should format the date in logs. For Americans, you would use mm-dd-yyyy.
 ExtensionDir | This determines where to save the config files for Shine's plugins.
