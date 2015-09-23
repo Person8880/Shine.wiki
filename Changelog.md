@@ -1,4 +1,7 @@
 ## Workshop addon changelog
+### Revision 201 - 23/09/15
+- Improved the algorithm behind team shuffling to avoid it creating unusually bad team compositions when accounting for standard deviation.
+
 ### Revision 200 - 19/09/15
 - Disabled local error logging by default.
 - Made a few minor internal changes.
