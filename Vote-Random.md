@@ -31,6 +31,7 @@ The default config file should look like this:
     "BalanceMode": 1,
     "FallbackMode": 4,
     "UseStandardDeviation": true,
+    "StandardDeviationTolerance": 40,
     "VoteTimeout": 60,
     "AlwaysEnabled": false,
     "MaxStoredRounds": 3,
@@ -54,6 +55,7 @@ The file should be called “VoteRandom.json” and should be placed in the dire
 |BalanceMode|Sets the method the plugin should use to balance the teams. See the explanation above for each mode.|
 |FallbackMode|If you are using Elo based sorting, then this method will be used if the Elo sorting fails (unable to connect to NS2Stats). If you are using skill rank sorting, this method will be used to sort those with a 0 skill rank.|
 |UseStandardDeviation|If true, then sorting will attempt to minimise the difference in standard deviation of the score ranking value in use between the two teams as well as the average. This _should_ result in fairer teams.|
+|StandardDeviationTolerance|This value controls how much of an increase in the difference between the standard deviation of the teams is allowed when the difference in averages can be lowered but the difference between standard deviations cannot.|
 |VoteTimeout|After this many seconds with no votes, the vote count is reset to 0 if it never passed.|
 |AlwaysEnabled|Forces teams to be shuffled at the start of each round and disables the vote.|
 |MaxStoredRounds|For score or KDR based sorting, this is how many rounds worth of data to keep stored for use in balancing.|
