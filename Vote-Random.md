@@ -69,3 +69,4 @@ The file should be called “VoteRandom.json” and should be placed in the dire
 |-------|------------|---------|-----------|
 |sh_voterandom|!random or !voterandom or !randomvote or !shuffle or !voteshuffle or !shufflevote|N/A|Votes to force random teams.|
 |sh_enablerandom|!enablerandom or !enableshuffle|\<true/false\>|Forces random teams (or disables them) without a vote.|
+|sh_teamstats|Displays anonymous team skills, average skill and standard deviation in the console. Only works if Hive skill is the shuffling mode.|
