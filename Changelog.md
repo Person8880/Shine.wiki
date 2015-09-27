@@ -1,4 +1,7 @@
 ## Workshop addon changelog
+### Revision 203 - 27/09/15
+- Removed the message indicating team skill averages after a Hive skill shuffle and replaced it with the command sh_teamstats. Using this command, you can see anonymous skill values, average skill and the standard deviation of skill for both teams.
+
 ### Revision 202 - 24/09/15
 - Further tweaked the shuffling algorithm to make sure it's not discarding swaps that improve the standard deviation difference.
 - Added a config option "StandardDeviationTolerance" to the voterandom plugin. This value controls how much of an increase in the difference between the standard deviation of the teams is allowed when the difference in averages can be lowered but the difference between standard deviations cannot. The default value should be fine for most cases, but feel free to experiment if you want. Note that if you set this to 0, then the algorithm is likely to hit a point where it cannot continue and leave teams in a bad state (which is how it behaved before yesterday's update).
