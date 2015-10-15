@@ -1,4 +1,10 @@
 ## Workshop addon changelog
+### Revision 204 - 15/10/15
+- Updated to work with the new mod loading system in build 276.
+- Team shuffling will now properly bias towards keeping a player's team preference when sorting. You choose a team preference by joining a team.
+- KDR and score based modes now work based on globally recorded Hive data, rather than a local set of stats.
+- The message shown when a player is banned now includes the reason (thanks Ghoul).
+
 ### Revision 203 - 27/09/15
 - Removed the message indicating team skill averages after a Hive skill shuffle and replaced it with the command sh_teamstats. Using this command, you can see anonymous skill values, average skill and the standard deviation of skill for both teams.
 
