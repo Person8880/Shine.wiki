@@ -1,4 +1,10 @@
 ## Workshop addon changelog
+### Revision 206 - 17/10/15
+- Fixed a script error in the score-based shuffle mode due to missing playtime data.
+
+### Revision 205 - 16/10/15
+- Fixed the chatbox and votemenu being oversized at 1440p and similar resolutions after the last NS2 update.
+
 ### Revision 204 - 15/10/15
 - Updated to work with the new mod loading system in build 276.
 - Team shuffling will now properly bias towards keeping a player's team preference when sorting. You choose a team preference by joining a team.
