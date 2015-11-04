@@ -174,7 +174,7 @@ To define a minimum and/or maximum player count required for a map, you need to 
 
 For maps you want to limit, make them a table entry in the maps list, and set the "min" and "max" values.
 
-## Defining percentage played restriction
+## Defining percentage played limits
 Alongside player counts, you can also restrict maps to only be permitted if they have been played below a certain percentage of the total maps played. To do this, you need to edit your MapCycle.json file and add `"percent"` fields to the maps you want to limit. For example:
 
 ```json
