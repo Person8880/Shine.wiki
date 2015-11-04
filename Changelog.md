@@ -1,4 +1,8 @@
 ## Workshop addon changelog
+### Revision 207 - 04/11/15
+- Fixed the shuffle plugin not resetting the vote block time after a reset vote.
+- Added the ability to set a maximum percentage a map is allowed to be played to the mapvote plugin. See [here for details.](https://github.com/Person8880/Shine/wiki/Map-Vote#defining-percentage-played-limits)
+
 ### Revision 206 - 17/10/15
 - Fixed a script error in the score-based shuffle mode due to missing playtime data.
 
