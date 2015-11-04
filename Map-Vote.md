@@ -174,6 +174,28 @@ To define a minimum and/or maximum player count required for a map, you need to 
 
 For maps you want to limit, make them a table entry in the maps list, and set the "min" and "max" values.
 
+## Percentage played restriction
+Alongside player counts, you can also restrict maps to only be permitted if they have been played below a certain percentage of the total maps played. To do this, you need to edit your MapCycle.json file and add `"percent"` fields to the maps you want to limit. For example:
+
+```json
+{
+  "mode": "order",
+  "maps": [ 
+    "ns2_biodome",
+    "ns2_docking",
+    "ns2_mineshaft",
+    "ns2_refinery",
+    "ns2_summit",
+    "ns2_tram",
+    { "map": "ns2_veil", "percent": 8 },
+    { "map": "ns2_descent", "percent": 5 }
+  ],
+  "time": 30,
+  "mods": [ "706d242" ]
+}
+```
+This configuration limits ns2_veil to be up to 8% of the total maps played, and ns2_descent to be up to 5% of the total maps played.
+
 ## Defining per map round or time limits
 To define a round or time limit for specific maps, you again need to edit your "MapCycle.json" file.
 
