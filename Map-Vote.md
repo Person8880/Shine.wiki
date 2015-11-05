@@ -196,6 +196,8 @@ Alongside player counts, you can also restrict maps to only be permitted if they
 ```
 This configuration limits ns2_veil to be up to 8% of the total maps played, and ns2_descent to be up to 5% of the total maps played.
 
+**Note:** If no map is set to have a percentage limit, then the total maps played will not be tracked. The file containing the stats is located under `config://shine/temp/mapstats.json`.
+
 ## Defining per map round or time limits
 To define a round or time limit for specific maps, you again need to edit your "MapCycle.json" file.
 
