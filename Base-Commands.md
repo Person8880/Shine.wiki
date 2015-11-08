@@ -8,6 +8,7 @@ The default config will look something like this:
 ```json
 {
     "AllTalk": false,
+    "AllTalkLocal": false,
     "AllTalkPreGame": false,
     "AllTalkSpectator": false,
     "EjectVotesNeeded": 0.5,
@@ -28,6 +29,7 @@ The file should be called "BaseCommands.json" and should be placed in the direct
 Option | Description
 ------ | -----------
 AllTalk | Enables all talk, use this if you want all talk to always be enabled.
+AllTalkLocal | Enables all talk specifically for the local voice chat channel.
 AllTalkPreGame | Enables all talk during the pre game time, where both teams are waiting for commanders to be chosen. Once the game is about to start, it is disabled. Make sure the other setting is false when using this, otherwise all talk will always be enabled.
 AllTalkSpectator | Enables hearing all teams chat when in spectator.
 EjectVotesNeeded | Sets the percentage of players on a team needed to vote to eject a commander. The default is 50%.
@@ -48,8 +50,9 @@ sh_reloadusers | N/A | N/A | Reloads user data.
 sh_luarun | !luarun | \<lua\> | Runs the given Lua code on the server. Be careful with this.
 sh_rcon | !rcon | \<command\> | Runs the given command in the server console.
 sh_password | !password | \<password\> | Sets the server password.
-sh_alltalk | !alltalk | \<true/false\> | Enables or disables alltalk. Leave the argument blank to toggle it.
-sh_alltalkpregame | !alltalkpregame | \<true/false\> | Enables or disables alltalk for the pre-game. Leave the argument blank to toggle it.
+sh_alltalk | !alltalk | \<true/false\> | Enables or disables all talk. Leave the argument blank to toggle it.
+sh_alltalklocal | !alltalklocal | \<true/false\> | Enables or disables local all talk. Leave the argument blank to toggle it.
+sh_alltalkpregame | !alltalkpregame | \<true/false\> | Enables or disables all talk for the pre-game. Leave the argument blank to toggle it.
 sh_kick | !kick | \<player\> | Kicks the given player from the server.
 sh_status | N/A | N/A | Prints a list of all connected players and their information.
 sh_who | N/A | \<optional player\> | Prints ranking information of all connected players, or the given player.
