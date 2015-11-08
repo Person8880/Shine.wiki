@@ -1,4 +1,8 @@
 ## Workshop addon changelog
+### Revision 208 - 08/11/15
+- Added "AllTalkLocal" option to the base commands plugin, and sh_alltalklocal command to toggle it in-game. This makes local voice chat hearable across teams.
+- Reduced the frequency of the "Waiting on <team> to start" messages in the pregame plugin to once every 30 seconds.
+
 ### Revision 207 - 04/11/15
 - Fixed the shuffle plugin not resetting the vote block time after a reset vote.
 - Added the ability to set a maximum percentage a map is allowed to be played to the mapvote plugin. See [here for details.](https://github.com/Person8880/Shine/wiki/Map-Vote#defining-percentage-played-limits)
