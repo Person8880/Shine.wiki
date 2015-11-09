@@ -1,4 +1,8 @@
 ## Workshop addon changelog
+### Revision 209 - 09/11/15
+- Fixed the local all talk option breaking commander alerts.
+- The chatbox now wraps text in the same way the chat alerts do (with wrapped lines using all the available width).
+
 ### Revision 208 - 08/11/15
 - Added "AllTalkLocal" option to the base commands plugin, and sh_alltalklocal command to toggle it in-game. This makes local voice chat hearable across teams.
 - Reduced the frequency of the "Waiting on \<team\> to start" messages in the pregame plugin to once every 30 seconds.
