@@ -1,4 +1,7 @@
 ## Workshop addon changelog
+### Revision 210 - 11/11/15
+- Added a client-side option to enable/disable local all talk for yourself. Enter "sh_alltalklocal_cl false" to disable it, or "sh_alltalklocal_cl true" to enable it. It defaults to enabled.
+
 ### Revision 209 - 09/11/15
 - Fixed the local all talk option breaking commander alerts.
 - The chatbox now wraps text in the same way the chat alerts do (with wrapped lines using all the available width).
