@@ -22,9 +22,9 @@ Output:
 ```
 
 ## string.IsValidUTF8
-
-    string.IsValidUTF8( Character )
-
+```lua
+string.IsValidUTF8( Character )
+```
 Returns true if the given character is a valid UTF-8 encoded character. Some inputs passed through the "OnPlayerType" event are not valid UTF-8.
 
 ## string.TimeToString
@@ -57,32 +57,44 @@ Output:
 ]]
 ```
 
+## string.UTF8Char
+```lua
+string.UTF8Char( Number )
+```
+Returns a string containing the UTF-8 character represented by the given numerical value. Values less than 0 or greater than 0x10FFFF will result in an error as they are outside UTF-8's character range.
+
+## string.UTF8Encode
+```lua
+string.UTF8Encode( String )
+```
+Returns a table containing all UTF-8 characters contained in the given string. Any byte-sequences that violate UTF-8 encoding rules are replaced with U+FFFD.
+
 ## string.UTF8Length
-
-    string.UTF8Length( String )
-
+```lua
+string.UTF8Length( String )
+```
 Returns the number of UTF-8 characters in the string. This is useful to get the real number of characters in a string, as the `string.len` function and the `#` operator return the number of bytes, not the number of characters.
 
 ## string.UTF8Lower
-
-    string.UTF8Lower( String )
-
+```lua
+string.UTF8Lower( String )
+```
 Lowercases the string including many UTF-8 characters that the standard `string.lower` would miss.
 
 ## string.UTF8Reverse
-
-    string.UTF8Reverse( String )
-
+```lua
+string.UTF8Reverse( String )
+```
 Returns the string reversed including UTF-8 characters, which would not be output correctly with the standard `string.reverse`.
 
 ## string.UTF8Sub
-
-    string.UTF8Sub( String, LowerBound[, UpperBound ])
-
+```lua
+string.UTF8Sub( String, LowerBound[, UpperBound ])
+```
 Behaves the same as `string.sub`, but taking one UTF-8 character as one unit instead of one byte.
 
 ## string.UTF8Upper
-
-    string.UTF8Upper( String )
-
+```lua
+string.UTF8Upper( String )
+```
 Uppercases the string including many UTF-8 characters that the standard `string.upper` would miss.
