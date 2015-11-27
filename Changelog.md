@@ -3,6 +3,7 @@
 - Fixed shuffling not working as intended when the alien team has one more player than marines.
 - Shuffling now makes absolutely sure there's even team counts before attempting to optimise.
 - Improved text wrapping performance for the chatbox.
+- Fixed the options button in the chatbox looking odd at higher resolutions.
 
 ### Revision 210 - 11/11/15
 - Added a client-side option to enable/disable local all talk for yourself. Enter into the console "sh_alltalklocal_cl false" to disable it, or "sh_alltalklocal_cl true" to enable it. It defaults to enabled.
