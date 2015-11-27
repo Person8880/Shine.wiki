@@ -19,6 +19,28 @@ Iterates through the given table's keys randomly, so that every time you call it
 
 Iterates through the given table in alphabetical A - Z order based on the keys. The table should only contain string keys. Descending = true reverses the order to Z - A.
 
+## table.AsSet
+
+    table.AsSet( Array )
+
+Takes the elements of the given array structure, and returns a table whose keys are those elements.
+
+```lua
+local Array = { 1, 2, 3, 4, 5 }
+PrintTable( table.AsSet( Array ) )
+
+--[[
+Output:
+{
+  [ 1 ] = true,
+  [ 2 ] = true,
+  [ 3 ] = true,
+  [ 4 ] = true,
+  [ 5 ] = true
+}
+]]
+```
+
 ## table.Average
 
     table.Average( Array )
@@ -80,6 +102,28 @@ Returns the number of keys in the given table. Useful for tables that aren't ind
 
 Empties the given table, removing everything from it. It does not return the table, it alters the table passed to it directly.
 
+## table.FindByField
+
+    table.FindByField( Array, Field, Value )
+
+Searches the given array for a value that has a field matching the given value.
+
+```lua
+local Table = {
+    { Cake = true },
+    { Cake = false }
+}
+local Result = table.FindByField( Table, "Cake", true )
+PrintTable( Result )
+
+--[[
+Output:
+{
+  Cake = true
+}
+]]
+```
+
 ## table.FixArray
 
     table.FixArray( Array )
@@ -109,6 +153,26 @@ Output:
 > 2 = 3
 > 3 = 4
 > 4 = 7
+]]
+```
+
+## table.Reverse
+
+    table.Reverse( Array )
+
+Returns a new table that contains all elements of the passed in array in reverse order.
+
+```lua
+local Reversed = table.Reverse( { 1, 2, 3 } )
+PrintTable( Reversed )
+
+--[[
+Output:
+{
+   1 = 3,
+   2 = 2,
+   3 = 1
+}
 ]]
 ```
 
