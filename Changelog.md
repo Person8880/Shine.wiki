@@ -1,4 +1,8 @@
 ## Workshop addon changelog
+### Revision 213 - 04/12/15
+- Fixed 278 load order issues (for if/when it comes back).
+- Fixed the admin menu add ban window's drop down list going off the screen with too many players. It now adds a scrollbar.
+
 ### Revision 211/212 - 27/11/15
 - Fixed shuffling not working as intended when the alien team has one more player than marines.
 - Shuffling now makes absolutely sure there's even team counts before attempting to optimise.
