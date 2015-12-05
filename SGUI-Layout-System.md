@@ -19,7 +19,7 @@ local AutoSize = UnitVector( Percentage( 100 ), 5 )
 ### Single-value Units
 The default set of single-value units are:
 
-* `Absolute` - Representing an absolute value. Does not change the input value.
+* `Absolute` - Represents an absolute value. Does not change the input value.
 * `GUIScaled` - Takes the input, and calls `GUIScale()` on it when being computed.
 * `Scaled` - Takes a value and a scale. When computed, returns `Value * Scale`.
 * `Percentage` - Represents a percentage based on the size of the parent. That is, `Percentage( 80 )` would represent 80% of the parent's size.
