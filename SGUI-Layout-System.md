@@ -1,22 +1,22 @@
 ## Overview
 The layout system provides an easy way to layout controls without having to manually provide a bunch of positions and sizes. It works using the same principles most layout systems use, i.e. paddings, margins and different sizing units.
 
-### Sizing Units
+## Sizing Units
 Units can be found under `SGUI.Layout.Units`.
 
-#### Spacing
+### Spacing
 Defining padding and margins requires using the `Spacing` unit. This unit takes 4 single-value units representing the left, up, right and down respectively. Number values are auto-converted to instances of the `Absolute` unit.
 ```lua
 local Padding = Spacing( 0, 5, 0, 5 )
 ```
 
-#### Unit Vector
+### Unit Vector
 To define sizes using units, make use of the `UnitVector` unit. Number values are auto-converted to instances of the `Absolute` unit.
 ```lua
 local AutoSize = UnitVector( Percentage( 100 ), 5 )
 ```
 
-#### Single-value Units
+### Single-value Units
 The default set of single-value units are:
 
 * `Absolute` - Representing an absolute value. Does not change the input value.
@@ -24,7 +24,7 @@ The default set of single-value units are:
 * `Scaled` - Takes a value and a scale. When computed, returns `Value * Scale`.
 * `Percentage` - Represents a percentage based on the size of the parent. That is, `Percentage( 80 )` would represent 80% of the parent's size.
 
-### Using a Layout
+## Using a Layout
 To make use of a layout, you first need to create it as follows.
 
 ```lua
@@ -51,23 +51,23 @@ Control:SetLayout( Layout )
 ```
 The control will now manage the layout. The layout will inherit the control's size (minus any padding set), and whenever the control's layout is invalidated, so too will the layout object's.
 
-### Element Sizing
+## Element Sizing
 Elements inside a layout can have their size updated dynamically. This is achieved through one of two ways.
 
-#### Fill Elements
+### Fill Elements
 Setting an element to fill, by calling `Control:SetFill( true )` means that it will take up any remaining space in a layout once all other non-filling elements have been positioned. If there are multiple fill elements in a layout, then they will evenly split the remaining space between them, so that they are all the same size.
 
-#### Auto-sized Elements
+### Auto-sized Elements
 Alternatively, you can specify a dynamic size for an element by setting its `AutoSize` property. This should be a `UnitVector` containing your size units. For example:
 ```lua
 Control:SetAutoSize( UnitVector( Percentage( 100 ), GUIScaled( 32 ) ) )
 ```
 would set the control to take 100% of the layout width, and be `GUIScale( 32 )` units tall, where the scale is calculated at the moment the layout is.
 
-#### Fixed-size Elements
+### Fixed-size Elements
 If you do not set a control to fill or have an automatic size, then it will not have its size altered by the layout.
 
-### Alignment
+## Alignment
 Layouts also support alignment. There are currently two forms of alignment for layouts, `MIN` and `MAX`. For vertical, `MIN` means the element will be positioned from the top, while `MAX` means it will be positioned from the bottom. For horizontal, `MIN` means the left and `MAX` means the right.
 
 To set a control's alignment:
@@ -75,7 +75,7 @@ To set a control's alignment:
 Control:SetAlignment( SGUI.LayoutAlignment.MIN )
 ```
 
-### Layout Invalidation
+## Layout Invalidation
 The layout system centres around invalidation. At a given moment, the layout of an object is considered valid until it is invalidated by a call to `Control:InvalidateLayout()`. When this call is made, the control will run its `PerformLayout()` method on the next frame.
 
 If you want a control or a layout to update itself immediately, use `Control:InvalidateLayout( true )`. There's also `Control:InvalidateParent( [true] )` for a shortcut to invalidating the parent's layout.
