@@ -78,6 +78,7 @@ If you want to create plugins for Shine, see these pages.
 * [Network messages for plugins](https://github.com/Person8880/Shine/wiki/Plugin-network-messages)
 * [Timers for plugins](https://github.com/Person8880/Shine/wiki/Timers-for-plugins)
 * [Shine's GUI system](https://github.com/Person8880/Shine/wiki/Shine%27s-GUI-System)
+* [SGUI layout system](https://github.com/Person8880/Shine/wiki/SGUI-Layout-System)
 * [Extending the admin menu](https://github.com/Person8880/Shine/wiki/Extending-the-Admin-Menu)
 
 ### Libraries
