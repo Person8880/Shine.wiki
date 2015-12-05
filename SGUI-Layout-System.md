@@ -40,7 +40,7 @@ The parameters table should look something like this:
     AutoSize = UnitVector( Percentage( 100 ), Percentage( 100 ) ), -- AutoSize determines how to size this layout when it's part of another layout.
     Size = Vector2( 0, 0 ), -- Sets the absolute size of the layout, usually determined by the parent.
     Margin = Spacing( 0, 0, 0, 0 ), -- Sets the space between this layout and other elements of its parent layout.
-    Padding = Spacing( 0, 0, 0, 0 ), -- Sets how much space to add around the layout.
+    Padding = Spacing( 0, 0, 0, 0 ), -- Sets how much space to add inside the layout.
     Parent = Element, -- Sets the layout's parent element.
     Fill = true -- Sets whether the layout should fill the space of its container, if omitted this defaults to true.
 }
