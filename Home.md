@@ -2,8 +2,7 @@ Shine is a modular administration mod for Natural Selection 2 and NS2: Combat.
 
 The Steam Workshop mod ID for Shine is: **706d242** for Natural Selection 2, and **13f20431** for NS2: Combat.
 
-Please report all bugs either on the Workshop page or preferably here:
-https://github.com/Person8880/Shine/issues
+Please report all bugs either on the Workshop page or [preferably here.](https://github.com/Person8880/Shine/issues)
 
 ## Overview
 Commands in Shine are prefixed by **sh_**. This sets them apart from other mods and the builtin commands of NS2.
