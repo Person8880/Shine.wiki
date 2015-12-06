@@ -1,4 +1,10 @@
 ## Workshop addon changelog
+### Revision 214 - 06/12/15
+- Added a new client-side config menu. Allows you to see and set client-side options. Access it either by the console command "sh_clientconfigmenu" or in the vote menu by clicking the "Client Config" button.
+- Refactored the way the chatbox handles layout. It should be much more consistent across resolutions now.
+- Fixed a bug that caused a 1-frame skip when the chatbox received a new message and scrolled down because of it.
+- Lots of under the hood UI-based API changes. If you're a plugin author interested in this, [see here for a summary.](https://github.com/Person8880/Shine/pull/478)
+
 ### Revision 213 - 04/12/15
 - Fixed 278 load order issues (for if/when it comes back).
 - Fixed the admin menu add ban window's drop down list going off the screen with too many players. It now adds a scrollbar.
