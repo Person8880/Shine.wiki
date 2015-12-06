@@ -21,6 +21,7 @@ The default set of single-value units are:
 
 * `Absolute` - Represents an absolute value. Does not change the input value.
 * `GUIScaled` - Takes the input, and calls `GUIScale()` on it when being computed.
+* `HighResScaled` - When the screen resolution is larger than 1080p, this will call `GUIScale()` on the value when being computed. If the screen resolution is 1080p or less, it just returns the value with no scaling.
 * `Scaled` - Takes a value and a scale. When computed, returns `Value * Scale`.
 * `Percentage` - Represents a percentage based on the size of the parent. That is, `Percentage( 80 )` would represent 80% of the parent's size.
 
