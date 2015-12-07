@@ -1,4 +1,7 @@
 ## Workshop addon changelog
+### Revision 215 - 07/12/15
+- Fixed a regression in the chatbox layout when the used space decreases below the maximum, which leaves a gap at the bottom.
+
 ### Revision 214 - 06/12/15
 - Added a new client-side config menu. Allows you to see and set client-side options. Access it either by the console command "sh_clientconfigmenu" or in the vote menu by clicking the "Client Config" button.
 - Refactored the way the chatbox handles layout. It should be much more consistent across resolutions now.
