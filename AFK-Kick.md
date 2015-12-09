@@ -15,7 +15,8 @@ The default config file should look something like this:
     "MoveToSpectateOnWarn": false,
     "Delay": 1,
     "OnlyCheckOnStarted": false,
-    "IgnoreSpectators": false
+    "IgnoreSpectators": false,
+    "KickOnConnect": false
 }
 ```
 
@@ -35,6 +36,7 @@ MoveToSpectateOnWarn | Sets whether players should be moved to spectate when the
 Delay | Controls how long (in minutes) after a player joins the plugin should wait before starting to check them.
 OnlyCheckOnStarted | Controls whether to check only when a game is in progress, or all the time.
 IgnoreSpectators | Sets whether to exclude spectators from AFK checks.
+KickOnConnect | When true, players who are AFK past the kick time will not be kicked until the server is full and a new player tries to join.
 
 ## Immunity
 If you wish to provide immunity to certain players, then give them access to the **sh_afk** command. This is not a console command, but if a user has permission to it they are immune to being warned and kicked.
