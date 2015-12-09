@@ -1,4 +1,9 @@
 ## Workshop addon changelog
+### Revision 216 - 09/12/15
+- Renamed RTV to "Map Vote" in the vote menu.
+- Added an experimental option to the AFK kick plugin, "KickOnConnect". Instead of kicking players when they exceed the maximum AFK kick time, the player with the longest AFK time past the kick time is kicked when a new player tries to connect and the server is full. Marked as experimental as I have no viable means to test it as bots don't count as real clients.
+- Fixed a semi-rare layout glitch when the admin menu button is first added to the vote menu.
+
 ### Revision 215 - 07/12/15
 - Fixed a regression in the chatbox layout when the used space decreases below the maximum, which leaves a gap at the bottom.
 
