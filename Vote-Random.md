@@ -5,15 +5,13 @@ The vote random plugin offers a vote to force shuffle the teams either for a set
 
 1. Pure random.
 
-2. Past scores based. When a round ends, all player's scores are saved. When the random vote is called later, the past round's scores are used to balance the teams. Anyone with no past score on record or with a past score of 0 is randomised.
+2. Hive recorded score per minute played. Anyone with no past score on record or with a past score of 0 is randomised.
 
-3. NS2Stats Elo ranking based. This obviously requires NS2Stats to be installed. It will use the Elo ranking saved for each player from NS2Stats to place players with a stored Elo ranking evenly between the teams, then use the fallback method to sort the remaining players that do not have a ranking stored.
+3. **NOTE: NS2Stats is no more, so this mode no longer functions.** NS2Stats Elo ranking based. This obviously requires NS2Stats to be installed. It will use the Elo ranking saved for each player from NS2Stats to place players with a stored Elo ranking evenly between the teams, then use the fallback method to sort the remaining players that do not have a ranking stored.
 
-4. Past KDR based. Same as the score based, except it stores and uses each player's kill to death ratio to balance the teams. Anyone with a past KDR of 0 is randomised. Assists count for half a kill.
+4. Past KDR based. Same as the score based, except it uses each player's Hive recorded kill to death ratio to balance the teams. Anyone with a past KDR of 0 is randomised. Assists count for 10 percent of a kill.
 
 5. Using the game's built in skill ranking. This ranking is tracked in some servers and is a fairly reliable data source for balancing. However, the game sometimes has issues getting the ranking data and may leave everyone with a 0 skill rank. This is a problem with the game, not Shine. **This mode is not available in NS2: Combat.**
-
-For score and KDR based, data is stored in a JSON file for the past 3 rounds by default. This means that balancing works even after map changes, as it still has the last rounds of data.
 
 If you wish to make a player immune to being forced onto a team, give them access to **sh_randomimmune**.
 
