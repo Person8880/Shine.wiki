@@ -32,7 +32,6 @@ The default config file should look like this:
     "StandardDeviationTolerance": 40,
     "VoteTimeout": 60,
     "AlwaysEnabled": false,
-    "MaxStoredRounds": 3,
     "IgnoreCommanders": false,
     "IgnoreSpectators": false,
     "BlockAfterTime": 0,
@@ -56,7 +55,6 @@ The file should be called “VoteRandom.json” and should be placed in the dire
 |StandardDeviationTolerance|This value controls how much of an increase in the difference between the standard deviation of the teams is allowed when the difference in averages can be lowered but the difference between standard deviations cannot.|
 |VoteTimeout|After this many seconds with no votes, the vote count is reset to 0 if it never passed.|
 |AlwaysEnabled|Forces teams to be shuffled at the start of each round and disables the vote.|
-|MaxStoredRounds|For score or KDR based sorting, this is how many rounds worth of data to keep stored for use in balancing.|
 |IgnoreCommanders|Sets whether to ignore commanders when sorting.|
 |IgnoreSpectators|Sets whether to ignore spectators when sorting.|
 |BlockAfterTime|If set to a value greater than 0, it will block votes for shuffling teams after this many minutes into a round.|
