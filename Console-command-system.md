@@ -30,6 +30,7 @@ Valid types are:
 - "client"
 - "clients"
 - "number"
+- "steamid"
 - "string"
 - "team"
 - "time"
