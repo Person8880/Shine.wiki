@@ -34,7 +34,7 @@ Valid types are:
 - "team"
 - "time"
 
-All types can have a custom error message if not set to optional. This is done by adding an `Error = ErrorString` into the parameter table. You can set a parameter to optional with `Optional = true`. You can then set a default value or a function that returns the default value with `Default = Value`.
+All types can have a custom error message if not set to optional. This is done by adding an `Error = ErrorString` into the parameter table. You can set a parameter to optional with `Optional = true`. You can then set a default value or a function that returns the default value with `Default = Value`. To set the text for the parameter in the help output, set `Help = "your help text"`.
 
 Numbers can have a minimum `Min = Value`, maximum `Max = Value` and be set to round off `Round = true`. Strings can be set to take from the entire line as one string `TakeRestOfLine = true` and have a max length `MaxLength = Value`.
 
@@ -45,7 +45,7 @@ You can also specify the text that should show when the command is listed using 
 CommandObj:Help( HelpText )
 ```
 
-Here `HelpText` should be a short description of what the command does and the arguments it expects.
+Here `HelpText` should be a short description of what the command does. Arguments are automatically generated from the arguments provided to the command through `AddParam`, so you do not need to mention them in this text.
 
 ## Client commands
 Shine also supports creating commands on the client, but the argument types are more limited. Creating client commands must be done on the client side, in client.lua or shared.lua.
@@ -81,7 +81,8 @@ local function PrintToSomeone( Client, TargetClient, String )
 end
 local Example = Shine:RegisterCommand( "sh_print", "print", PrintToSomeone )
 Example:AddParam{ Type = "client" }
-Example:AddParam{ Type = "string", Optional = true, TakeRestOfLine = true, Default = "Hello there!", MaxLength = 100 }
+Example:AddParam{ Type = "string", Optional = true, TakeRestOfLine = true, Default = "Hello there!", MaxLength = 100, Help = "message" }
+Example:Help( "Prints a message to the given player's console." )
 ```
 
 ### Print the square root of a number
@@ -97,6 +98,7 @@ local function NumberExample( Client, Number )
 end
 local Example = Shine:RegisterCommand( "sh_number", { "number", "squareroot" }, NumberExample )
 Example:AddParam{ Type = "number", Min = 0, Error = "Please specify a number to square root." }
+Example:Help( "Prints the square root of the provided number." )
 ```
 
 ### Send a PM to multiple people at once
@@ -114,5 +116,6 @@ local function NotifyPeople( Client, Targets, String )
 end
 local Example = Shine:RegisterCommand( "sh_sayto", "sayto", NotifyPeople )
 Example:AddParam{ Type = "clients" }
-Example:AddParam{ Type = "string", TakeRestOfLine = true, MaxLength = kMaxChatLength }
+Example:AddParam{ Type = "string", TakeRestOfLine = true, MaxLength = kMaxChatLength, Help = "message" }
+Example:Help( "Sends the given message to the given player(s) chat." )
 ```
