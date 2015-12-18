@@ -106,7 +106,7 @@ This command will display a message to the given client's chat box from you.
 
     sh_sayto bob,joe,@spectate I appear to be privately messaging you.
 
-Bob's, joe's and all the spectator's chat: (PM) YourName: I appear to be privately messaging you.
+Bob's, joe's and all the spectator's chat: `(PM) YourName: I appear to be privately messaging you.`
 
 ```lua
 local function NotifyPeople( Client, Targets, String )
