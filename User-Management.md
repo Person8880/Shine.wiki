@@ -61,3 +61,13 @@ The JSON format will always be of the following form:
     }
 }
 ```
+
+## Response Format
+The plugin expects a simple response to its requests, that indicates whether the webserver has accepted the change made or not.
+
+```json
+{
+    "success": true
+}
+```
+If `"success"` is true, then no further action is performed. Otherwise, if it is `false`, then the plugin will revert the change it made locally.
