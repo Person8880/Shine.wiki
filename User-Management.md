@@ -6,11 +6,11 @@ The config looks something like this:
 
 ```json
 {
-    "SendActionsToURL":false,
-    "APIURL":"http://yoursite.com/yourendpoint.php",
-    "RequestArguments":{ "secretarg": "Value" },
-    "SubmitTimeout":5,
-    "MaxSubmitRetries":3
+    "SendActionsToURL": false,
+    "APIURL": "http://yoursite.com/yourendpoint.php",
+    "RequestArguments": { "secretarg": "Value" },
+    "SubmitTimeout": 5,
+    "MaxSubmitRetries": 3
 }
 ```
 
