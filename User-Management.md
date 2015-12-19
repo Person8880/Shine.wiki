@@ -70,4 +70,4 @@ The plugin expects a simple response to its requests, that indicates whether the
     "success": true
 }
 ```
-If `"success"` is true, then no further action is performed. Otherwise, if it is `false`, then the plugin will revert the change it made locally.
+If `"success"` is `true`, then no further action is performed. Otherwise, if it is `false`, then the plugin will revert the change it made locally.
