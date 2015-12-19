@@ -1,6 +1,6 @@
 One of Shine's design goals is to be easy to use. Thus I've created an easy to use targeting system that lets you fine tune exactly who you want to target. This command syntax applies to both console commands and chat commands in the same way.
 
-Player names are always completed, you do not need to type the full name. However, Shine checks game IDs first, then NS2/Steam IDs and finally checks the name. Remember to be careful with names that only contain numbers, use their game ID instead of their name to target them otherwise you may end up targeting someone else instead.
+Player names are always completed, you do not need to type the full name. However, Shine checks game IDs first, then NS2/Steam IDs and finally checks the name. If you enter a number value, it will only be checked against first the game ID list, then NS2IDs. Number values are not checked against names.
 
 ## Note
 Not all commands support multiple player targets. See the plugin pages for whether a command takes a single player or multiple players as arguments.
