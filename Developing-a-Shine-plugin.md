@@ -29,17 +29,16 @@ It shows the structure of a shared plugin and basic usage of a datatable.
 - [shared.lua](https://dl.dropboxusercontent.com/u/93261/sharedplugin/shared.lua)
 - [server.lua](https://dl.dropboxusercontent.com/u/93261/sharedplugin/server.lua)
 
-Details on the datatables system can be found here:
-https://github.com/Person8880/Shine/wiki/Datatables
+Details on the datatables system [can be found here](https://github.com/Person8880/Shine/wiki/Datatables).
 
 ## Plugin loading
 How a plugin is loaded depends on which state(s) it is using.
 
 ### Server side only
 1. Load plugin's Lua file.
-2. Check to make sure the plugin registered itself with Shine:RegisterExtension().
-3. If it's defined HasConfig = true, run Plugin:LoadConfig().
-4. Run Plugin:Initialise(), if this returns true, the plugin is assumed to have loaded successfully.
+2. Check to make sure the plugin registered itself with `Shine:RegisterExtension()`.
+3. If it's defined `Plugin.HasConfig = true`, run `Plugin:LoadConfig()`.
+4. Run `Plugin:Initialise()`, if this returns true, the plugin is assumed to have loaded successfully.
 
 ### Shared plugins, (i.e plugins with a shared.lua file)
 1. Load the shared.lua file in the plugin's folder.
@@ -48,13 +47,13 @@ How a plugin is loaded depends on which state(s) it is using.
 
 The load process then stops here, and waits for the server to confirm that the plugin is set to enabled in the server's config. If it is, then the last two steps of the load process are:
 
-4. If either side has defined Plugin.HasConfig = true, then run Plugin:LoadConfig().
-5. Run Plugin:Initialise(), if this returns true, the plugin is assumed to have loaded successfully.
+4. If either side has defined `Plugin.HasConfig = true`, then run `Plugin:LoadConfig()`.
+5. Run `Plugin:Initialise()`, if this returns true, the plugin is assumed to have loaded successfully.
 
 ### Client only plugins (i.e plugins with only a client.lua file)
 1. Load the client.lua file in the plugin's folder.
 2. Wait to be told to enable. A client side command can be used to enable the plugin.
-3. Enabling works as before, running Plugin:LoadConfig() if Plugin.HasConfig = true and returning Plugin:Initialise().
+3. Enabling works as before, running `Plugin:LoadConfig()` if `Plugin.HasConfig = true` and returning `Plugin:Initialise()`.
 
 ## Important variables
 At the top of the plugin's file, you need to make the plugin's table. For shared plugins, you should create the plugin table in the shared.lua file. It will then get passed to the other two files.
