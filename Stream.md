@@ -10,12 +10,12 @@ local Stream = Shine.Stream( Table )
 
 ## Methods
 
-### Stream:Reduce()
+### Stream:Filter()
 Filters out values in the table that the given predicate does not return true for.
 
 ```lua
 -- Filter out all values less than or equal to 3.
-Stream:Reduce( function( Value ) return Value > 3 end )
+Stream:Filter( function( Value ) return Value > 3 end )
 ```
 
 ### Stream:Map()
