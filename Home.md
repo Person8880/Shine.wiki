@@ -92,3 +92,4 @@ If you want to create plugins for Shine, see these pages.
 
 ## Objects
 * [Map](https://github.com/Person8880/Shine/wiki/Map)
+* [Stream](https://github.com/Person8880/Shine/wiki/Stream)
