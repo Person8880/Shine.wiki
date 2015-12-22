@@ -91,5 +91,6 @@ If you want to create plugins for Shine, see these pages.
 * [Timer](https://github.com/Person8880/Shine/wiki/Timer-Library)
 
 ## Objects
+* [Comparator](https://github.com/Person8880/Shine/wiki/Comparators)
 * [Map](https://github.com/Person8880/Shine/wiki/Map)
 * [Stream](https://github.com/Person8880/Shine/wiki/Stream)
