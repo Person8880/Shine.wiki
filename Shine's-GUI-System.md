@@ -47,11 +47,10 @@ Both buttons above will be identically sized and placed.
 If the control has a parent:
 
 ```lua
-Control:SetParent()
-Control:Destroy()
+Control:Destroy( true )
 ```
 
-The use of set parent is necessary when destroying a parented object so that it does not skip destroying its GUI objects. Removing an object with children removes all their GUI objects for them (part of NS2's GUI object system), so the differentiation between removing one element and removing all of them is needed.
+The use of the true parameter is necessary when destroying a parented object so that it does not skip destroying its GUI objects. Removing an object with children removes all their GUI objects for them (part of NS2's GUI object system), so the differentiation between removing one element and removing all of them is needed.
 
 For a control with no parent:
 
