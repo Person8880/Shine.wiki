@@ -1,4 +1,7 @@
 ## Workshop addon changelog
+### Revision 217 - 23/12/15
+- [For the list of changes, see here.](https://github.com/Person8880/Shine/pull/485)
+
 ### Revision 216 - 09/12/15
 - Renamed RTV to "Map Vote" in the vote menu.
 - Added an experimental option to the AFK kick plugin, "KickOnConnect". Instead of kicking players when they exceed the maximum AFK kick time, the player with the longest AFK time past the kick time is kicked when a new player tries to connect and the server is full. Marked as experimental as I have no viable means to test it as bots don't count as real clients.
