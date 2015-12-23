@@ -1,6 +1,7 @@
 ## Workshop addon changelog
-### Revision 217 - 23/12/15
+### Revision 217/218 - 23/12/15
 - [For the list of changes, see here.](https://github.com/Person8880/Shine/pull/485)
+- (218) Fixed script error when trying to use sh_who or sh_status.
 
 ### Revision 216 - 09/12/15
 - Renamed RTV to "Map Vote" in the vote menu.
