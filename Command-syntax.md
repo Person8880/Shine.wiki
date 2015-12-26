@@ -48,7 +48,7 @@ For example,
 would move bob, joe, the player with Steam ID 123456 and yourself to the ready room.
 
 ## Selecting entire teams
-It doesn't stop at multiple player names though. Shine lets you target an entire team at once with @alien or @marine. You can also select all ready room players with @readyroom and all spectators with @spectate.
+It doesn't stop at multiple player names though. Shine lets you target an entire team at once with `@alien` or `@marine`. You can also select all ready room players with `@readyroom` or `@rr` for short, and all spectators with `@spectate`.
 
 For example,
 
@@ -57,7 +57,7 @@ For example,
 will force everyone in the ready room to a random team.
 
 ## Selecting entire user groups
-You can select everyone in a certain user group with %groupname. To select all those who aren't in a set user group, use %guest. **Note: groups with spaces in their name will not work with this.**
+You can select everyone in a certain user group with `%groupname`. To select all those who aren't in a set user group, use `%guest`. **Note: groups with spaces in their name will not work with this.**
 
 For example,
 
