@@ -32,6 +32,12 @@ For example,
 
 would move bob over to the alien team.
 
+Valid team matches are:
+- `marine` or `blue` - Marine team (team 1).
+- `alien` or `orange` or `gold` - Alien team (team 2).
+- `rr` or `ready` - Ready room (team 0).
+- `spectator` or `spectate` - Spectator team (team 3).
+
 ## Selecting multiple players
 For some commands, you can pass multiple players to the command and Shine will apply the action to all of them at once. For instance, if you type comma separated names or Steam IDs, Shine will attempt to find each player you give and for any it finds, will apply the command.
 
