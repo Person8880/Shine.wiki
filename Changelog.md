@@ -1,4 +1,33 @@
 ## Workshop addon changelog
+### Revision 220 - 26/12/15
+#### Bug Fixes
+- Fixed the admin menu commands tab not removing players that had disconnected from the list until you switched tabs away and back again.
+- Fixed multiple small issues around multi-client targeting and negation of targets.
+- Fixed string command argument restrictions breaking if you used a restriction with a Lua pattern control character. They will now be escaped automatically.
+- Fixed the base config being overwritten with the default if it was invalid JSON. It will now only be replaced in-memory with the default, the file on disk will be unchanged.
+- Fixed the `sh_unstuck` command not working in the ready room.
+
+#### Enhancements
+- Commands now support multi-word arguments in the middle of the argument list. For example, `sh_kick "Name with spaces" Reason here.` would match a player whose name matches `Name with spaces` and the kick reason would be `Reason here.` as before.
+  - If you need quotes inside an argument, escape them with a `\` before them. For example: `"Name \"with quotes\""`.
+  - This can be applied to any argument type, not just strings.
+  - This works in both the console and the chat.
+- Commands that take a player or multiple players as arguments now indicate the string used to match if they fail to find a player.
+- The links in the admin menu's about tab are now highlighted and click-able, which will open them in the Steam overlay.
+- JSON errors are now reported when encountered, pointing at the line and column where the file stops being valid JSON.
+- You can now use "rr" as the ready room team for commands which take a team value.
+- Improved performance of Shine's hook system, especially for servers with a large number of extensions where few actually make use of events which fire every tick.
+- Name filter improvements:
+  - The name filter plugin can now use plain text name filters as well as Lua pattern based. Add `"PlainText": true` to a filter to make it search for the exact text.
+  - Invalid patterns in the name filter plugin now produce a warning in the console.
+  - The rename action in the name filter plugin now renames the player to a variant of `NSPlayerYYYY`, where `YYYY` is some random number.
+- Bans tab improvements:
+  - The bans tab now receives bans in order of expiry time, starting with the soonest to expire.
+  - The bans tab now displays NS2IDs next to both the banned player name and the name of the player who banned them.
+  - Sorting bans by the expiry column now actually sorts by the underlying expiry date, rather than the text displayed.
+
+For plugin developers, [API changes can be found here.](https://github.com/Person8880/Shine/pull/488)
+
 ### Revision 217/218/219 - 23/12/15
 - [For the list of changes, see here.](https://github.com/Person8880/Shine/pull/485)
 - (218) Fixed script error when trying to use sh_who or sh_status.
