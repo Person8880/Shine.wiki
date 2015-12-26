@@ -30,10 +30,10 @@ Stream:Filter( function( Value ) return Value > 3 end )
 ```
 
 ### Stream:ForEach()
-Runs the given function over all elements without editing the values in the stream.
+Runs the given function over all elements without editing the values in the table.
 
 ```lua
--- Prints every value in the stream.
+-- Prints every value in the table.
 Stream:ForEach( LuaPrint )
 ```
 
