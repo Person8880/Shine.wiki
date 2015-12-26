@@ -29,6 +29,14 @@ Filters out values in the table that the given predicate does not return true fo
 Stream:Filter( function( Value ) return Value > 3 end )
 ```
 
+### Stream:ForEach()
+Runs the given function over all elements without editing the values in the stream.
+
+```lua
+-- Prints every value in the stream.
+Stream:ForEach( LuaPrint )
+```
+
 ### Stream:Limit()
 Cuts out any values past the given limit.
 
