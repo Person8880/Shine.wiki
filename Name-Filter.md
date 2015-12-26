@@ -1,8 +1,10 @@
 ## Overview
 The name filter plugin allows you to specify certain names that should be restricted to one player only. This can help to stop someone impersonating an admin while there are no real admins present.
 
-For an explanation of the regex syntax (it's Lua's regex, not the same as other languages), see here:
+For an explanation of the pattern syntax see here:
 [http://lua-users.org/wiki/PatternsTutorial](http://lua-users.org/wiki/PatternsTutorial)
+
+You do not have to use patterns. You can set a filter to be a plain text match by adding `"PlainText": true`.
 
 ## Config
 The config looks something like this:
@@ -12,7 +14,7 @@ The config looks something like this:
     "BanLength": 1440,
     "Filters": [
     	{ "Pattern": "person(8+)0", "Excluded": "123456" },
-        { "Pattern": "MyAwesomeName", "Excluded": "654321" }
+        { "Pattern": "MyAwesomeName", "Excluded": "654321", "PlainText": true }
     ],
     "FilterAction": 1
 }
@@ -22,8 +24,8 @@ The file should be called “NameFilter.json” and should be placed in the dire
 
 |Option|Description|
 |------|-----------|
-|Filters|A list of regex patterns to check for in player names. The "Excluded" part should be the NS2ID of the player that owns the name. This player will not be checked against this pattern.|
-|FilterAction|There are 3 available actions. 1 will rename the player to a random string, 2 will kick the player and 3 will ban the player.|
+|Filters|A list of patterns to check for in player names. The "Excluded" part should be the NS2ID of the player that owns the name. This player will not be checked against this pattern.|
+|FilterAction|There are 3 available actions. 1 will rename the player to a variant of `NSPlayerYYYY`, 2 will kick the player and 3 will ban the player.|
 |BanLength|If FilterAction is set to 3, then this is the time in minutes the player will be banned for a filtered name match. Set to 0 for permanent.|
 
 ## Console commands
