@@ -103,7 +103,7 @@ will force everyone except you onto a random team. You could also do something l
 which would force the entire alien team except yourself into the ready room.
 
 ## Time values
-For commands that take a time value, you can either specify a raw time value as a number, or you can use an easier form depending on where in the command the time value is.
+For commands that take a time value, you can either specify a raw time value as a number, or you can use an easier expression form.
 
 For example, take the `sh_ban` command. It has the arguments `<player> <duration> <reason>`. For the `duration` value, you can either give it a number in minutes, or you can use a short form expression like: 
 
