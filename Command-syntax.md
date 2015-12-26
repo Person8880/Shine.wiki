@@ -119,15 +119,15 @@ Supported short form time values are:
 - `m` - minutes
 - `s` - seconds
 
-If the time value is the last argument of the command, you can also use full sentence time values. For example, take the `sh_settimelimit` command from the mapvote plugin. You can either specify a number in minutes, a short form expression like the above, or you can give it a sentence such as:
+You can also use full sentence time values such as:
 
-- `1 week`
-- `2 hours and 5 minutes`
-- `3 days and 4 hours`
+- `"1 week"`
+- `"2 hours and 5 minutes"`
+- `"3 days and 4 hours"`
 
 If you're feeling really maths-y, then you can even put negative values in your time expression to subtract from the other values. For example:
 
-- `1 week -1 day` -> 6 days.
+- `"1 week -1 day"` -> 6 days.
 - `2h-30m` - 1 hour and 30 minutes.
 
 This should make expressing time much easier.
