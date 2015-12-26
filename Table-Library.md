@@ -194,7 +194,7 @@ Output:
 
     table.ShallowMerge( Source, Destination )
 
-Copies all values in the `Source` table that are missing from the `Destination` table into the `Destination` table. Does not recurse, so any table values are just passed by reference.
+Copies all values in the `Source` table that are missing from the `Destination` table into the `Destination` table and returns the `Destination` table. Does not recurse, so any table values are just passed by reference.
 
 ```lua
 PrintTable( table.ShallowMerge( {
