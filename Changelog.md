@@ -1,5 +1,9 @@
 ## Workshop addon changelog
-### Revision 220 - 26/12/15
+### Revision 220/221 - 26/12/15
+#### 221
+- Fixed the chatbox breaking if you pressed up before down with auto-complete.
+- Fixed plugin inheritance inheriting the base plugin before a parent plugin.
+
 #### Bug Fixes
 - Fixed the admin menu commands tab not removing players that had disconnected from the list until you switched tabs away and back again.
 - Fixed multiple small issues around multi-client targeting and negation of targets.
