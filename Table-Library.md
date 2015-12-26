@@ -156,6 +156,20 @@ Output:
 ]]
 ```
 
+## table.MergeSort
+
+    table.MergeSort( Table[, Comparator] )
+
+Sorts the table similarly to `table.sort`, but does so using a stable merge sort. This preserves the order of elements considered equal.
+
+```lua
+local Data = { 6, 5, 4, 3, 2, 1 }
+-- Sort in ascending order (calling without the comparator would achieve the same result).
+table.MergeSort( Data, function( A, B )
+    return A == B and 0 or ( A < B and -1 or 1 )
+end )
+```
+
 ## table.Reverse
 
     table.Reverse( Array )
@@ -172,6 +186,29 @@ Output:
    1 = 3,
    2 = 2,
    3 = 1
+}
+]]
+```
+
+## table.ShallowMerge
+
+    table.ShallowMerge( Source, Destination )
+
+Copies all values in the `Source` table that are missing from the `Destination` table into the `Destination` table. Does not recurse, so any table values are just passed by reference.
+
+```lua
+PrintTable( table.ShallowMerge( {
+    Cake = true,
+    MoreCake = true
+}, {
+    Cake = false
+} )
+
+--[[
+Output:
+{
+    Cake = false,
+    MoreCake = true
 }
 ]]
 ```
