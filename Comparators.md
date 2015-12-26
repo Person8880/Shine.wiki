@@ -26,3 +26,5 @@ local Comparator = Shine.Comparator( "Composition", NameComparator, ImmunityComp
 -- Compile the comparator and sort.
 table.sort( Table, Comparator:Compile() )
 ```
+
+If you want to use the comparator in `table.MergeSort()`, then use `Comparator:CompileStable()` instead.
