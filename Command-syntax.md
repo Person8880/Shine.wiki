@@ -3,7 +3,15 @@ One of Shine's design goals is to be easy to use. Thus I've created an easy to u
 Player names are always completed, you do not need to type the full name. However, Shine checks game IDs first, then NS2/Steam IDs and finally checks the name. If you enter a number value, it will only be checked against first the game ID list, then NS2IDs. Number values are not checked against names.
 
 ## Note
-Not all commands support multiple player targets. See the plugin pages for whether a command takes a single player or multiple players as arguments.
+Not all commands support multiple player targets. See the plugin pages or use `sh_help <command>` for whether a command takes a single player or multiple players as arguments.
+
+To use spaces in an argument in the middle of the argument list, wrap it in quotes like so:
+
+    sh_kick "Name with spaces" Reason here.
+
+If you need to include quotes in the value, escape them with a `\` before the quote:
+
+    sh_kick "Name \"with quotes\"" Reason here.
 
 ## Targeting yourself
 If you have a strange name or part (or all) of it is shared with another player, it can often be annoying to try and apply a command to yourself. Shine allows you to target yourself with ^.
@@ -57,7 +65,7 @@ For example,
 will force everyone in the ready room to a random team.
 
 ## Selecting entire user groups
-You can select everyone in a certain user group with `%groupname`. To select all those who aren't in a set user group, use `%guest`. **Note: groups with spaces in their name will not work with this.**
+You can select everyone in a certain user group with `%groupname`. To select all those who aren't in a set user group, use `%guest`.
 
 For example,
 
