@@ -8,7 +8,7 @@ On a successful web load (or reload), the web config data is cached to disk so t
 ## Configuring
 Firstly, you'll need to configure the settings for loading web plugin configs in the BaseConfig.json file.
 
-```
+```json
 "WebConfigs": {
     "Enabled": true,
     "RequestURL": "http://www.yourawesomesite.com/shine/configs.php",
@@ -41,7 +41,7 @@ Shine will send your web server the following:
 In response, Shine expects the following JSON data:
 
 For a successful response:
-```
+```json
 {
     "success": true,
     "plugins": {
@@ -62,7 +62,7 @@ For a successful response:
 ```
 
 For a global failure:
-```
+```json
 {
     "success": false,
     "msg": "Permission denied."
@@ -70,7 +70,7 @@ For a global failure:
 ```
 
 For an individual plugin failure:
-```
+```json
 {
     "success": true,
     "plugins": {
@@ -92,7 +92,7 @@ For an individual plugin failure:
 If you want one or more of your plugins to respond with gamemode specific configs (which will be cached in the extensiondir/gamemodename folder), you simply need to add the "gamemode" field to the plugin's response table.
 
 For example:
-```
+```json
 {
     "success": true,
     "plugins": {
