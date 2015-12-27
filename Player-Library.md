@@ -73,8 +73,8 @@ Returns a table of clients that have access to the given command, and the number
 
 Returns a table of all clients that have log echo access, and the number of clients in the table.
 
-## Shine:GetClientInfo
+## Shine.GetClientInfo
 
-    Shine:GetClientInfo( ServerClient Client )
+    Shine.GetClientInfo( ServerClient Client )
 
 Returns a string formatted as "Name[NS2ID]", e.g "Bob[123456]". If passed nil, it returns "Console[N/A]".
