@@ -1,4 +1,8 @@
 ## Workshop addon changelog
+### Revision 222 - 27/12/15
+- Fixed "inf", "nan" and hex values being considered numbers instead of names in commands.
+- Fixed small typo in the afk kick connection event.
+
 ### Revision 220/221 - 26/12/15
 #### 221
 - Fixed the chatbox breaking if you pressed up before down with auto-complete.
