@@ -1,4 +1,7 @@
 ## Workshop addon changelog
+### Revision 223 - 29/12/15
+- Added small previews of maps when hovering over their button in the vote menu. This only works for maps whose preview is currently mounted, so custom maps will not have a preview unless they're always mounted.
+
 ### Revision 222 - 27/12/15
 - Fixed "inf", "nan" and hex values being considered numbers instead of names in commands.
 - Fixed small typo in the afk kick connection event.
