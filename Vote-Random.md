@@ -46,8 +46,8 @@ The file should be called “VoteRandom.json” and should be placed in the dire
 |------|-----------|
 |RandomOnNextRound|If true, then a vote to shuffle teams will mean that players will be shuffled next round.|
 |Duration|If `RandomOnNextRound` is false, then a vote to shuffle teams will force new players joining onto random (or Hive skill based) teams for this many minutes after a successful vote. If `BlockTeams` is true, then it will also block team changes for this many minutes after a vote.|
-|MinPlayers|Minimum number of players needed on the server for random vote to be enabled.|
-|PercentNeeded|Percentage of players needing to vote for random teams for it to pass.|
+|MinPlayers|Minimum number of players needed on the server for the vote to be enabled.|
+|PercentNeeded|Percentage of players needing to vote for it to pass.|
 |InstantForce|For time based forcing, this will instantly shuffle the teams when a vote to shuffle teams passes.|
 |BlockTeams|Sets whether to block team changing when shuffled teams are enabled (either for an entire round, or for the duration set).|
 |BalanceMode|Sets the method the plugin should use to balance the teams. See the explanation above for each mode.|
