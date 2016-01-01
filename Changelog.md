@@ -1,4 +1,7 @@
 ## Workshop addon changelog
+### Revision 224 - 01/01/16
+- Added `HighlightTeamSwaps` option to the "voterandom" plugin. When a player joins a new team, their entry on the scoreboard will be translucent and slowly fade in for 10 seconds after the change of team.
+
 ### Revision 223 - 29/12/15
 - Added small previews of maps when hovering over their button in the vote menu. This only works for maps whose preview is currently mounted, so custom maps will not have a preview unless they're always mounted.
 
