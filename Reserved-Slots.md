@@ -1,7 +1,7 @@
 ## Overview
 The reserved slots plugin allows you to reserve a set amount of player slots for certain players.
 
-In order to get players to be allowed in a reserved slot, you should give them access to *sh_reservedslot*.
+In order to get players to be allowed in a reserved slot, you should give them access to **sh_reservedslot**.
 
 If a player without reserved slot access attempts to connect to a reserved slot, they are immediately denied connection, with a "Server is full" message. They do not load the map.
 
