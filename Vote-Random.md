@@ -44,14 +44,14 @@ The file should be called “VoteRandom.json” and should be placed in the dire
 
 |Option|Description|
 |------|-----------|
-|RandomOnNextRound|If true, then a vote for random teams will mean that players will be forced onto random teams next round.|
-|Duration|If RandomOnNextRound is false, then a vote for random teams will force new players onto random teams for this many minutes. If BlockTeams is true, then it will also block team changes for this many minutes after a vote.|
+|RandomOnNextRound|If true, then a vote to shuffle teams will mean that players will be shuffled next round.|
+|Duration|If RandomOnNextRound is false, then a vote to shuffle teams will force new players joining onto random (or Hive skill based) teams for this many minutes. If BlockTeams is true, then it will also block team changes for this many minutes after a vote.|
 |MinPlayers|Minimum number of players needed on the server for random vote to be enabled.|
 |PercentNeeded|Percentage of players needing to vote for random teams for it to pass.|
-|InstantForce|For time based random forcing, this will instantly shuffle the teams when a vote for random teams passes.|
-|BlockTeams|Sets whether to block team changing when random teams are enabled (either for an entire round, or for the duration set).|
+|InstantForce|For time based forcing, this will instantly shuffle the teams when a vote to shuffle teams passes.|
+|BlockTeams|Sets whether to block team changing when shuffled teams are enabled (either for an entire round, or for the duration set).|
 |BalanceMode|Sets the method the plugin should use to balance the teams. See the explanation above for each mode.|
-|FallbackMode|If you are using Elo based sorting, then this method will be used if the Elo sorting fails (unable to connect to NS2Stats). If you are using skill rank sorting, this method will be used to sort those with a 0 skill rank.|
+|FallbackMode|If you are using Elo based sorting, then this method will be used if the Elo sorting fails (unable to connect to NS2Stats). If you are using Hive skill rank sorting, this method will be used to sort those with a 0 skill rank.|
 |UseStandardDeviation|If true, then sorting will attempt to minimise the difference in standard deviation of the score ranking value in use between the two teams as well as the average. This _should_ result in fairer teams.|
 |StandardDeviationTolerance|This value controls how much of an increase in the difference between the standard deviation of the teams is allowed when the difference in averages can be lowered but the difference between standard deviations cannot.|
 |VoteTimeout|After this many seconds with no votes, the vote count is reset to 0 if it never passed.|
@@ -65,6 +65,6 @@ The file should be called “VoteRandom.json” and should be placed in the dire
 ## Commands
 |Command|Chat Command|Arguments|Description|
 |-------|------------|---------|-----------|
-|sh_voterandom|!random or !voterandom or !randomvote or !shuffle or !voteshuffle or !shufflevote|N/A|Votes to force random teams.|
-|sh_enablerandom|!enablerandom or !enableshuffle|\<true/false\>|Forces random teams (or disables them) without a vote.|
+|sh_voterandom|!random or !voterandom or !randomvote or !shuffle or !voteshuffle or !shufflevote|N/A|Votes to shuffle teams.|
+|sh_enablerandom|!enablerandom or !enableshuffle|\<true/false\>|Immediately shuffles (or disables team enforcing) without a vote.|
 |sh_teamstats|N/A|N/A|Displays anonymous team skills, average skill and standard deviation in the console. Only works if Hive skill is the shuffling mode.|
