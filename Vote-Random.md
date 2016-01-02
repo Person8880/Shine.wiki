@@ -13,7 +13,7 @@ The vote random plugin offers a vote to force shuffle the teams either for a set
 
 5. Using the game's built in skill ranking. This ranking is tracked in some servers and is a fairly reliable data source for balancing. However, the game sometimes has issues getting the ranking data and may leave everyone with a 0 skill rank. This is a problem with the game, not Shine. **This mode is not available in NS2: Combat.**
 
-If you wish to make a player immune to being forced onto a team, give them access to **sh_randomimmune**.
+If you wish to make a player immune to being forced onto a team, give them access to **sh_randomimmune**. Note that when the `afkkick` plugin is also enabled, all shuffling modes will move players that have been AFK for over a minute into the ready room before shuffling the remaining players.
 
 ## Config
 The default config file should look like this:
