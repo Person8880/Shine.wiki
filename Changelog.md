@@ -1,5 +1,5 @@
 ## Workshop addon changelog
-### Revision 225
+### Revision 225 - 02/01/16
 - Fixed a few small script errors around highlighting team swaps in the scoreboard.
 
 ### Revision 224 - 01/01/16 (Happy 3rd Birthday Shine)
