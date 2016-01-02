@@ -1,4 +1,7 @@
 ## Workshop addon changelog
+### Revision 225
+- Fixed a few small script errors around highlighting team swaps in the scoreboard.
+
 ### Revision 224 - 01/01/16 (Happy 3rd Birthday Shine)
 - Added `HighlightTeamSwaps` option to the "voterandom" plugin. When a player joins a new team, their entry on the scoreboard will be translucent and slowly fade in for 10 seconds after the change of team.
 
