@@ -1,4 +1,7 @@
 ## Workshop addon changelog
+### Revision 227 - 03/01/16
+- It is now possible to assign badges to rows by setting a master table of rows, then using simple JSON arrays in group entries. [See here for details.](https://github.com/Person8880/Shine/wiki/Badges#using-a-master-table)
+
 ### Revision 225/226 - 02/01/16
 - Fixed a few small script errors around highlighting team swaps in the scoreboard.
 - (226) Fixed the `KickOnConnect` option in the AFK kick plugin using the wrong units of time for determining how long a player is AFK for.
