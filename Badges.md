@@ -71,7 +71,8 @@ If you want to always have certain badges live on certain rows, you can set a ma
             ...
         },
         "ExampleGroup2": {
-            "Badges": [ "badge1", "badge3" ]
+            "Badges": [ "badge1", "badge3" ],
+            ...
         },
         ...
     },
