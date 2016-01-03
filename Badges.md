@@ -48,3 +48,34 @@ To assign badges to rows, use the following format for the "Badges" table:
 ```
 
 where the number index is the badge row, and each row contains a list of badges in it. You can assign up to 10 rows, with 5 being the middle (default) row.
+
+### Using a master table
+If you want to always have certain badges live on certain rows, you can set a master table of badge rows in `UserConfig.json` as follows:
+
+```json
+{
+    "Badges": {
+        "1": [
+            "badge1", "badge1b"
+        ],
+        "2": [
+            "badge2", "badge2b"
+        ],
+        "3": [
+            "badge3"
+        ]
+    },
+    "Groups": {
+        "ExampleGroup1": {
+            "Badges": [ "badge1", "badge2" ],
+            ...
+        },
+        "ExampleGroup2": {
+            "Badges": [ "badge1", "badge3" ]
+        },
+        ...
+    },
+    ...
+}
+```
+In this example, `ExampleGroup1` will have `badge1` on their first row, and `badge2` on their second, while `ExampleGroup2` will have `badge1` on their first row and `badge3` on their third row.
