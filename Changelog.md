@@ -1,4 +1,8 @@
 ## Workshop addon changelog
+### Revision 228 - 04/01/16
+- Placing a badge in multiple rows in the master badge table now places it in all those rows when in a group's `Badges` array.
+- Changed the highlighting team swapping behaviour to oscillate the scoreboard player entry between translucent and opaque for 10 seconds after a team swap.
+
 ### Revision 227 - 03/01/16
 - It is now possible to assign badges to rows by setting a master table of rows, then using simple JSON arrays in group entries. [See here for details.](https://github.com/Person8880/Shine/wiki/Badges#using-a-master-table)
 
