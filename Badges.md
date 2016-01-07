@@ -31,7 +31,7 @@ You can also assign badges to users individually. It works the same as for group
 },
 ```
 
-### Assigning badges to rows (for the Badges+ mod)
+## Assigning badges to rows (for the Badges+ mod)
 To assign badges to rows, use the following format for the "Badges" table:
 
 ```json
