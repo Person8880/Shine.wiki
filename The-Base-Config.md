@@ -25,6 +25,10 @@ The base config file will be stored in **config://shine/BaseConfig.json** or **c
       "tournamentmode": false
     },
 
+    "APIKeys": {
+      "Steam": ""
+    },
+
     "WebConfigs": {
       "RequestArguments": { "bleh": "stuff" },
       "MaxAttempts": 3,
@@ -73,6 +77,7 @@ For an explanation on what the settings under "WebConfigs" do, see this page:
 Option | Description
 ------ | -----------
 ActiveExtensions | This determines which plugins to load on startup. You may load as many or as few as you want.
+APIKeys | This is a table of external web API keys. Plugins such as the bans plugin may use the Steam API, so require an API key. Other plugins may define their own APIs and require keys to be placed here too.
 EnableLogging | This enables Shine's logging system, which stores log files by date in the LogDir directory.
 DebugLogging | This enables a local log of all errors that plugins have caused while running.
 LogDir | If Shine's logging system is enabled, then log files will be stored here. Make sure you keep the trailing /.
