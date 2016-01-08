@@ -26,18 +26,21 @@ The default config looks something like this:
           "B": 255,
           "Type": "chat"
         }
-     ]
+     ],
+     "RandomiseOrder": false
 }
 ```
 
 The file should be called "Adverts.json" and should be placed in the directory defined as your plugin config directory (default is config://shine/plugins).
 
-- "Interval" determines how much time (in seconds) between messages.
-- "Adverts" is a list of messages. These will be displayed one at a time, in order.
+Option | Description
+------ | -----------
+Adverts | A list of messages. If `RandomiseOrder` is false, they are displayed in the order they are defined. Otherwise, each cycle through the messages will have a randomised order.
+Interval | Determines how much time (in seconds) between messages.
+RandomiseOrder | Sets whether messages should be displayed in a random order, or in sequence.
 
-**The format for adverts has been updated, but you can still use the old format if you wish. You only need to change it if you want to change the colours or type of the messages.**
-
-Each advert should be a table as in the default config. There are two values that "Type" can take, "chat" and "csay". If you are using "csay", then you can add an extra key, "Position", with the value "top" or "bottom" to position the text. For example:
+## Advert Options
+Each advert should be a table as in the default config. There are two values that `Type` can take, `chat` and `csay`. If you are using `csay`, then you can add an extra key, `Position`, with the value `top` or `bottom` to position the text. For example:
 
 ```json
 {
