@@ -36,7 +36,8 @@ The default config file should look like this:
     "IgnoreSpectators": false,
     "BlockAfterTime": 0,
     "ReconnectLogTime": 0,
-    "HighlightTeamSwaps": false
+    "HighlightTeamSwaps": false,
+    "DisplayStandardDeviations": false
 }
 ```
 
@@ -61,6 +62,7 @@ The file should be called “VoteRandom.json” and should be placed in the dire
 |BlockAfterTime|If set to a value greater than 0, it will block votes for shuffling teams after this many minutes into a round.|
 |ReconnectLogTime|If set to a value greater than 0, it will log players who reconnect within this number of seconds after a shuffle vote passes.|
 |HighlightTeamSwaps|If set to true, players that switch teams will have a translucent background on the scoreboard for 10 seconds after the team change. The entry will slowly fade back in over this time.|
+|DisplayStandardDeviations|If set to true and the sorting mode is Hive skill (5), then the standard deviation of Hive skill values for Marines and Aliens will be displayed on the scoreboard.|
 
 ## Commands
 |Command|Chat Command|Arguments|Description|
