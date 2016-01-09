@@ -1,8 +1,8 @@
 ## Workshop addon changelog
 ### Revision 229 - 09/01/16
-- The bans plugin can now check for family sharing status of connecting players, and kick out those that have the game shared to them by a banned account. This requires the setting "CheckFamilySharing" to be true, and a Steam API key to be placed in the base config under "APIKeys" -> "Steam".
-- The adverts plugin can now be set to display messages in a randomised order by setting "RandomiseOrder" to be true. This will randomise the order every time it restarts the message list.
-- The team shuffling plugin can now be set to display the standard deviation of Hive skill values on the scoreboard by setting "DisplayStandardDeviations" to true. This will only display if the shuffling mode is set to Hive skill based (mode 5).
+- The bans plugin can now check for family sharing status of connecting players, and kick out those that have the game shared to them by a banned account. This requires the setting `CheckFamilySharing` to be `true`, and a Steam API key to be placed in the base config under `APIKeys` -> `Steam`.
+- The adverts plugin can now be set to display messages in a randomised order by setting `RandomiseOrder` to be `true`. This will randomise the order every time it restarts the message list.
+- The team shuffling plugin can now be set to display the standard deviation of Hive skill values on the scoreboard by setting `DisplayStandardDeviations` to `true`. This will only display if the shuffling mode is set to Hive skill based (mode 5).
 - The chatbox now updates its opacity as you slide the opacity slider.
 
 ### Revision 228 - 04/01/16
