@@ -80,7 +80,7 @@ Bob's console: I'm in your console, printing stuff.
 local function PrintToSomeone( Client, TargetClient, String )
     Shine:AdminPrint( TargetClient, String )
 end
-local Example = Shine:RegisterCommand( "sh_print", "print", PrintToSomeone )
+local Example = self:BindCommand( "sh_print", "print", PrintToSomeone )
 Example:AddParam{ Type = "client" }
 Example:AddParam{ Type = "string", Optional = true, TakeRestOfLine = true, Default = "Hello there!", MaxLength = 100, Help = "message" }
 Example:Help( "Prints a message to the given player's console." )
@@ -97,7 +97,7 @@ Output: 10
 local function NumberExample( Client, Number )
     Shine:AdminPrint( Client, tostring( math.sqrt( Number ) ) )
 end
-local Example = Shine:RegisterCommand( "sh_number", { "number", "squareroot" }, NumberExample )
+local Example = self:BindCommand( "sh_number", { "number", "squareroot" }, NumberExample )
 Example:AddParam{ Type = "number", Min = 0, Error = "Please specify a number to square root." }
 Example:Help( "Prints the square root of the provided number." )
 ```
@@ -115,7 +115,7 @@ local function NotifyPeople( Client, Targets, String )
     local PlayerName = Player and Player:GetName() or "Console"
     Shine:Notify( Targets, "PM", PlayerName, String )
 end
-local Example = Shine:RegisterCommand( "sh_sayto", "sayto", NotifyPeople )
+local Example = self:BindCommand( "sh_sayto", "sayto", NotifyPeople )
 Example:AddParam{ Type = "clients" }
 Example:AddParam{ Type = "string", TakeRestOfLine = true, MaxLength = kMaxChatLength, Help = "message" }
 Example:Help( "Sends the given message to the given player(s) chat." )
