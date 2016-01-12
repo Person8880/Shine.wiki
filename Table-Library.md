@@ -58,6 +58,29 @@ Output:
 ]]
 ```
 
+## table.Build
+
+    table.Build( Table, ... )
+
+Builds a chain of sub-tables along the given keys.
+
+```lua
+local Table = {}
+table.Build( Table, "FirstChild", "SecondChild", "ThirdChild" )
+PrintTable( Table )
+
+--[[
+Output:
+{
+  FirstChild = {
+    SecondChild = {
+      ThirdChild = {}
+    }
+  }
+}
+]]
+```
+
 ## table.ChooseRandom
 
     table.ChooseRandom( Array )
@@ -156,6 +179,18 @@ Output:
 ]]
 ```
 
+## table.HasValue
+
+    table.HasValue( Table, Value )
+
+Returns true if the given array-like table contains at least one entry for the given value.
+
+## table.InsertUnique
+
+    table.InsertUnique( Table, Value )
+
+Inserts the given value if and only if it does not currently exist in the table.
+
 ## table.MergeSort
 
     table.MergeSort( Table[, Comparator] )
@@ -169,6 +204,18 @@ table.MergeSort( Data, function( A, B )
     return A == B and 0 or ( A < B and -1 or 1 )
 end )
 ```
+
+## table.QuickCopy
+
+    table.QuickCopy( Table )
+
+Returns a copy of the given table, taking only the array part, and copying sub-tables by reference.
+
+## table.QuickShuffle
+
+    table.QuickShuffle( Table )
+
+Performs an inline randomisation of the given table's values, assuming that the array structure has no gaps.
 
 ## table.Reverse
 
@@ -192,9 +239,9 @@ Output:
 
 ## table.ShallowMerge
 
-    table.ShallowMerge( Source, Destination )
+    table.ShallowMerge( Source, Destination[, UseRawGet] )
 
-Copies all values in the `Source` table that are missing from the `Destination` table into the `Destination` table and returns the `Destination` table. Does not recurse, so any table values are just passed by reference.
+Copies all values in the `Source` table that are missing from the `Destination` table into the `Destination` table and returns the `Destination` table. Does not recurse, so any table values are just passed by reference. If `UseRawGet` is true, then keys will be merged across regardless of the existence of any inherited values under matching keys.
 
 ```lua
 PrintTable( table.ShallowMerge( {
