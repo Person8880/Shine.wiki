@@ -1,4 +1,3 @@
-## Overview
 Comparators are an often hit and somewhat repetitive problem for sorting. Shine includes a simple set of comparator objects that can get rid of the most frequent comparator logic.
 
 The available comparator types are:
