@@ -77,12 +77,13 @@ If you want to create plugins for Shine, see these pages.
 * [Creating a plugin](https://github.com/Person8880/Shine/wiki/Developing-a-Shine-plugin)
 * [Creating console commands](https://github.com/Person8880/Shine/wiki/Console-command-system)
 * [Datatables](https://github.com/Person8880/Shine/wiki/Datatables)
+* [Extending the admin menu](https://github.com/Person8880/Shine/wiki/Extending-the-Admin-Menu)
 * [Extending the vote menu](https://github.com/Person8880/Shine/wiki/Extending-the-vote-menu)
 * [Network messages for plugins](https://github.com/Person8880/Shine/wiki/Plugin-network-messages)
-* [Timers for plugins](https://github.com/Person8880/Shine/wiki/Timers-for-plugins)
 * [Shine's GUI system](https://github.com/Person8880/Shine/wiki/Shine%27s-GUI-System)
 * [SGUI layout system](https://github.com/Person8880/Shine/wiki/SGUI-Layout-System)
-* [Extending the admin menu](https://github.com/Person8880/Shine/wiki/Extending-the-Admin-Menu)
+* [Timers for plugins](https://github.com/Person8880/Shine/wiki/Timers-for-plugins)
+* [Translating plugin messages](https://github.com/Person8880/Shine/wiki/Making-a-Plugin-Multi-Language-Friendly)
 
 ### Libraries
 * [Debug](https://github.com/Person8880/Shine/wiki/Debug-Library)
