@@ -81,6 +81,6 @@ end
 Removes a key-value pair from the multimap, returning true if the pair existed and was removed, or false otherwise.
 
 ```lua
-local Removed = Multimap:Remove( "Cake", "I would like more." )
+local Removed = Multimap:RemoveKeyValue( "Cake", "I would like more." )
 --> true
 ```
