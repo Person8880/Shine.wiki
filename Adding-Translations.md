@@ -1,4 +1,3 @@
-# Overview
 Shine uses a set of JSON files in order to build messages. Each plugin has its own folder reserved for its own translations. These files live under `locale/shine/extensions/pluginname`. There is also a single file for the core translations under `locale/shine/core/`. You will need to provide files for all the plugins, and the core strings.
 
 ## Adding a new language
