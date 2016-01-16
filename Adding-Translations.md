@@ -24,6 +24,7 @@ Transformation | Action
 `{Value:Upper}` | Uppercases the value, including many non-ASCII characters.
 `{Value:Lower}` | Lowercases the value, including many non-ASCII characters.
 `{Value:Format:FormatString}` | Performs `string.format( FormatString, Value )`. For example, `{Value:Format:%.2f}` would format the value as a number with 2 decimal places.
+`{Value:Abs}` | Returns the absolute value of the given number.
 `{Value:BoolToPhrase:Text if true|Text if false}` | Takes a boolean, and outputs `Text if true` if the boolean is true, or `Text if false` if it is false.
 `{Value:TeamName:captials singular}` | Takes a team number, and outputs the canonical name associated with it. Adding `capitals` capitalises the first letter, and adding `singular` returns a non-plural version (e.g. `marine team` instead of `marines`). For example, a team number of 1 and `{Value:TeamName:capitals}` outputs `Marines`.
 `{Value:Pluralise:Text if value is 1|Text if value is not 1}` | Takes a number, and returns `Text if value is 1` if the number is 1, or `Text if value is not 1` if it is not 1. Useful for phrases that change based on whether there is one or more of something.
