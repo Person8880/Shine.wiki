@@ -31,7 +31,7 @@ Transformation | Action
 `{Value:Duration:Text if duration is 0}` | Transforms the given value (taken to be a time in seconds) into a pretty string. If `Text if duration is 0` is provided, then this will be output if the value is 0. For example, in `enGB`, `Value = 60` would result in `1 minute`.
 `{Value:NonZero:Text if value is not 0}` | Outputs `Text if value is not 0` if the given value is not 0. Otherwise outputs nothing.
 `{Value:Sign:Text if negative|Text if non-negative}` | Outputs `Text if negative` if the value is less than 0, otherwise outputs `Text if non-negative`.
-`{Value:Translation:source}` | Outputs the translated value associated with the input translation key, and optionally from the given source.
+`{Value:Translation:source}` | Outputs the translated value associated with the input translation key, and optionally from the given source. Source can either be a plugin's name (e.g. `voterandom`), or `Core` to be taken from the core strings.
 
 ## Contributing to the mod
 Once your translations are complete, it would benefit everyone for you to contribute them directly to the mod. To do so, fork the repository, commit your changes to a new branch, then open a pull-request here on GitHub to the `develop` branch. If you're not sure how to do that, [have a look at GitHub's guide here.](https://help.github.com/articles/using-pull-requests/)
