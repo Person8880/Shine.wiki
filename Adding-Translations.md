@@ -35,3 +35,5 @@ Transformation | Action
 
 ## Contributing to the mod
 Once your translations are complete, it would benefit everyone for you to contribute them directly to the mod. To do so, fork the repository, commit your changes to a new branch, then open a pull-request here on GitHub to the `develop` branch. If you're not sure how to do that, [have a look at GitHub's guide here.](https://help.github.com/articles/using-pull-requests/)
+
+Please ensure your translations have correct grammar, spelling and are formatted as close as possible to the original English. The clean and professional look that this gives is an important part of my design of the mod, and I do not want that compromised for non-English users.
