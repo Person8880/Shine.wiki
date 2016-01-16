@@ -1,4 +1,3 @@
-## Overview
 Streams are an easy way to chain functional operations on array-like structures.
 
 Note that the passed in table is modified directly by all operations. Also, all operations (except `AsTable()` and `Concat()`) return the stream object, so you can chain method calls.
