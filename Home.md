@@ -69,6 +69,9 @@ These are all the plugins that are shipped with Shine.
 If you wish to contribute to the mod, feel free to send in pull requests. Please try to follow the style guide.
 * [Style guide](https://github.com/Person8880/Shine/wiki/Pull-Requests)
 
+To add a new language translation, see this page for information:
+* [Adding translations](https://github.com/Person8880/Shine/wiki/Adding-Translations)
+
 ## For developers
 If you want to create plugins for Shine, see these pages.
 * [Creating a plugin](https://github.com/Person8880/Shine/wiki/Developing-a-Shine-plugin)
