@@ -1,7 +1,7 @@
 The multimap object is similar to the map object, with one key difference:
 
 - A map allows a single value per key, and adding a new value will replace the old one.
-- A multimap allows multiple distinct values per key. When you get a key, you get back an array structure containing all of the values that have been mapped to the key.
+- A multimap allows multiple **distinct** values per key. When you get a key, you get back an array structure containing all of the values that have been mapped to the key.
 
 This abstracts away the fairly common need for having lists of values against a key in a table.
 
