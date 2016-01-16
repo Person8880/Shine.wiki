@@ -65,7 +65,7 @@ local Count = Multimap:GetCount()
 --> 2
 ```
 
-### Multimap:Iterate()
+### Multimap:Iterate() and Multimap:IterateBackwards()
 When iterating, the values will be the same as calling `Multimap:Get()`, so a table of all values mapped to the key.
 
 ```lua
