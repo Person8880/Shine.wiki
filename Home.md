@@ -97,4 +97,5 @@ If you want to create plugins for Shine, see these pages.
 ## Objects
 * [Comparator](https://github.com/Person8880/Shine/wiki/Comparators)
 * [Map](https://github.com/Person8880/Shine/wiki/Map)
+* [Multimap](https://github.com/Person8880/Shine/wiki/Multimap)
 * [Stream](https://github.com/Person8880/Shine/wiki/Stream)
