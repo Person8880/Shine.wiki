@@ -1,7 +1,7 @@
 Shine uses a set of JSON files in order to build messages. Each plugin has its own folder reserved for its own translations. These files live under `locale/shine/extensions/pluginname`. There is also a single file for the core translations under `locale/shine/core/`. You will need to provide files for all the plugins, and the core strings.
 
 ## Adding a new language
-To add a new language, first take the existing `enGB.json` file as a starting point. In this file will be all strings that require translation. Rename the file to match the language code you want to translate to. For example, French would be `frFR.json`. If you're not sure what the name should be, look in NS2's installation folder under `ns2/gamestrings`, and match the file name (replacing `.txt` with `.json`).
+To add a new language, first take the existing `enGB.json` file as a starting point. In this file will be all strings that require translation. Copy and rename the file to match the language code you want to translate to. For example, French would be `frFR.json`. If you're not sure what the name should be, look in NS2's installation folder under `ns2/gamestrings`, and match the file name (replacing `.txt` with `.json`).
 
 ## Translation strings
 Now you have your file, you may notice that quite a few strings have placeholder values in them. These look like this: `{PlaceholderName}`. These values will be replaced with data from the plugin. Hopefully the name of the placeholder makes it obvious what it's for. If not, feel free to ask in an issue or in a pull request with your new translation.
