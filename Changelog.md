@@ -1,4 +1,21 @@
 ## Workshop addon changelog
+### Revision 230 - 17/01/16
+#### Bug Fixes/Enhancements
+- The chatbox can now be scaled down or up by up to 25% using a slider in its options menu.
+- Fixed the chatbox taking a moment to scroll all the way down when re-opened after a lot of messages have been added to it since its last opening.
+- Notification messages in a single colour now do not have a slight space behind them in the chatbox.
+- The gag/ungag functionality of the base commands plugin now persists between client reconnects.
+- Plugins now always load in the same order, alphabetically ascending.
+- The messages displayed by the welcome messages plugin for players on Marines/Aliens have been darkened slightly.
+- Fixed checkboxes looking odd at certain resolutions.
+- Added logging for when server rate change commands are used, and when the reserved slot count is changed.
+- Fixed the tournament mode plugin not displaying when a commander made their team no longer ready.
+
+#### New Features
+- The mod is now (almost completely) translatable into languages other than English.
+  - See [this page on the wiki](https://github.com/Person8880/Shine/wiki/Adding-Translations) for an explanation of how to add a new language translation.
+  - Plugin authors that want their plugins to support multiple languages too should [look here for an explanation of how to do so.](https://github.com/Person8880/Shine/wiki/Making-a-Plugin-Multi-Language-Friendly)
+
 ### Revision 229 - 09/01/16
 - The bans plugin can now check for family sharing status of connecting players, and kick out those that have the game shared to them by a banned account. This requires the setting `CheckFamilySharing` to be `true`, and a Steam API key to be placed in the base config under `APIKeys` -> `Steam`.
 - The adverts plugin can now be set to display messages in a randomised order by setting `RandomiseOrder` to be `true`. This will randomise the order every time it restarts the message list.
