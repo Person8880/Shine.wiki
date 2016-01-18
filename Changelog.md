@@ -1,5 +1,11 @@
 ## Workshop addon changelog
-### Revision 230 - 17/01/16
+### Revision 232 - 18/01/16
+- Fixed a script error in the map vote plugin when a vote for the next map failed.
+- Fixed a script error when clicking the gag button in the admin menu.
+- Fixed the "Plugins" and "Maps" tab names not being translatable strings.
+- The tournament mode ready and unready commands no longer require a ! or /.
+
+### Revision 230/231 - 17/01/16
 #### Bug Fixes/Enhancements
 - The chatbox can now be scaled down or up by up to 25% using a slider in its options menu.
 - Fixed the chatbox taking a moment to scroll all the way down when re-opened after a lot of messages have been added to it since its last opening.
@@ -10,6 +16,7 @@
 - Fixed checkboxes looking odd at certain resolutions.
 - Added logging for when server rate change commands are used, and when the reserved slot count is changed.
 - Fixed the tournament mode plugin not displaying when a commander made their team no longer ready.
+- (231) Fixed the shuffle plugin saying it is shuffling for the next "nil" when given a tiny duration value in the config. It now ignores durations <= 5 seconds.
 
 #### New Features
 - The mod is now (almost completely) translatable into languages other than English.
