@@ -94,7 +94,7 @@ If you want to create plugins for Shine, see these pages.
 * [Table](https://github.com/Person8880/Shine/wiki/Table-Library)
 * [Timer](https://github.com/Person8880/Shine/wiki/Timer-Library)
 
-## Objects
+### Objects
 * [Comparator](https://github.com/Person8880/Shine/wiki/Comparators)
 * [Map](https://github.com/Person8880/Shine/wiki/Map)
 * [Multimap](https://github.com/Person8880/Shine/wiki/Multimap)
