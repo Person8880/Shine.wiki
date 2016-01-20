@@ -1,4 +1,7 @@
 ## Workshop addon changelog
+### Revision 233 - 20/01/16
+- Prevented plugins from sending unregistered network messages.
+
 ### Revision 232 - 18/01/16
 - Fixed a script error in the map vote plugin when a vote for the next map failed.
 - Fixed a script error when clicking the gag button in the admin menu.
