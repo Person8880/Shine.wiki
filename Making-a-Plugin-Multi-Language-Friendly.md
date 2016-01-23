@@ -29,6 +29,8 @@ Similar to `Shine:NotifyCommandError()`, this sends either an error message that
 ## Messages with dynamic values
 In a lot of cases, the methods above are not enough to fully cover all the messages you need to send. You may need to add a player's name to a message, or a time value or some other dynamic data. This requires setting up a set of network messages for your translations, which should be done under the `Plugin:SetupDataTable()` event method.
 
+Note that each `Add<SomeMessageType>` method has a complimentary `Send<SomeMessageType>` which should be used to send it. The sender method receives a target client (or table of clients, or nil to send to everyone), the registered translation key, and a table of values to send.
+
 ### Plugin:AddTranslatedMessage
 
     Plugin:AddTranslatedMessage( TranslationKey, Values )
@@ -84,7 +86,13 @@ Plugin:SendTranslatedNotify( nil, "ACTION_PERFORMED", {
 
     Plugin:AddTranslatedError( TranslationKey, Values )
 
-Almost identical to `Plugin:AddTranslatedNotify`, except it will display a standard error notification to the chat instead of a notification.
+Almost identical to `Plugin:AddTranslatedNotify()`, except it will display a standard error notification to the chat instead of a notification.
+
+### Plugin:AddTranslatedCommandError
+
+    Plugin:AddTranslatedCommandError( TranslationKey, Values )
+
+Essentially `Plugin:NotifyTranslatedCommandError()` but allowing data to be added to the message.
 
 ### Plugin:AddTranslatedNotifyColour
 
