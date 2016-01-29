@@ -37,7 +37,13 @@ The default config file should look like this:
     "BlockAfterTime": 0,
     "ReconnectLogTime": 0,
     "HighlightTeamSwaps": false,
-    "DisplayStandardDeviations": false
+    "DisplayStandardDeviations": false,
+    "UseLocalFileStats": false,
+    "StatsRecording": {
+        "MinMinutesOnTeam":5,
+        "RookieStat":"Score",
+        "RookieBoundary":7500
+    }
 }
 ```
 
@@ -63,6 +69,18 @@ The file should be called “VoteRandom.json” and should be placed in the dire
 |ReconnectLogTime|If set to a value greater than 0, it will log players who reconnect within this number of seconds after a shuffle vote passes.|
 |HighlightTeamSwaps|If set to true, players that switch teams will have a translucent background on the scoreboard for 10 seconds after the team change. The entry will slowly fade back in over this time.|
 |DisplayStandardDeviations|If set to true and the sorting mode is Hive skill (5), then the standard deviation of Hive skill values for Marines and Aliens will be displayed on the scoreboard.|
+
+## Local File Stats
+If you are running a server that is not valid for Hive stats submitting, you can enable a local stats storage which will record kills, deaths, score and playtime of players on your server. This allows the KDR and score per minute modes to function without using the Hive stats system at all.
+
+To populate the values, it will start from the values in the Hive system, if available. Otherwise all values start at 0.
+
+Option | Description
+------ | -----------
+UseLocalFileStats | Enables or disables the use of local file-based stats.
+StatsRecording -> MinMinutesOnTeam | Sets the minimum time a player must be on a team to have a win or loss recorded at the end of the round.
+StatsRecording -> RookieStat | Sets which stat should be used to determine a player's rookie status. Available stats are: `Score`, `Kills`, `Deaths`, `Assists`, `PlayTime`, `Wins` and `Losses`.
+StatsRecording -> RookieBoundary | Sets the value at which players are no longer considered a rookie. For example, with the default config, a player with greater or equal to 7500 total recorded score will no longer be considered a rookie.
 
 ## Commands
 |Command|Chat Command|Arguments|Description|
