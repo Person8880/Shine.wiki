@@ -9,6 +9,7 @@
 #### Bug Fixes
 - Players that are not rookies will no longer be moved onto teams in a rookie only server when a team shuffle occurs.
 - Missing translations in a language file will now fallback to the default language.
+- Fixed `sh_groupinfo` throwing a script error when given a group name.
 
 #### API Changes
 - Plugins are now easier to split into separate parts. Modules merge themselves into the plugin, and can listen for events that the plugin calls for them.
