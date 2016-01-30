@@ -1,4 +1,21 @@
 ## Workshop addon changelog
+### Revision 234 - 30/01/16
+#### Enhancements
+- Errors in command arguments are now translatable.
+- The shuffle plugin can now record stats locally and balance by KDR/SPM using the locally recorded stats instead of Hive. The Hive values will be used to initially populate data for any players not seen before. The local values will also influence who is considered a rookie.
+- It is now possible to grant users access to NS2 sv_* commands using the user config. Just add the sv_* commands you want to the commands table in the same way as Shine's commands.
+- Error reporting is now more reliable.
+
+#### Bug Fixes
+- Players that are not rookies will no longer be moved onto teams in a rookie only server when a team shuffle occurs.
+- Missing translations in a language file will now fallback to the default language.
+
+#### API Changes
+- Plugins are now easier to split into separate parts. Modules merge themselves into the plugin, and can listen for events that the plugin calls for them.
+- Refactored object definition, and added the event dispatcher and storage objects.
+- SGUI's directional layout no longer considers invisible elements. Only visible elements (defined as `Element:GetIsVisible() == true`) will be moved/resized.
+- It is now possible to register translated command errors using `Plugin:AddTranslatedCommandError()`. These will show in the chat if the command was ran in the chat, or the console if ran in the console.
+
 ### Revision 233 - 20/01/16
 - Prevented plugins from sending unregistered network messages.
 
