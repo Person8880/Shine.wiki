@@ -2,7 +2,7 @@
 ### Revision 234 - 30/01/16
 #### Enhancements
 - Errors in command arguments are now translatable.
-- The shuffle plugin can now record stats locally and balance by KDR/SPM using the locally recorded stats instead of Hive. The Hive values will be used to initially populate data for any players not seen before. The local values will also influence who is considered a rookie.
+- The shuffle plugin can now record stats locally and balance by KDR/SPM using the locally recorded stats instead of Hive. The Hive values will be used to initially populate data for any players not seen before. The local values will also influence who is considered a rookie. For more information, [see here.](https://github.com/Person8880/Shine/wiki/Vote-Random#local-file-stats)
 - It is now possible to grant users access to NS2 sv_* commands using the user config. Just add the sv_* commands you want to the commands table in the same way as Shine's commands.
 - Error reporting is now more reliable.
 
