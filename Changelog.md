@@ -1,4 +1,9 @@
 ## Workshop addon changelog
+### Revision 235 - 31/01/16
+- Fixed the chatbox layout breaking when opening without a new message.
+- Fixed a script error when attempting to vote for shuffled teams when the map is cycling.
+- Fixed a script error in the local stats functionality of the shuffle plugin when a player disconnected before they had any playtime set.
+
 ### Revision 234 - 30/01/16
 #### Enhancements
 - Errors in command arguments are now translatable.
