@@ -2,7 +2,7 @@
 ### Revision 236 - 02/02/16
 - Added Russian translations (thanks welldotru!)
 - Added `AverageValueTolerance` option to the shuffle plugin. This setting controls how much of a difference between average skill of the teams is enough to stop switching players. If the difference reaches at or below this value, no more switches will be performed.
-- The sh_teamstats command now displays the server configured tolerance values for standard deviation and average.
+- The `sh_teamstats` command now displays the server configured tolerance values for standard deviation and average.
 - Really fixed the chatbox scrolling when opened after more messages have been added.
 
 ### Revision 235 - 31/01/16
