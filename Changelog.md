@@ -1,7 +1,7 @@
 ## Workshop addon changelog
 ### Revision 237 - 05/02/16
 - Fixed server rate validation being incorrect in some cases (thanks Ghoul).
-- Fixed the "AverageValueTolerance" setting not terminating team swapping correctly if the tolerance was hit in the first, team preference respecting pass.
+- Fixed the `AverageValueTolerance` setting not terminating team swapping correctly if the tolerance was hit in the first, team preference respecting pass.
 
 ### Revision 236 - 02/02/16
 - Added Russian translations (thanks welldotru!)
