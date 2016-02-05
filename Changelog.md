@@ -1,4 +1,8 @@
 ## Workshop addon changelog
+### Revision 237 - 05/02/16
+- Fixed server rate validation being incorrect in some cases (thanks Ghoul).
+- Fixed the "AverageValueTolerance" setting not terminating team swapping correctly if the tolerance was hit in the first, team preference respecting pass.
+
 ### Revision 236 - 02/02/16
 - Added Russian translations (thanks welldotru!)
 - Added `AverageValueTolerance` option to the shuffle plugin. This setting controls how much of a difference between average skill of the teams is enough to stop switching players. If the difference reaches at or below this value, no more switches will be performed.
