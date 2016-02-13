@@ -1,4 +1,17 @@
 ## Workshop addon changelog
+### Revision 238 - 13/02/16
+#### Enhancements
+- Team shuffling now produces generally better results than it did before.
+- The team optimisation process is now covered much better by unit tests.
+- It is no longer possible to disable the use of standard deviation when sorting players. This almost always leads to unacceptably bad teams.
+- The output of `sh_teamstats` is improved to display when the last shuffle occurred, and how many players on the server are currently on the same team they were shuffled to last.
+- Bots are no longer counted in the scoreboard standard deviation value.
+
+#### API Changes
+- Deprecated screen text functions have been removed.
+- Passing an invalid string to `SetText()` for screen text when it is set to format the string will now throw an error immediately.
+- A new event, `PreShuffleOptimiseTeams`, is fired right before the shuffle plugin optimises the teams. Use this to remove players from teams to avoid disrupting the team balance.
+
 ### Revision 237 - 05/02/16
 - Fixed server rate validation being incorrect in some cases (thanks Ghoul).
 - Fixed the `AverageValueTolerance` setting not terminating team swapping correctly if the tolerance was hit in the first, team preference respecting pass.
