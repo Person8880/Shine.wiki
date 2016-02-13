@@ -2,7 +2,6 @@
 ### Revision 238 - 13/02/16
 #### Enhancements
 - Team shuffling now produces generally better results than it did before.
-- The team optimisation process is now covered much better by unit tests.
 - It is no longer possible to disable the use of standard deviation when sorting players. This almost always leads to unacceptably bad teams.
 - The output of `sh_teamstats` is improved to display when the last shuffle occurred, and how many players on the server are currently on the same team they were shuffled to last.
 - Bots are no longer counted in the scoreboard standard deviation value.
