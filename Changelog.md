@@ -1,4 +1,9 @@
 ## Workshop addon changelog
+### Revision 239 - 05/03/16
+- Fixed commands with no help message causing a script error.
+- Fixed commanders being swapped in team shuffles.
+- Fixed an NS2 bug around disconnecting bots which sometimes prevented team shuffling from swapping players.
+
 ### Revision 238 - 13/02/16
 #### Enhancements
 - Team shuffling now produces generally better results than it did before.
