@@ -1,7 +1,7 @@
 ## Workshop addon changelog
 ### Revision 239 - 05/03/16
 - Fixed commands with no help message causing a script error.
-- Fixed commanders being swapped in team shuffles.
+- Fixed commanders being swapped in team shuffles when `IgnoreCommanders` is set to `true`.
 - Fixed an NS2 bug around disconnecting bots which sometimes prevented team shuffling from swapping players.
 
 ### Revision 238 - 13/02/16
