@@ -1,7 +1,7 @@
 ## Overview
 The bans plugin provides an alternative to the default banning system. Bans are stored in the JSON file associated with the plugin. By default, this file is located in config://shine/plugins/Bans.json.
 
-If you have a bans file from the **default NS2** bans system or from **DAK**, **Shine will automatically convert it** on first run, just place it as **Bans.json** in the plugin config directory.
+If you have a bans file from the **default NS2** bans system or from **DAK**, **Shine will automatically convert it** on first run, just place it as **Bans.json** in the plugin config directory. It will also keep the vanilla bans file in sync with Shine's in case the mod ever fails to load due to Steam workshop problems, so that your bans are not completely lost.
 
 Web bans files can either be the default **NS2 BannedPlayers.json** format or the **Shine bans plugin config** format (note that bans must be in the "Banned" sub-table for the Shine format, so just copy the bans config file to your website if you use the Shine format).
 
