@@ -1,4 +1,8 @@
 ## Workshop addon changelog
+### Revision 240 - 12/04/16
+- All kicks performed by Shine now display a reason to the kicked player.
+- Improved a workaround to an NS2 team switching bug when shuffling players.
+
 ### Revision 239 - 05/03/16
 - Fixed commands with no help message causing a script error.
 - Fixed commanders being swapped in team shuffles when `IgnoreCommanders` is set to `true`.
