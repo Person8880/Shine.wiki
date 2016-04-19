@@ -1,4 +1,8 @@
 ## Workshop addon changelog
+### Revision 241 - 19/04/16
+- Updated the default move rate in the base commands plugin to be 26 (thanks Ghoul).
+- All connection refusals (i.e. reserved slots and bans) now indicate to the player why the connection was refused.
+
 ### Revision 240 - 12/04/16
 - All kicks performed by Shine now display a reason to the kicked player.
 - Improved a workaround to an NS2 team switching bug when shuffling players.
