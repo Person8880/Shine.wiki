@@ -1,4 +1,10 @@
 ## Workshop addon changelog
+### Revision 242 - 23/04/16
+- Added German translation (thanks ChrisStark and Ghoul!)
+- The ready room plugin now respawns players that attempt to spectate when spectating is disabled, rather than assigning them to a team.
+- Fixed a script error in the user management plugin when listing groups and users where some of the groups/users did not have an immunity value set.
+- Prevented plugins from creating/updating screen text items with bad formatting arguments.
+
 ### Revision 241 - 19/04/16
 - Updated the default move rate in the base commands plugin to be 26 (thanks Ghoul).
 - All connection refusals (i.e. reserved slots and bans) now indicate to the player why the connection was refused.
