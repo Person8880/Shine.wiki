@@ -53,7 +53,7 @@ sh_password | !password | \<password\> | Sets the server password.
 sh_alltalk | !alltalk | \<true/false\> | Enables or disables all talk. Leave the argument blank to toggle it.
 sh_alltalklocal | !alltalklocal | \<true/false\> | Enables or disables local all talk. Leave the argument blank to toggle it.
 sh_alltalkpregame | !alltalkpregame | \<true/false\> | Enables or disables all talk for the pre-game. Leave the argument blank to toggle it.
-sh_kick | !kick | \<player\> | Kicks the given player from the server.
+sh_kick | !kick | \<player\> (reason) | Kicks the given player from the server.
 sh_status | N/A | N/A | Prints a list of all connected players and their information.
 sh_who | N/A | \<optional player\> | Prints ranking information of all connected players, or the given player.
 sh_changelevel | !map | \<mapname\> | Changes the map to the given map name.
@@ -76,7 +76,7 @@ sh_forceroundstart | !forceroundstart | N/A | Forces the round to start.
 sh_friendlyfire | !ff or !friendlyfire | \<scale\> | Sets and saves the friendly fire scale. Set to 0 to disable.
 sh_customvote | !customvote | \<question\> | Starts a vote using the NS2 vote system with the given question.
 
-## Server rate commands (for build 267)
+## Server rate commands
 These commands affect the performance and bandwidth usage of your server. Consider carefully what you set them to. If you don't know what they are, then leave them as default.
 
 There are some inter-dependent rates. The commands will automatically warn you if you tried to set them out of the allowed range.
