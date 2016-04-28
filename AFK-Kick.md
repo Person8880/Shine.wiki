@@ -16,7 +16,8 @@ The default config file should look something like this:
     "Delay": 1,
     "OnlyCheckOnStarted": false,
     "IgnoreSpectators": false,
-    "KickOnConnect": false
+    "KickOnConnect": false,
+    "KickTimeIsAFKThreshold": 0.25
 }
 ```
 
@@ -37,6 +38,7 @@ Delay | Controls how long (in minutes) after a player joins the plugin should wa
 OnlyCheckOnStarted | Controls whether to check only when a game is in progress, or all the time.
 IgnoreSpectators | Sets whether to exclude spectators from AFK checks.
 KickOnConnect | When true, players who are AFK past the kick time will not be kicked until the server is full and a new player tries to join.
+KickTimeIsAFKThreshold | When a player has been AFK for `KickTime * KickTimeIsAFKThreshold`, they will be marked as AFK on the scoreboard.
 
 ## Immunity
 If you wish to provide immunity to certain players, then give them access to the **sh_afk** command. This is not a console command, but if a user has permission to it they are immune to being warned and kicked.
