@@ -1,4 +1,10 @@
 ## Workshop addon changelog
+### Revision 243 - 28/04/16
+- Fixed locale detection not always using the in-game setting.
+- Added Czech translation (thanks kparal!)
+- Added the `KickTimeIsAFKThreshold` option to the AFK kick plugin to control the fraction of the kick time that a player must be AFK for to be considered AFK on the scoreboard (thanks lancehilliard!).
+- Added an event to the AFK plugin whenever a player's AFK scoreboard state changes (thanks lancehilliard!).
+
 ### Revision 242 - 23/04/16
 - Added German translation (thanks ChrisStark and Ghoul!)
 - The ready room plugin now respawns players that attempt to spectate when spectating is disabled, rather than assigning them to a team.
