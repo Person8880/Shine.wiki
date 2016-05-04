@@ -1,4 +1,11 @@
 ## Workshop addon changelog
+### Revision 244 - 29/04/16
+- Added Finnish translation (thanks MisterOizo!)
+- Added French translation (thanks Pelargir!)
+- Updated German translation with some typo/grammar fixes (thanks Ghoul!)
+- Fixed pregame countdown text not always displaying, and looking odd when fading out if the countdown is cancelled.
+- Fixed the padding on the chatbox border looking uneven at lower resolutions.
+
 ### Revision 243 - 28/04/16
 - Fixed locale detection not always using the in-game setting.
 - Added Czech translation (thanks kparal!)
