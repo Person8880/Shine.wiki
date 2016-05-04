@@ -1,5 +1,5 @@
 ## Workshop addon changelog
-### Revision 244 - 29/04/16
+### Revision 244 - 04/05/16
 - Added Finnish translation (thanks MisterOizo!)
 - Added French translation (thanks Pelargir!)
 - Updated German translation with some typo/grammar fixes (thanks Ghoul!)
