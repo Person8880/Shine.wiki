@@ -3,8 +3,30 @@ Shine uses a set of JSON files in order to build messages. Each plugin has its o
 ## Adding a new language
 To add a new language, first take the existing `enGB.json` file as a starting point. In this file will be all strings that require translation. Copy and rename the file to match the language code you want to translate to. For example, French would be `frFR.json`. If you're not sure what the name should be, look in NS2's installation folder under `ns2/gamestrings`, and match the file name (replacing `.txt` with `.json`).
 
+## Plural Rules
+By default, languages are considered to have the same plural forms as English. That is:
+
+- A value of 1 is considered singular.
+- A value of 0 or more than 1 is considered plural.
+
+If your language has more plural forms, or different rules, you can define this. Create a `def-LANGCODE.json` file under `locale/shine`, where `LANGCODE` should be the language code. For example, there is currently a definition file for Czech under `def-csCS.json`.
+
+Now, add an entry named `"GetPluralForm"`. The value should be a Lua expression that returns a single number. This number will tell the `Pluralise` transformer (see below) which variation it needs to use. Taking the Czech rule as an example:
+
+```lua
+( n == 1 and 1 ) or ( ( n >= 2 and n <= 4 ) and 2 ) or 3
+```
+
+Here `n` refers the the number that is being used to create a plural form. In the case of Czech, a value of 1 uses the first provided form (`n == 1 and 1`), a value between 2 and 4 inclusive uses the second form (`n >= 2 and n <= 4 and 2`), and otherwise the third form is used (`or 3`).
+
+This means that in `csCS.json` files, the `Pluralise` transformer can have 3 variations, which will be picked based on the rule above. For example:
+```
+{Parameter:Pluralise:single|between 2 and 4|more than 4 or 0}
+```
+If `Parameter` is 1, the rule gives us that the plural form is 1, and thus the text becomes `single`. If `Parameter` is between 2 and 4 inclusive, the rule gives us that the plural form is 2 and thus the text becomes `between 2 and 4`. Finally, if `Parameter` is 0 or more than 4, then the rule gives us that the plural form is 3 and thus the text becomes `more than 4 or 0`.
+
 ## Translation strings
-Now you have your file, you may notice that quite a few strings have placeholder values in them. These look like this: `{PlaceholderName}`. These values will be replaced with data from the plugin. Hopefully the name of the placeholder makes it obvious what it's for. If not, feel free to ask in an issue or in a pull request with your new translation.
+You may notice that quite a few strings have placeholder values in them. These look like this: `{PlaceholderName}`. These values will be replaced with data from the plugin. Hopefully the name of the placeholder makes it obvious what it's for. If not, feel free to ask in an issue or in a pull request with your new translation.
 
 ### Transformations
 You may also notice some placeholders have more than just a name. These are transformations. 
@@ -27,7 +49,7 @@ Transformation | Action
 `{Value:Abs}` | Returns the absolute value of the given number.
 `{Value:BoolToPhrase:Text if true|Text if false}` | Takes a boolean, and outputs `Text if true` if the boolean is true, or `Text if false` if it is false.
 `{Value:TeamName:captials singular}` | Takes a team number, and outputs the canonical name associated with it. Adding `capitals` capitalises the first letter, and adding `singular` returns a non-plural version (e.g. `marine team` instead of `marines`). For example, a team number of 1 and `{Value:TeamName:capitals}` outputs `Marines`.
-`{Value:Pluralise:Text if value is 1|Text if value is not 1}` | Takes a number, and returns `Text if value is 1` if the number is 1, or `Text if value is not 1` if it is not 1. Useful for phrases that change based on whether there is one or more of something.
+`{Value:Pluralise:Text if value is 1|Text if value is not 1}` | See the above section on plural rules.
 `{Value:Duration:Text if duration is 0}` | Transforms the given value (taken to be a time in seconds) into a pretty string. If `Text if duration is 0` is provided, then this will be output if the value is 0. For example, in `enGB`, `Value = 60` would result in `1 minute`.
 `{Value:NonZero:Text if value is not 0}` | Outputs `Text if value is not 0` if the given value is not 0. Otherwise outputs nothing.
 `{Value:Sign:Text if negative|Text if non-negative}` | Outputs `Text if negative` if the value is less than 0, otherwise outputs `Text if non-negative`.
