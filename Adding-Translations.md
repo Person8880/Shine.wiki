@@ -55,6 +55,19 @@ Transformation | Action
 `{Value:Sign:Text if negative|Text if non-negative}` | Outputs `Text if negative` if the value is less than 0, otherwise outputs `Text if non-negative`.
 `{Value:Translation:source}` | Outputs the translated value associated with the input translation key, and optionally from the given source. Source can either be a plugin's name (e.g. `voterandom`), or `Core` to be taken from the core strings.
 
+## Testing your translations
+Once you've made the required json files, the next step is to test them. You'll want to clone the code from GitHub, either using your preferred Git client if you're familiar with Git, or otherwise, you can download a zip of the mod too. Place your translation files in this copy of the mod.
+
+Once you've got the mod downloaded somewhere and your translation files are added to it, make a shortcut to `NS2.exe` in the `Steam/steamapps/common/Natural Selection 2` folder with the parameter:
+
+```
+-game "path/to/where/you/downloaded/Shine"
+```
+
+Now run the game from this shortcut (make sure Steam is running). If your in-game language option is not already set, change it to your language. Then, load a map through the console (`map ns2_derelict` for example). You can then run through various actions to see how things look, such as opening the vote menu, admin menu, triggering votes etc.
+
+If you want to check how many translation keys you are missing, run the `sh_missingtranslations <langcode>` command, passing in your language code.
+
 ## Contributing to the mod
 Once your translations are complete, it would benefit everyone for you to contribute them directly to the mod. To do so, fork the repository, commit your changes to a new branch, then open a pull-request here on GitHub to the `develop` branch. If you're not sure how to do that, [have a look at GitHub's guide here.](https://help.github.com/articles/using-pull-requests/)
 
