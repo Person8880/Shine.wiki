@@ -1,4 +1,12 @@
 ## Workshop addon changelog
+### Revision 245 - 08/05/16
+- Languages can now define their plural forms, and the `Pluralise` transformer can support any number of plural forms based on the language's definition.
+- Messages that were using substitution of other messages/team names have now been expanded to one message per variation.
+- Added two utility commands for translation editing:
+  - `sh_missingtranslations <langcode>` outputs all missing translation keys for the given language compared to `enGB`.
+  - `sh_testpluralform <langcode> <number>` outputs the selected plural form for the given language code when given the provided number.
+- Czech translations have been improved based on these changes (thanks to kparal for all the feedback and updating the translations).
+
 ### Revision 244 - 04/05/16
 - Added Finnish translation (thanks MisterOizo!)
 - Added French translation (thanks Pelargir!)
