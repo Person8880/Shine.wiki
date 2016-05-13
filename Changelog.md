@@ -5,7 +5,7 @@
 - Fixed some issues in the AFK plugin that made it less friendly to inheritance than intended.
 - Fixed surrender votes not triggering the concede sequence (thanks Ghoul!). There is now also an option called `SkipSequence`, which when set to true will disable the concede sequence.
 - Fixed the chatbox not properly word wrapping messages that go beyond 2 lines, or that are added while it is closed.
-- (247) Fixed warnings not working as intended after previous update's changes.
+- (247) Fixed AFK warnings not working as intended after previous update's changes.
 
 ### Revision 245 - 08/05/16
 - Languages can now define their plural forms, and the `Pluralise` transformer can support any number of plural forms based on the language's definition.
