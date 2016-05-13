@@ -6,9 +6,9 @@ Indentation should be with **tabs, not spaces**. Line endings are in the **Windo
 Also, please use spaces after opening brackets, after commas, before closing brackets etc.
 
 ```lua
---Avoid this
+-- Avoid this
 local Value=math.min(10,15)
---Do this instead
+-- Do this instead
 local Value = math.min( 10, 15 )
 ```
 
