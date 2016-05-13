@@ -3,7 +3,7 @@
 - Added `NotifyOnWarn` option to the AFK kick plugin. Sets whether players should have their taskbar icon for NS2 flashed, and a sound played when they are warned for being AFK.
 - Added `MovementDelaySeconds` option to the AFK kick plugin. Sets the number of seconds to wait after warning a player before performing a move action.
 - Fixed some issues in the AFK plugin that made it less friendly to inheritance than intended.
-- Fixed surrender votes not triggering the concede sequence (thanks Ghoul!).
+- Fixed surrender votes not triggering the concede sequence (thanks Ghoul!). There is now also an option called `SkipSequence`, which when set to true will disable the concede sequence.
 - Fixed the chatbox not properly word wrapping messages that go beyond 2 lines, or that are added while it is closed.
 
 ### Revision 245 - 08/05/16
