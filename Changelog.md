@@ -1,4 +1,12 @@
 ## Workshop addon changelog
+### Revision 248 - 20/05/16
+- MOTD text colour can now be changed with the `MessageColour` option.
+- The AFK prefix on players can be disabled with the `MarkPlayersAFK` option.
+- Shuffle vote notifications can now be set to not show when players vote in the chat with the `NotifyOnVote` option. A counter will also now be displayed on the vote menu button showing how many people have voted for a shuffle, and how many votes are required.
+- Fixed spectator entries in the scoreboard constantly flashing when `HighlightTeamSwaps` is enabled.
+- Added the `sh_stopvote` command to the base commands plugin. This will immediately stop any running vanilla vote.
+- Fixed a script error when a plugin defines conflicts on the client. Conflict resolution on the client will now be correctly ignored, as conflict resolution is for the server only.
+
 ### Revision 246/247 - 13/05/16
 - Added `NotifyOnWarn` option to the AFK kick plugin. Sets whether players should have their taskbar icon for NS2 flashed, and a sound played when they are warned for being AFK.
 - Added `MovementDelaySeconds` option to the AFK kick plugin. Sets the number of seconds to wait after warning a player before performing a move action.
