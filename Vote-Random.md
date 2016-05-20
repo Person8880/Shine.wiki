@@ -26,6 +26,7 @@ The default config file should look like this:
     "Duration": 15,
     "MinPlayers": 10,
     "PercentNeeded": 0.75,
+    "NotifyOnVote": true,
     "InstantForce": true,
     "BlockTeams": true,
     "BalanceMode": 1,
@@ -57,6 +58,7 @@ The file should be called “VoteRandom.json” and should be placed in the dire
 |Duration|If `RandomOnNextRound` is false, then a vote to shuffle teams will force new players joining onto random (or Hive skill based) teams for this many minutes after a successful vote. If `BlockTeams` is true, then it will also block team changes for this many minutes after a vote.|
 |MinPlayers|Minimum number of players needed on the server for the vote to be enabled.|
 |PercentNeeded|Percentage of players needing to vote for it to pass.|
+|NotifyOnVote|Sets whether all players should be notified through the chat when a player votes to shuffle the teams.|
 |InstantForce|For time based forcing, this will instantly shuffle the teams when a vote to shuffle teams passes.|
 |BlockTeams|Sets whether to block team changing when shuffled teams are enabled (either for an entire round, or for the duration set).|
 |BalanceMode|Sets the method the plugin should use to balance the teams. See the explanation above for each mode.|
