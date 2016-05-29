@@ -1,4 +1,10 @@
 ## Workshop addon changelog
+### Revision 249 - 29/05/16
+- `sh_listplugins` can now be used by anyone.
+- Czech translation improvements (thanks kparal).
+- Fixed the admin menu having some text going outside the window.
+- Changed some commands in the base commands plugin to no longer log/broadcast messages that should only be seen by the player running the command.
+
 ### Revision 248 - 20/05/16
 - MOTD text colour can now be changed with the `MessageColour` option.
 - The AFK prefix on players can be disabled with the `MarkPlayersAFK` option.
