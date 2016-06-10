@@ -1,4 +1,8 @@
 ## Workshop addon changelog
+### Revision 250 - 10/06/16
+- Updated to account for the new warm-up game state (thanks Ghoul).
+- Fixed a rare script error in chat message handling.
+
 ### Revision 249 - 29/05/16
 - `sh_listplugins` can now be used by anyone.
 - Czech translation improvements (thanks kparal).
