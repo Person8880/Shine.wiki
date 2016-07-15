@@ -7,6 +7,8 @@ The pregame plugin provides a way to customise the pregame time. It offers three
 
 3. In this mode, once either both teams get a commander, or the `"PreGameTime"` duration has expired and one team has a commander, the game starts. Note that unlike option 2, this mode starts the `"PreGameTime"` timer **immediately from the start of the map/end of the last round.**
 
+4. In this mode, the game is only allowed to start when the number of human players equals or exceeds `MinPlayers` and there are two commanders.
+
 **This plugin only works in Natural Selection 2. It will not load in NS2: Combat.**
 
 
@@ -18,7 +20,8 @@ The default config looks something like this:
     "ShowCountdown": true,
     "PreGameTime": 45,
     "CountdownTime": 15,
-    "RequireComs": 1,
+    "Mode": 2,
+    "MinPlayers": 0,
     "AbortIfNoCom": false,
     "AllowAttackPreGame": true,
     "StartDelay": 0
@@ -29,7 +32,8 @@ The file should be called "PreGame.json" and should be placed in the directory d
 
 |Option|Description|
 |------|-----------|
-|RequireComs|Defines the mode of operation. Set it to 0 to get the first mode described above. 1 is the second mode, 2 is the third mode.|
+|Mode|Defines the mode of operation. Value equals the mode numbers above.|
+|MinPlayers|For mode 4, this determines how many human players must be present before the game is allowed to start.|
 |ShowCountdown|Determines whether to display a countdown on player's screens for when the round will start.|
 |PreGameTime|See the above descriptions of the modes.|
 |CountdownTime|Time to wait when both teams have a commander before starting the game.|
