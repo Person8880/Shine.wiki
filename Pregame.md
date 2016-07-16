@@ -1,5 +1,5 @@
 ## Overview
-The pregame plugin provides a way to customise the pregame time. It offers three modes:
+The pregame plugin provides a way to customise the pregame time. It offers four modes:
 
 1. The old mode where you set a fixed pregame length using the `"PreGameTime"` option. Once that time is up, the game starts. This does not require any commanders to start the game.
 
