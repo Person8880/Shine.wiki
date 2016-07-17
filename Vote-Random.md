@@ -29,6 +29,7 @@ The default config file should look like this:
     "NotifyOnVote": true,
     "InstantForce": true,
     "BlockTeams": true,
+    "ApplyToBots": false,
     "BalanceMode": 1,
     "FallbackMode": 4,
     "StandardDeviationTolerance": 40,
@@ -61,6 +62,7 @@ The file should be called “VoteRandom.json” and should be placed in the dire
 |NotifyOnVote|Sets whether all players should be notified through the chat when a player votes to shuffle the teams.|
 |InstantForce|For time based forcing, this will instantly shuffle the teams when a vote to shuffle teams passes.|
 |BlockTeams|Sets whether to block team changing when shuffled teams are enabled (either for an entire round, or for the duration set).|
+|ApplyToBots|Sets whether to consider bots when shuffling teams. When disabled, all bots will be removed from the server on a successful shuffle.|
 |BalanceMode|Sets the method the plugin should use to balance the teams. See the explanation above for each mode.|
 |FallbackMode|If you are using Hive skill rank sorting, this method will be used to sort those with a 0 skill rank.|
 |StandardDeviationTolerance|This value controls how much of an increase in the difference between the standard deviation of the teams is allowed when the difference in averages can be lowered but the difference between standard deviations cannot.|
