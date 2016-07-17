@@ -1,4 +1,11 @@
 ## Workshop addon changelog
+### Revision 251 - 17/07/16
+- Fixed bots being counted towards votes in the vote surrender plugin.
+- Defaulted showing connection messages for bots to disabled. Controlled by the `ShowForBots` setting.
+- Added a 4th mode to the pregame plugin, which waits for a minimum team player count before allowing the game to start with 2 commanders.
+- Renamed the mode option in the pregame plugin from `RequireComs` to `Mode`, and made the scale from 1 - 4 for each mode described on the wiki page. This will be automatically changed for you.
+- Prevented the warmup bots from interfering with team shuffling. Use the new `ApplyToBots` setting to allow them to be shuffled (defaults to false, which removes them on a shuffle).
+
 ### Revision 250 - 10/06/16
 - Updated to account for the new warm-up game state (thanks Ghoul).
 - Fixed a rare script error in chat message handling.
