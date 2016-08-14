@@ -1,4 +1,7 @@
 ## Workshop addon changelog
+### Revision 252 - 14/08/16
+- Added the `MaxNominationsPerPlayer` option to the map vote plugin. This determines the maximum number of maps an individual player is allowed to nominate per vote.
+
 ### Revision 251 - 17/07/16
 - Fixed bots being counted towards votes in the vote surrender plugin.
 - Defaulted showing connection messages for bots to disabled. Controlled by the `ShowForBots` setting.
