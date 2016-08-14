@@ -45,6 +45,8 @@ The default config looks something like this:
     "PercentToStart": 0.6,
     "PercentToFinish": 0.8,
 
+    "MaxNominationsPerPlayer": 3,
+
     "MaxRevotes": 1,
     "ChooseRandomOnTie": true,
     "TieFails": false,
@@ -101,6 +103,7 @@ PercentToFinish|RTV votes will end early if this percentage of players have vote
 MaxOptions|Maximum number of maps to provide as voting options per vote.
 VoteLength|Time in minutes a map vote should last before determining the winner.
 ShowVoteChoices|Determines whether to broadcast when a player makes a choice in the vote.
+MaxNominationsPerPlayer|Determines the maximum amount of maps an individual player is allowed to nominate per vote.
 
 ### Vote result options
 Option | Description
