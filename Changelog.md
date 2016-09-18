@@ -1,6 +1,6 @@
 ## Workshop addon changelog
 ### Revision 253 - 19/09/16
-- No longer move commanders to the ready room if they are AFK and `IgnoreCommanders` is true.
+- The shuffle plugin no longer moves commanders to the ready room if they are AFK and `IgnoreCommanders` is true.
 - Fixed standard deviation not being correct on the scoreboard due to a logic flaw.
 
 ### Revision 252 - 14/08/16
