@@ -1,4 +1,8 @@
 ## Workshop addon changelog
+### Revision 253 - 19/09/16
+- No longer move commanders to the ready room if they are AFK and `IgnoreCommanders` is true.
+- Fixed standard deviation not being correct on the scoreboard due to a logic flaw.
+
 ### Revision 252 - 14/08/16
 - Added the `MaxNominationsPerPlayer` option to the map vote plugin. This determines the maximum number of maps an individual player is allowed to nominate per vote.
 
