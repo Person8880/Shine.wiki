@@ -1,4 +1,11 @@
 ## Workshop addon changelog
+### Revision 254 - 18/10/16
+- Fixed players being blocked from entering spectate when team enforcing is enabled after a shuffle vote.
+- Fixed a script error in the shuffle plugin when `AlwaysEnabled` mode is true.
+- Fixed a script error in the base commands plugin when toggling local all-talk.
+- Web components can now run JavaScript and watch for JavaScript alerts.
+- Changed `table.Empty` to just be an alias to LuaJIT 2.1's `table.clear`.
+
 ### Revision 253 - 19/09/16
 - The shuffle plugin no longer moves commanders to the ready room if they are AFK and `IgnoreCommanders` is true.
 - Fixed standard deviation not being correct on the scoreboard due to a logic flaw.
