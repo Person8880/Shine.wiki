@@ -20,7 +20,8 @@ The default config file should look something like this:
     "IgnoreSpectators": false,
     "KickOnConnect": false,
     "KickTimeIsAFKThreshold": 0.25,
-    "MarkPlayersAFK": true
+    "MarkPlayersAFK": true,
+    "LenientModeForSpectators": false
 }
 ```
 
@@ -45,6 +46,7 @@ IgnoreSpectators | Sets whether to exclude spectators from AFK checks.
 KickOnConnect | When true, players who are AFK past the kick time will not be kicked until the server is full and a new player tries to join.
 KickTimeIsAFKThreshold | When a player has been AFK for `KickTime * KickTimeIsAFKThreshold`, they will be marked as AFK on the scoreboard.
 MarkPlayersAFK | Sets whether to mark players as AFK on the scoreboard or not.
+LenientModeForSpectators | If true, then any activity from a spectator will completely reset their AFK time, rather than just reducing it by a multiple of the active time.
 
 ## Immunity
 If you wish to provide immunity to certain players, then give them access to the **sh_afk** command. This is not a console command, but if a user has permission to it they are immune to being warned and kicked.
