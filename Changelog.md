@@ -1,10 +1,14 @@
 ## Workshop addon changelog
+### Revision 256 - 20/11/16
+- Fixed script error caused by changes to badges functionality in the game.
+- Fixed script error in vote shuffle's local stats when the game ends in a draw.
+
 ### Revision 255 - 02/11/16
-* Fixed a script error in the vote shuffle plugin when using local stats recording.
-* Fixed the escape button not closing command menus in the admin menu.
-* Added a text entry for a custom kick reason to the kick command's menu.
-* Made move detection more forgiving for spectators, and added the `LenientModeForSpectators` option to make AFK time reset to 0 when spectators move.
-* Vote shuffle and vote surrender are now disabled automatically for the new infected gamemode.
+- Fixed a script error in the vote shuffle plugin when using local stats recording.
+- Fixed the escape button not closing command menus in the admin menu.
+- Added a text entry for a custom kick reason to the kick command's menu.
+- Made move detection more forgiving for spectators, and added the `LenientModeForSpectators` option to make AFK time reset to 0 when spectators move.
+- Vote shuffle and vote surrender are now disabled automatically for the new infected gamemode.
 
 ### Revision 254 - 18/10/16
 - Fixed players being blocked from entering spectate when team enforcing is enabled after a shuffle vote.
