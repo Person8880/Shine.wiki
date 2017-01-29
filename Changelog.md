@@ -1,4 +1,8 @@
 ## Workshop addon changelog
+### Revision 257 - 29/01/16
+- Players in the Steam overlay are now always considered AFK.
+- Fixed not kicking bots correctly when shuffling players.
+
 ### Revision 256 - 20/11/16
 - Fixed script error caused by changes to badges functionality in the game.
 - Fixed script error in vote shuffle's local stats when the game ends in a draw.
