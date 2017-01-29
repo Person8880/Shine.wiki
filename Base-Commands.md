@@ -14,10 +14,10 @@ The default config will look something like this:
     "EjectVotesNeeded": 0.5,
     "DisableLuaRun": false,
     "Interp": 100,
-    "MoveRate": 30,
+    "MoveRate": 26,
     "TickRate": 30,
     "SendRate": 20,
-    "BWLimit": 25,
+    "BWLimit": 50,
     "FriendlyFire": false,
     "FriendlyFireScale": 1,
     "FriendlyFirePreGame": true
