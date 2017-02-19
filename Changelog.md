@@ -9,7 +9,7 @@
 - Default `VoteLength` value is now 1 minute.
 
 #### API
-- Plugins can now migrate older config versions forward to a newer format, making it far easier to make config changes.
+- Plugins can now [migrate older config versions](https://github.com/Person8880/Shine/pull/583) forward to a newer format, making it far easier to make config changes.
 
 ### Revision 257 - 29/01/17
 - Players in the Steam overlay are now always considered AFK.
