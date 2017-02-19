@@ -1,5 +1,17 @@
 ## Workshop addon changelog
-### Revision 257 - 29/01/16
+### Revision 258 - 19/02/17
+#### Map vote
+- Configuration format for `ExcludeLastMaps` is now an object with `Min` and `Max` fields.
+  - `Min` determines the absolute minimum previous maps that must be removed from the choices.
+  - `Max` is an optional upper limit on the number to remove.
+  - Without an upper limit, the maximum will be the number of maps that can be removed that still allows for `MaxOptions` number of choices available.
+  - The old value for this has been migrated to emulate the old behaviour by setting `Min = Max = Old value`.
+- Default `VoteLength` value is now 1 minute.
+
+#### API
+- Plugins can now migrate older config versions forward to a newer format, making it far easier to make config changes.
+
+### Revision 257 - 29/01/17
 - Players in the Steam overlay are now always considered AFK.
 - Fixed not kicking bots correctly when shuffling players.
 
