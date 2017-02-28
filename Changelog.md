@@ -1,4 +1,7 @@
 ## Workshop addon changelog
+### Revision 259 - 28/02/17
+- Fixed nominations not working correctly when excluding previous maps after the last update.
+
 ### Revision 258 - 19/02/17
 #### Map vote
 - Configuration format for `ExcludeLastMaps` is now an object with `Min` and `Max` fields.
