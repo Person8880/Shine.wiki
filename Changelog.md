@@ -1,7 +1,9 @@
 ## Workshop addon changelog
-### Revision 260 - 05/03/17
+### Revision 260/261 - 05/03/17
 - Fixed nominations not always being added to the final vote list.
 - AFK players can now be excluded from all votes, both Shine's and the vanilla votes.
+- Fixed maps not respecting min/max/percent values.
+- Changed the AFK warning when `KickOnConnect` is enabled to indicate that the player may be kicked when a new player joins.
 
 ### Revision 259 - 28/02/17
 - Fixed nominations not working correctly when excluding previous maps after the last update.
