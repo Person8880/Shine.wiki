@@ -72,7 +72,12 @@ The default config looks something like this:
     "CycleOnEmpty": false,
     "EmptyPlayerCount": 0,
 
-    "RoundLimit": 0
+    "RoundLimit": 0,
+
+    "VoteSettings": {
+      "AFKTimeInSeconds": 60,
+      "ConsiderAFKPlayersInVotes": true
+    }
 }
 ```
 
@@ -104,6 +109,7 @@ MaxOptions|Maximum number of maps to provide as voting options per vote.
 VoteLength|Time in minutes a map vote should last before determining the winner.
 ShowVoteChoices|Determines whether to broadcast when a player makes a choice in the vote.
 MaxNominationsPerPlayer|Determines the maximum amount of maps an individual player is allowed to nominate per vote.
+VoteSettings|Allows for controlling whether AFK players are considered in map votes. Set `ConsiderAFKPlayersInVotes` to `false` to prevent AFK players from counting towards the total votes. `AFKTimeInSeconds` controls how long a player should be AFK before they are no longer counted.
 
 ### Vote result options
 Option | Description
