@@ -20,7 +20,13 @@ The default config will look something like this:
     "BWLimit": 50,
     "FriendlyFire": false,
     "FriendlyFireScale": 1,
-    "FriendlyFirePreGame": true
+    "FriendlyFirePreGame": true,
+    "VoteSettings": {
+        "VoteKickPlayer": {
+            "AFKTimeInSeconds": 60,
+            "ConsiderAFKPlayersInVotes": true
+        }
+    }
 }
 ```
 
@@ -37,6 +43,7 @@ DisableLuaRun | If set to true, the "sh_luarun" command will not be created.
 FriendlyFire | Sets whether friendly fire should be enabled.
 FriendlyFireScale | Sets a scale multiplier on friendly fire damage.
 FriendlyFirePreGame | Sets whether to allow friendly fire before a round has started.
+VoteSettings | Allows for controlling whether AFK players are considered in vanilla votes. Each entry's key should be the name of a vanilla vote. Set `ConsiderAFKPlayersInVotes` to `false` to prevent AFK players from counting towards the total votes. `AFKTimeInSeconds` controls how long a player should be AFK before they are no longer counted.
 
 ## Commands
 
