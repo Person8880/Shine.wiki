@@ -13,7 +13,11 @@ The default config file should look something like this:
     "PercentNeeded": 0.75,
     "VoteTimeout": 120,
     "AllowVoteWithMultipleBases": true,
-    "SkipSequence": false
+    "SkipSequence": false,
+    "VoteSettings": {
+      "AFKTimeInSeconds": 60,
+      "ConsiderAFKPlayersInVotes": true
+    }
 }
 ```
 
@@ -27,6 +31,7 @@ The file should be called “VoteSurrender.json” and should be placed in the d
 |VoteTimeout|After this many seconds with no votes, the vote count is reset to 0 if it never passed.|
 |AllowVoteWithMultipleBases|If false, then a surrender vote can only be cast if the team has only 1 tech point.|
 |SkipSequence|Sets whether to skip the concede sequence when a vote passes.|
+|VoteSettings|Allows for controlling whether AFK players are considered in votes. Set `ConsiderAFKPlayersInVotes` to `false` to prevent AFK players from counting towards the total votes. `AFKTimeInSeconds` controls how long a player should be AFK before they are no longer counted.|
 
 ## Commands
 |Command|Chat Command|Arguments|Description|
