@@ -47,6 +47,10 @@ The default config file should look like this:
         "MinMinutesOnTeam":5,
         "RookieStat":"Score",
         "RookieBoundary":7500
+    },
+    "VoteSettings": {
+      "AFKTimeInSeconds": 60,
+      "ConsiderAFKPlayersInVotes": true
     }
 }
 ```
@@ -75,6 +79,7 @@ The file should be called “VoteRandom.json” and should be placed in the dire
 |ReconnectLogTime|If set to a value greater than 0, it will log players who reconnect within this number of seconds after a shuffle vote passes.|
 |HighlightTeamSwaps|If set to true, players that switch teams will have a pulsing background on the scoreboard for 10 seconds after the team change.|
 |DisplayStandardDeviations|If set to true and the sorting mode is Hive skill (5), then the standard deviation of Hive skill values for Marines and Aliens will be displayed on the scoreboard.|
+|VoteSettings|Allows for controlling whether AFK players are considered in votes. Set `ConsiderAFKPlayersInVotes` to `false` to prevent AFK players from counting towards the total votes. `AFKTimeInSeconds` controls how long a player should be AFK before they are no longer counted.|
 
 ## Local File Stats
 If you are running a server that is not valid for Hive stats submitting, you can enable a local stats storage which will record kills, deaths, score and playtime of players on your server. This allows the KDR and score per minute modes to function without using the Hive stats system at all.
