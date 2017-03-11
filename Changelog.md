@@ -1,4 +1,10 @@
 ## Workshop addon changelog
+### Revision 262 - 11/03/17
+- Fixed the all-talk message not behaving quite correctly in some cases.
+- Fixed being able to use string formatting in csay messages.
+- Replaced behaviour added in build 314 to fix all talk being disabled when the warm up mode ends (but only when using the `pregame` plugin).
+- Fixed datatable change listeners not receiving the old value.
+
 ### Revision 260/261 - 05/03/17
 - Fixed nominations not always being added to the final vote list.
 - AFK players can now be excluded from all votes, both Shine's and the vanilla votes.
