@@ -1,4 +1,7 @@
 ## Workshop addon changelog
+### Revision 263 - 29/03/17
+- Fixed the chatbox not always correctly wrapping text.
+
 ### Revision 262 - 11/03/17
 - Fixed the all-talk message not behaving quite correctly in some cases.
 - Fixed being able to use string formatting in csay messages.
