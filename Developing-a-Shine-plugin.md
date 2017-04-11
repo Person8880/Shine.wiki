@@ -25,9 +25,9 @@ You do not need all three of those files, but at least one of shared.lua and cli
 
 ### A basic example plugin is available here:
 It shows the structure of a shared plugin and basic usage of a datatable.
-- [client.lua](https://dl.dropboxusercontent.com/u/93261/sharedplugin/client.lua)
-- [shared.lua](https://dl.dropboxusercontent.com/u/93261/sharedplugin/shared.lua)
-- [server.lua](https://dl.dropboxusercontent.com/u/93261/sharedplugin/server.lua)
+- [client.lua](https://www.dropbox.com/s/0xaqgexcds34lsj/client.lua?dl=1)
+- [shared.lua](https://www.dropbox.com/s/ktc2xbdjtgc11fe/server.lua?dl=1)
+- [server.lua](https://www.dropbox.com/s/29t0fgm6g2coouv/shared.lua?dl=1)
 
 Details on the datatables system [can be found here](https://github.com/Person8880/Shine/wiki/Datatables).
 
