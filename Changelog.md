@@ -1,4 +1,7 @@
 ## Workshop addon changelog
+### Revision 264 - 11/04/17
+- Fixed shuffling rarely causing incorrect team compositions, including swapping commanders when told to ignore them.
+
 ### Revision 263 - 29/03/17
 - Fixed the chatbox not always correctly wrapping text.
 
