@@ -11,7 +11,7 @@ All players are also given access to the vote menu. If you bind a key to **sh_vo
 
 Vote menu:
 
-![Vote Menu](https://dl.dropbox.com/u/93261/shinevotemenu.jpg)
+![Vote Menu](https://www.dropbox.com/s/meafo16q8840n1z/shinevotemenu.jpg?dl=1)
 
 ## Default Config
 The default config looks something like this:
