@@ -19,6 +19,7 @@ To add a ban for a player that's not in your server, you can either use the inga
     "MaxSubmitRetries": 3,
     "SubmitTimeout": 5,
     "CheckFamilySharing": false,
+    "BanSharerOnSharedBan": false,
     "Banned": {
       "123456": {
         "UnbanTime": 1357055089,
@@ -55,6 +56,7 @@ GetBansWithPOST | If set to true, then the bans data will be requested using POS
 MaxSubmitRetries | Sets how many times the plugin should retry sending a ban/unban request if it timed out.
 SubmitTimeout | How long, in seconds, with no response before we consider the ban/unban request to be timed out.
 CheckFamilySharing | If true and a Steam API key has been provided in `BaseConfig.json`, then the plugin will check connecting players to see if they're on a family shared account. If so, and the account sharing NS2 to them is banned, they will be kicked out.
+BanSharerOnSharedBan | If true and a Steam API key is provided, any player that is playing through family sharing and then banned will cause the account sharing the game to them to also be banned for the same duration. Combine this with `CheckFamilySharing` to prevent any further use of the main account to family share.
 
 ## Commands
 
