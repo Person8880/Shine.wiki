@@ -65,7 +65,7 @@ Immunity | Sets the groups immunity level. Higher immunity levels are immune to 
 CanAlwaysTarget | If set to true, then the immunity level is ignored and members of this group can always be targeted by anyone.
 
 ## Group inheritance
-From revision 140 onwards, you can now set up groups that inherit permissions from other groups. For example:
+You can set up groups that inherit permissions from other groups. For example:
 
 ```json
 "SuperAdmin": {
@@ -92,7 +92,7 @@ You do not need to worry about cycles in inheritance, they will be dealt with pr
 
 Note that permissions inherit only from groups that share the same white/blacklist setting. So if the top group is a whitelist, then it will only inherit permissions from lower groups that are also whitelists, and vice-versa.
 
-## Advanced Command Access
+## Advanced command access
 Commands can be further customised with the following extra parameters:
 
 Field | Description
@@ -100,7 +100,7 @@ Field | Description
 Allowed | Either `true` to mark the command as always allowed, or a set of argument restrictions (see below).
 Denied | Set to `true` to explicitly block a command. This is useful in a whitelist group to block commands that are allowed by default.
 
-### Argument Restrictions
+### Argument restrictions
 You can setup groups to only have a restricted access to a command. For example, you might want to limit which plugins a group can load/unload, or you may want to give certain ranks the ability to only ban for a short time.
 
 To set up a command with argument restrictions, create a group with a table something like this:
@@ -138,7 +138,7 @@ For number arguments, you can set a `"Min"` value, and/or a `"Max"` value, which
 
 For inheriting these restrictions, whitelist groups will take the first entry in the tree of groups for argument restriction. Blacklist groups will take the last entry in the tree. So if a whitelist group has full access for a command in the top group, then restricted access below, anyone in the top group has full access. If a blacklist group has full access in the top group, but restricted in the bottom, then anyone in the top group has the bottom group's restricted access.
 
-### Denying Default Commands
+### Denying default commands
 In a blacklist group, this is done by simply including the command in the list. However, in a whitelist group, you must mark the command as denied explicitly.
 
 For example:
