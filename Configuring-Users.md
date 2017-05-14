@@ -92,8 +92,16 @@ You do not need to worry about cycles in inheritance, they will be dealt with pr
 
 Note that permissions inherit only from groups that share the same white/blacklist setting. So if the top group is a whitelist, then it will only inherit permissions from lower groups that are also whitelists, and vice-versa.
 
-## Group command argument restrictions
-From revision 143 onwards, you can now setup groups to only have a restricted access to a command. For example, you might want to limit which plugins a group can load/unload, or you may want to give certain ranks the ability to only ban for a short time.
+## Advanced Command Access
+Commands can be further customised with the following extra parameters:
+
+Field | Description
+------ | -----------
+Allowed | Either `true` to mark the command as always allowed, or a set of argument restrictions (see below).
+Denied | Set to `true` to explicitly block a command. This is useful in a whitelist group to block commands that are allowed by default.
+
+### Argument Restrictions
+You can setup groups to only have a restricted access to a command. For example, you might want to limit which plugins a group can load/unload, or you may want to give certain ranks the ability to only ban for a short time.
 
 To set up a command with argument restrictions, create a group with a table something like this:
 
@@ -130,8 +138,27 @@ For number arguments, you can set a `"Min"` value, and/or a `"Max"` value, which
 
 For inheriting these restrictions, whitelist groups will take the first entry in the tree of groups for argument restriction. Blacklist groups will take the last entry in the tree. So if a whitelist group has full access for a command in the top group, then restricted access below, anyone in the top group has full access. If a blacklist group has full access in the top group, but restricted in the bottom, then anyone in the top group has the bottom group's restricted access.
 
+### Denying Default Commands
+In a blacklist group, this is done by simply including the command in the list. However, in a whitelist group, you must mark the command as denied explicitly.
+
+For example:
+```json
+"UnstuckAbuse":
+{
+  "IsBlacklist": false,
+  "Immunity": 0,
+  "Commands": [
+    {
+      "Command": "sh_unstuck",
+      "Denied": true
+    }
+  ]
+}
+```
+This group cannot use `sh_unstuck`, but has all default access rights otherwise. This avoids having to use a blacklist group and account for every single command you do not want a user to have.
+
 ## Using a default group
-From revision 167 onwards, you can now set up a default user group. This group will be assigned to everyone who does not have a group set in the users list. You can use this group to globally assign badges, provide less strict access to commands and as a base group for other groups.
+This group will be assigned to everyone who does not have a group set in the users list. You can use this group to globally assign badges, provide less strict access to commands and as a base group for other groups.
 
 To add a default group, make a `"DefaultGroup"` entry in the user config file like this:
 
