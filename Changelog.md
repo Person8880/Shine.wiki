@@ -1,7 +1,7 @@
 ## Workshop addon changelog
 ### Revision 265 - 16/05/17
 - Added `BanSharerOnSharedBan` option to the bans plugin. When enabled, banning a player that is playing the game through family sharing will also ban the account that is sharing the game to them. Combine this with the `CheckForFamilySharing` option to prevent players from using family sharing to avoid bans.
-- User groups set to be whitelists [can now deny commands that are allowed by default.](https://github.com/Person8880/Shine/wiki/Configuring-Users#advanced-command-access)
+- User groups set to be whitelists [can now deny commands that are allowed by default.](https://github.com/Person8880/Shine/wiki/Configuring-Users#denying-default-commands)
 
 ### Revision 264 - 11/04/17
 - Fixed shuffling rarely causing incorrect team compositions, including swapping commanders when told to ignore them.
