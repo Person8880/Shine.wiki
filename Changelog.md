@@ -1,4 +1,8 @@
 ## Workshop addon changelog
+### Revision 266 - 26/05/17
+- The vote menu, admin menu and configuration menu now all hide themselves when the help menu is displayed.
+- Updated fiFI translations (thanks MisterOizo!)
+
 ### Revision 265 - 16/05/17
 - Added `BanSharerOnSharedBan` option to the bans plugin. When enabled, banning a player that is playing the game through family sharing will also ban the account that is sharing the game to them. Combine this with the `CheckForFamilySharing` option to prevent players from using family sharing to avoid bans.
 - User groups set to be whitelists [can now deny commands that are allowed by default.](https://github.com/Person8880/Shine/wiki/Configuring-Users#denying-default-commands)
