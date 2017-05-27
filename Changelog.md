@@ -1,4 +1,7 @@
 ## Workshop addon changelog
+### Revision 267 - 27/05/17
+- Fixed kick votes not respecting immunity after the last NS2 update.
+
 ### Revision 266 - 26/05/17
 - The vote menu, admin menu and configuration menu now all hide themselves when the help menu is displayed.
 - Updated fiFI translations (thanks MisterOizo!)
