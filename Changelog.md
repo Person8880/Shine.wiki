@@ -1,4 +1,9 @@
 ## Workshop addon changelog
+### Revision 268 - 11/06/17
+- Fixed vanilla chat showing behind the chatbox.
+- The admin menu no longer preserves player selections when closed and re-opened.
+- Added Chinese (Simplified) translations (thanks axamdy!)
+
 ### Revision 267 - 27/05/17
 - Fixed kick votes not respecting immunity after the last NS2 update.
 
