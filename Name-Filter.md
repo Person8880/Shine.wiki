@@ -16,7 +16,10 @@ The config looks something like this:
     	{ "Pattern": "person(8+)0", "Excluded": "123456" },
         { "Pattern": "MyAwesomeName", "Excluded": "654321", "PlainText": true }
     ],
-    "FilterAction": 1
+    "FilterAction": 1,
+    "ForcedNames": {
+        "123": "NSPlayer123"
+    }
 }
 ```
 
@@ -27,9 +30,12 @@ The file should be called “NameFilter.json” and should be placed in the dire
 |Filters|A list of patterns to check for in player names. The "Excluded" part should be the NS2ID of the player that owns the name. This player will not be checked against this pattern.|
 |FilterAction|There are 3 available actions. 1 will rename the player to a variant of `NSPlayerYYYY`, 2 will kick the player and 3 will ban the player.|
 |BanLength|If FilterAction is set to 3, then this is the time in minutes the player will be banned for a filtered name match. Set to 0 for permanent.|
+|ForcedNames|Any player whose NS2 ID is contained in this table will have their name forced to the name provided.|
 
 ## Console commands
 
 |Command|Chat Command|Arguments|Description|
 |-------|------------|---------|-----------|
 |sh_rename|!rename|\<player\> \<new name\>|Renames the given player.|
+|sh_renameid|!renameid|\<steamid\> \<new name\>|Renames the given Steam ID permanently.|
+|sh_unrenameid|!unrenameid|\<steamid\>|Removes any stored rename for the given Steam ID.|
