@@ -12,6 +12,7 @@ The default config will look something like this:
     "AllTalkPreGame": false,
     "AllTalkSpectator": false,
     "EjectVotesNeeded": 0.5,
+    "CommanderBotVoteDelayInSeconds": 300,
     "DisableLuaRun": false,
     "Interp": 100,
     "MoveRate": 26,
@@ -21,6 +22,9 @@ The default config will look something like this:
     "FriendlyFire": false,
     "FriendlyFireScale": 1,
     "FriendlyFirePreGame": true,
+    "GaggedPlayers": {
+        "123": true
+    },
     "VoteSettings": {
         "VoteKickPlayer": {
             "AFKTimeInSeconds": 60,
@@ -39,10 +43,12 @@ AllTalkLocal | Enables all talk specifically for the local voice chat channel.
 AllTalkPreGame | Enables all talk during the pre game time, where both teams are waiting for commanders to be chosen. Once the game is about to start, it is disabled. Make sure the other setting is false when using this, otherwise all talk will always be enabled.
 AllTalkSpectator | Enables hearing all teams chat when in spectator.
 EjectVotesNeeded | Sets the percentage of players on a team needed to vote to eject a commander. The default is 50%.
+CommanderBotVoteDelayInSeconds | Sets the number of seconds after which a vote for commander bots will start.
 DisableLuaRun | If set to true, the "sh_luarun" command will not be created.
 FriendlyFire | Sets whether friendly fire should be enabled.
 FriendlyFireScale | Sets a scale multiplier on friendly fire damage.
 FriendlyFirePreGame | Sets whether to allow friendly fire before a round has started.
+GaggedPlayers | Stores a table of NS2 IDs that should be permanently gagged.
 VoteSettings | Allows for controlling whether AFK players are considered in vanilla votes. Each entry's key should be the name of a vanilla vote. Set `ConsiderAFKPlayersInVotes` to `false` to prevent AFK players from counting towards the total votes. `AFKTimeInSeconds` controls how long a player should be AFK before they are no longer counted.
 
 ## Commands
