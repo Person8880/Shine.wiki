@@ -83,7 +83,9 @@ sh_teamsay | !teamsay | \<team\> \<message\> | Says the given message to all pla
 sh_pm | !pm | \<player\> \<message\> | Sends a private message to the given player from the name given in the config value ChatName.
 sh_csay | !csay | \<message\> | Displays a message in the top centre of every player's screen. If the first word of the message is one of white, red, orange, yellow, green, lightblue, blue or purple, then the message will be that colour.
 sh_gag | !gag | \<player\> \<duration\> | Silences text chat from the given player for the given duration in seconds. If you don't specify a duration, it will last until map change or ungag.
+sh_gagid | !gagid | \<steamid\> | Silences chat from the given Steam ID permanently, including after map changes.
 sh_ungag | !ungag | \<player\> | Allows the given player to use text chat again if they were gagged.
+sh_ungagid | !ungagid | \<steamid\> | Removes the given Steam ID from the permanent gag list.
 sh_cheats | !cheats | N/A | Enables or disables cheats on the server.
 sh_forceroundstart | !forceroundstart | N/A | Forces the round to start.
 sh_friendlyfire | !ff or !friendlyfire | \<scale\> | Sets and saves the friendly fire scale. Set to 0 to disable.
