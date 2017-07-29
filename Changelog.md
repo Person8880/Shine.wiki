@@ -6,6 +6,7 @@
 - New options for surrender votes:
   - `PercentNeededInEarlyGame` - When non-zero, sets the percentage of votes needed to surrender during the `VoteDelay` duration after a round start.
   - `LastCommandStructureMinHealthPercent` - When non-zero, sets the percentage of health required on the last command structure to allow a surrender vote.
+- The commander bot vote delay can now be set with the `CommanderBotVoteDelayInSeconds` option in the base commands plugin.
 - Small Chinese translation fix (thanks axamdy).
 
 ### Revision 268 - 11/06/17
