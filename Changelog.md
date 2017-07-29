@@ -1,4 +1,13 @@
 ## Workshop addon changelog
+### Revision 269 - 29/07/17
+- The amount of time before a player is considered AFK when shuffling is now controlled by the `VoteSettings.AFKTimeInSeconds` option.
+- Players can now be persistently gagged using `sh_gagid`/`sh_ungagid`.
+- Players can now be persistently renamed with the name filter plugin using `sh_renameid`/`sh_unrenameid`.
+- New options for surrender votes:
+  - `PercentNeededInEarlyGame` - When non-zero, sets the percentage of votes needed to surrender during the `VoteDelay` duration after a round start.
+  - `LastCommandStructureMinHealthPercent` - When non-zero, sets the percentage of health required on the last command structure to allow a surrender vote.
+- Small Chinese translation fix (thanks axamdy).
+
 ### Revision 268 - 11/06/17
 - Fixed vanilla chat showing behind the chatbox.
 - The admin menu no longer preserves player selections when closed and re-opened.
