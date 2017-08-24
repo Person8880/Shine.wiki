@@ -1,4 +1,8 @@
 ## Workshop addon changelog
+### Revision 270 - 24/08/17
+- Updated the reserved slot plugin to not block spectator slots.
+- Updated the shuffle plugin to not shuffle players in spectator slots.
+
 ### Revision 269 - 29/07/17
 - The amount of time before a player is considered AFK when shuffling is now controlled by the `VoteSettings.AFKTimeInSeconds` option.
 - Players can now be persistently gagged using `sh_gagid`/`sh_ungagid`.
