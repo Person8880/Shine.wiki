@@ -1,4 +1,8 @@
 ## Workshop addon changelog
+### Revision 271 - 16/09/17
+- Bots are now prevented from re-joining until the end of a round after a shuffle vote has passed and `ApplyToBots` is set to false.
+- Added Finnish translations for the afkkick plugin (thanks MisterOizo!)
+
 ### Revision 270 - 24/08/17
 - Updated the reserved slot plugin to not block spectator slots.
 - Updated the shuffle plugin to not shuffle players in spectator slots.
