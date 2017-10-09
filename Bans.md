@@ -158,50 +158,67 @@ PHP script:
 
   $auth = 'CHANGE THIS VALUE';
 
-  //Sanity check
-  if (!isset($_REQUEST['auth']) || ($_REQUEST['auth'] !== $auth))
+  // Sanity check
+  if (!isset($_REQUEST['auth']) || ($_REQUEST['auth'] !== $auth)) {
     die('Invalid auth key.');
+  }
 
-  if (!isset($_REQUEST['unban']) || (!isset($_REQUEST['bandata']) && !isset($_REQUEST['unbandata'])))
+  if (!isset($_REQUEST['unban']) || (!isset($_REQUEST['bandata']) && !isset($_REQUEST['unbandata']))) {
     die('Missing ban values.');
+  }
 
-  //Retrieve data
+  // Retrieve data
   $filename = isset($_REQUEST['filename'])? $_REQUEST['filename']: 'Bans.json';
-  $request_unban = intval($_REQUEST['unban']); //Handle unban or ban
+  // Handle unban or ban
+  $request_unban = intval($_REQUEST['unban']);
 
   $ban_action_data = ($request_unban)? json_decode($_REQUEST['unbandata'], true): json_decode($_REQUEST['bandata'], true);
   $bans_file_readable = isset($_REQUEST['readable']);
 
-  $bans_file = file_get_contents($filename);
-  $bans_config_data = json_decode($bans_file, true); //Store the entire data file in object form; Also maintains table integrity
-  $bans_data = &$bans_config_data['Banned']; //Retrieve a reference to the actual bans table (shine stores bans in a sub-table)
+  $lock_file = fopen($filename.'.lock', 'w+');
+  // Lock to prevent concurrent access to the bans file, which could leave it inconsistent.
+  if (!flock($lock_file, LOCK_EX)) {
+    die('Unable to acquire lock.');
+  }
 
-  //Handle data operation
+  $bans_file = file_get_contents($filename);
+  // Store the entire data file in object form; Also maintains table integrity
+  $bans_config_data = json_decode($bans_file, true);
+  // Retrieve a reference to the actual bans table (shine stores bans in a sub-table)
+  $bans_data = &$bans_config_data['Banned'];
+
+  // Handle data operation
   $ban_check_id = $ban_action_data['ID'];
 
   if ($request_unban) {
-    if (isset($bans_data[$ban_check_id]))
+    if (isset($bans_data[$ban_check_id])) {
       unset($bans_data[$ban_check_id]);
+    }
   } else {
     unset($ban_action_data['ID']);
     $bans_data[$ban_check_id] = $ban_action_data;
   }
 
-  //Set json write format flag (readable or efficient output)
+  // Set json write format flag (readable or efficient output)
   $json_format = ($bans_file_readable)? JSON_PRETTY_PRINT: 0;
 
-  //Write & backup
-  $filename_temp = $filename.'Temp.json';
-  $filename_old = '.'.$filename.'Old.json';
+  // Write & backup
+  $filename_temp = $filename.'.temp';
+  $filename_old = $filename.'.old';
 
   $file_ban = fopen($filename_temp, 'w');
   fwrite($file_ban, json_encode($bans_config_data, $json_format));
   fclose($file_ban);
   rename($filename, $filename_old);
   rename($filename_temp, $filename);
-  chmod($filename, 0664); //Normalise permissions
+  // Normalise permissions
+  chmod($filename, 0664);
 
-  //Print result as raw json
+  // Release lock to allow other processes to update the file again.
+  flock($lock_file, LOCK_UN);
+  fclose($lock_file);
+
+  // Print result as raw json
   echo '{"success":true}';
 ?>
 ```
