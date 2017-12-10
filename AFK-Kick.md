@@ -8,12 +8,6 @@ The default config file should look something like this:
 {
     "KickTime": 15,
     "MinPlayers": 10,
-    "WarnMinPlayers": 5,
-    "Warn": true,
-    "WarnTime": 5,
-    "NotifyOnWarn": false,
-    "MoveToReadyRoomOnWarn": false,
-    "MoveToSpectateOnWarn": false,
     "MovementDelaySeconds": 0,
     "Delay": 1,
     "OnlyCheckOnStarted": false,
@@ -21,7 +15,14 @@ The default config file should look something like this:
     "KickOnConnect": false,
     "KickTimeIsAFKThreshold": 0.25,
     "MarkPlayersAFK": true,
-    "LenientModeForSpectators": false
+    "LenientModeForSpectators": false,
+    "WarnMinPlayers": 5,
+    "Warn": true,
+    "WarnTime": 5,
+    "WarnActions": {
+        "NoImmunity": [ "NOTIFY", "MOVE_TO_READY_ROOM" ],
+        "PartialImmunity": [ "NOTIFY", "MOVE_TO_SPECTATE" ]
+    }
 }
 ```
 
@@ -33,12 +34,6 @@ Option | Description
 ------ | -----------
 KickTime | Controls how long (in minutes) a player has to be AFK before being kicked out.
 MinPlayers | Controls how many players should be present in the server before starting to kick AFK players.
-WarnMinPlayers | Controls how many players should be present in the server before starting to warn, but not kick, players.
-Warn | Controls whether players should be warned about being kicked.
-WarnTime | Controls how long (in minutes) a player has to be AFK before being warned.
-NotifyOnWarn | Sets whether players should have a sound played and their NS2 taskbar icon flash when warned for being AFK.
-MoveToReadyRoomOnWarn | Sets whether players should be moved to the ready room when they are warned.
-MoveToSpectateOnWarn | Sets whether players should be moved to spectate when they are warned. If this is enabled, MoveToReadyRoomOnWarn cannot be enabled.
 MovementDelaySeconds | Sets the number of seconds after a player is warned before any move actions are applied to them.
 Delay | Controls how long (in minutes) after a player joins the plugin should wait before starting to check them.
 OnlyCheckOnStarted | Controls whether to check only when a game is in progress, or all the time.
@@ -47,6 +42,10 @@ KickOnConnect | When true, players who are AFK past the kick time will not be ki
 KickTimeIsAFKThreshold | When a player has been AFK for `KickTime * KickTimeIsAFKThreshold`, they will be marked as AFK on the scoreboard.
 MarkPlayersAFK | Sets whether to mark players as AFK on the scoreboard or not.
 LenientModeForSpectators | If true, then any activity from a spectator will completely reset their AFK time, rather than just reducing it by a multiple of the active time.
+WarnMinPlayers | Controls how many players should be present in the server before starting to warn, but not kick, players.
+Warn | Controls whether players should be warned about being kicked.
+WarnTime | Controls how long (in minutes) a player has to be AFK before being warned.
+WarnActions | Controls the actions to take when a player is warned.<br><br>Those under `NoImmunity` apply to players with no access to `sh_afk` or `sh_afk_partial`. Those under `PartialImmunity` apply to those with access to `sh_afk_partial` only.<br><br>The available actions are: <ul><li>`NOTIFY` - plays a sound and flashes the taskbar</li><li>`MOVE_TO_READY_ROOM` - moves the player to the ready room (cannot be used with `MOVE_TO_SPECTATE`)</li><li>`MOVE_TO_SPECTATE` - moves the player to spectate (cannot be used with `MOVE_TO_READY_ROOM`)</li></ul>
 
 ## Immunity
 If you wish to provide immunity to certain players, then give them access to the **sh_afk** command. This is not a console command, but if a user has permission to it they are immune to being warned and kicked.
