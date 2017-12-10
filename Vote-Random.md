@@ -1,7 +1,7 @@
 ## Overview
 The vote random plugin offers a vote to force shuffle the teams either for a set duration or for the next round.
 
-**There are five team balancing modes available.**
+**There are four team balancing modes available.**
 
 1. Pure random.
 
