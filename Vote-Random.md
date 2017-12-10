@@ -7,11 +7,9 @@ The vote random plugin offers a vote to force shuffle the teams either for a set
 
 2. Hive recorded score per minute played. Anyone with no past score on record or with a past score of 0 is randomised.
 
-3. **NOTE: NS2Stats is no more, so this mode no longer functions.** NS2Stats Elo ranking based. This obviously requires NS2Stats to be installed. It will use the Elo ranking saved for each player from NS2Stats to place players with a stored Elo ranking evenly between the teams, then use the fallback method to sort the remaining players that do not have a ranking stored.
+3. Past KDR based. Same as the score based, except it uses each player's Hive recorded kill to death ratio to balance the teams. Anyone with a past KDR of 0 is randomised. Assists count for 10 percent of a kill.
 
-4. Past KDR based. Same as the score based, except it uses each player's Hive recorded kill to death ratio to balance the teams. Anyone with a past KDR of 0 is randomised. Assists count for 10 percent of a kill.
-
-5. Using the game's built in skill ranking. This ranking is tracked in some servers and is a fairly reliable data source for balancing. However, the game sometimes has issues getting the ranking data and may leave everyone with a 0 skill rank. This is a problem with the game, not Shine. **This mode is not available in NS2: Combat.**
+4. Using the game's built in skill ranking. This ranking is tracked in some servers and is a fairly reliable data source for balancing. However, the game sometimes has issues getting the ranking data and may leave everyone with a 0 skill rank. This is a problem with the game, not Shine. **This mode is not available in NS2: Combat.**
 
 If you wish to make a player immune to being forced onto a team, give them access to **sh_randomimmune**. Note that when the `afkkick` plugin is also enabled, all shuffling modes will move players that have been AFK for over a minute into the ready room before shuffling the remaining players.
 
@@ -22,16 +20,13 @@ The default config file should look like this:
 
 ```json
 {
-    "RandomOnNextRound": true,
-    "Duration": 15,
+    "VoteCooldownInMinutes": 15,
     "MinPlayers": 10,
     "PercentNeeded": 0.75,
     "NotifyOnVote": true,
-    "InstantForce": true,
-    "BlockTeams": true,
     "ApplyToBots": false,
-    "BalanceMode": 1,
-    "FallbackMode": 4,
+    "BalanceMode": "HIVE",
+    "FallbackMode": "KDR",
     "StandardDeviationTolerance": 40,
     "AverageValueTolerance": 0,
     "VoteTimeout": 60,
@@ -42,6 +37,20 @@ The default config file should look like this:
     "ReconnectLogTime": 0,
     "HighlightTeamSwaps": false,
     "DisplayStandardDeviations": false,
+    "VotePassActions": {
+        "InGame": {
+            "DurationInMinutes": 15,
+            "EnforcementDurationType": "TIME",
+            "EnforcementPolicy": [ "ASSIGN_PLAYERS" ],
+            "ShufflePolicy": "INSTANT"
+        },
+        "PreGame": {
+            "DurationInMinutes": 15,
+            "EnforcementDurationType": "TIME",
+            "EnforcementPolicy": [ "ASSIGN_PLAYERS", "BLOCK_TEAMS" ],
+            "ShufflePolicy": "INSTANT"
+        }
+    },
     "UseLocalFileStats": false,
     "StatsRecording": {
         "MinMinutesOnTeam":5,
@@ -59,16 +68,13 @@ The file should be called “VoteRandom.json” and should be placed in the dire
 
 |Option|Description|
 |------|-----------|
-|RandomOnNextRound|If true, then a vote to shuffle teams will mean that players will be shuffled next round.|
-|Duration|If `RandomOnNextRound` is false, then a vote to shuffle teams will force new players joining onto random (or Hive skill based) teams for this many minutes after a successful vote. If `BlockTeams` is true, then it will also block team changes for this many minutes after a vote.|
+|VoteCooldownInMinutes|Determines the number of minutes to wait after a vote before another can be started.|
 |MinPlayers|Minimum number of players needed on the server for the vote to be enabled.|
 |PercentNeeded|Percentage of players needing to vote for it to pass.|
 |NotifyOnVote|Sets whether all players should be notified through the chat when a player votes to shuffle the teams.|
-|InstantForce|For time based forcing, this will instantly shuffle the teams when a vote to shuffle teams passes.|
-|BlockTeams|Sets whether to block team changing when shuffled teams are enabled (either for an entire round, or for the duration set).|
 |ApplyToBots|Sets whether to consider bots when shuffling teams. When disabled, all bots will be removed from the server on a successful shuffle.|
-|BalanceMode|Sets the method the plugin should use to balance the teams. See the explanation above for each mode.|
-|FallbackMode|If you are using Hive skill rank sorting, this method will be used to sort those with a 0 skill rank.|
+|BalanceMode|Sets the method the plugin should use to balance the teams. Available modes are:<ul><li>`RANDOM`</li><li>`SCORE`</li><li>`KDR`</li><li>`HIVE`</li>|
+|FallbackMode|If you are using Hive skill rank sorting, this method will be used to sort those with a 0 skill rank (can be any mode except `HIVE`).|
 |StandardDeviationTolerance|This value controls how much of an increase in the difference between the standard deviation of the teams is allowed when the difference in averages can be lowered but the difference between standard deviations cannot.|
 |AverageValueTolerance|This value controls how much of a difference between the two team's average skill value is considered good enough to stop switching players. Set to a value greater than 0 to enable. **This is not a guarantee that teams will be this amount of skill apart.**|
 |VoteTimeout|After this many seconds with no votes, the vote count is reset to 0 if it never passed.|
@@ -79,6 +85,7 @@ The file should be called “VoteRandom.json” and should be placed in the dire
 |ReconnectLogTime|If set to a value greater than 0, it will log players who reconnect within this number of seconds after a shuffle vote passes.|
 |HighlightTeamSwaps|If set to true, players that switch teams will have a pulsing background on the scoreboard for 10 seconds after the team change.|
 |DisplayStandardDeviations|If set to true and the sorting mode is Hive skill (5), then the standard deviation of Hive skill values for Marines and Aliens will be displayed on the scoreboard.|
+|VotePassActions|Controls how a shuffle should be applied after a successful vote. The behaviour may be configured for votes that pass before a game has started (`PreGame`) and for votes that pass during a game (`InGame`).<ul><li>`ShufflePolicy` - determines when to apply the shuffle. May be one of:<ul><li>`INSTANT` - immediately when the vote passes</li><li>`END_OF_PERIOD` - when the current game state ends (i.e. the in-progress round ends, or a new round starts)</li><li>`NEXT_ROUND` - when the next round begins</li></ul><li>`EnforcementPolicy` - how to enforce the teams (if at all). Available values are:<ul><li>`ASSIGN_PLAYERS` - auto-assign players onto teams</li><li>`BLOCK_TEAMS` - block players from switching teams</li></li><li>`EnforcementDurationType` - determines how long to enforce any restrictions defined in the `EnforcementPolicy`. Available values are:<ul><li>`NONE` - do not enforce anything</li><li>`TIME` - use the provided `DurationInMinutes` to enforce for the given time after the shuffle is applied</li><li>`PERIOD` - enforce for the entire period after the shuffle is applied (e.g. if the teams shuffle at the start of a round, then enforcement will last until the round ends)</li></li></ul>
 |VoteSettings|Allows for controlling whether AFK players are considered in votes. Set `ConsiderAFKPlayersInVotes` to `false` to prevent AFK players from counting towards the total votes. `AFKTimeInSeconds` controls how long a player should be AFK before they are no longer counted.|
 
 ## Local File Stats
