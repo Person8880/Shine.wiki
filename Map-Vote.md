@@ -38,35 +38,17 @@ The default config looks something like this:
     },
     "GetMapsFromMapCycle": true,
     "ExcludeLastMaps": 0,
+
     "AllowExtend": true,
     "ExtendTime": 15,
     "AlwaysExtend": true,
-
-    "PercentToStart": 0.6,
-    "PercentToFinish": 0.8,
-
-    "MaxNominationsPerPlayer": 3,
 
     "MaxRevotes": 1,
     "ChooseRandomOnTie": true,
     "TieFails": false,
 
     "VoteDelay": 10,
-
-    "ShowVoteChoices": true,
-    "MaxOptions": 4,
-
-    "VoteLength": 2,
     "ChangeDelay": 10,
-
-    "MinPlayers": 10,
-
-    "EnableNextMapVote": true,
-    "NextMapVote": 1,
-    "MaxExtends": 1,
-    
-    "EnableRTV": true,
-
     "ForceChange": 60,
 
     "CycleOnEmpty": false,
@@ -74,6 +56,46 @@ The default config looks something like this:
 
     "RoundLimit": 0,
 
+    "EnableNextMapVote": true,
+    "EnableRTV": true,
+    "NextMapVote": 1,
+    "MaxExtends": 1,
+    "MaxOptions": 4,
+    "VoteLength": 2,
+    "ShowVoteChoices": true,
+    "MaxNominationsPerPlayer": 3,
+    "Constraints": {
+        "MapVote": {
+            "MinVotesRequired": {
+                "Type": "ABSOLUTE",
+                "Value": 0
+            },
+            "MinVotesToFinish": {
+                "Type": "PERCENT",
+                "Value": 0.8
+            }
+        },
+        "NextMapVote": {
+            "MinVotesRequired": {
+                "Type": "ABSOLUTE",
+                "Value": 0
+            },
+            "MinVotesToFinish": {
+                "Type": "PERCENT",
+                "Value": 2
+            }
+        },
+        "StartVote": {
+            "MinPlayers": {
+                "Type": "ABSOLUTE",
+                "Value": 10
+            },
+            "MinVotesRequired": {
+                "Type": "PERCENT",
+                "Value": 0.6
+            }
+        }
+    },
     "VoteSettings": {
       "AFKTimeInSeconds": 60,
       "ConsiderAFKPlayersInVotes": true
@@ -102,13 +124,11 @@ Option | Description
 EnableNextMapVote|Decides whether to hold a vote for the next map.
 EnableRTV|Decides whether to allow players to 'rock the vote' (vote to change the map at any time).
 NextMapVote|The percentage of the way through the current map the next map vote should be held. For example, a value of 0.5 with a 30 minute map time would display the vote after 15 minutes. The default value is 1, which will hold the next map vote at the end of the map rather than after a fixed time.
-MinPlayers|Minimum number of players needed on the server before map change voting is enabled.
-PercentToStart|Percentage of the server population needing to vote for a map change vote before one begins. The default value of 0.6 means 60%.
-PercentToFinish|RTV votes will end early if this percentage of players have voted. The default value is 80%.
 MaxOptions|Maximum number of maps to provide as voting options per vote.
 VoteLength|Time in minutes a map vote should last before determining the winner.
 ShowVoteChoices|Determines whether to broadcast when a player makes a choice in the vote.
 MaxNominationsPerPlayer|Determines the maximum amount of maps an individual player is allowed to nominate per vote.
+Constraints|Determines the rules for starting/ending votes.<ul><li>`StartVote` controls the minimum number of players required to allow players to start a map vote (`MinPlayers`), and the number required to vote for one in order for it to start (`MinVotesRequired`).</li><li>`MapVote` controls the number of votes required to pass a player-initiated vote (`MinVotesRequired`), and the number of votes that will finish it early (`MinVotesToFinish`).</li><li>`NextMapVote` controls the number of votes required to pass an end-of-map vote (`MinVotesRequired`), and the number of votes that will finish it early (`MinVotesToFinish`).</li></ul>Each entry can be either:<ul><li>`ABSOLUTE` - an exact amount of players</li><li>`PERCENT` - a percentage of the total players</li></ul>
 VoteSettings|Allows for controlling whether AFK players are considered in map votes. Set `ConsiderAFKPlayersInVotes` to `false` to prevent AFK players from counting towards the total votes. `AFKTimeInSeconds` controls how long a player should be AFK before they are no longer counted.
 
 ### Vote result options
