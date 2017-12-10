@@ -1,4 +1,29 @@
 ## Workshop addon changelog
+### Revision 272 - 10/12/17
+#### AFK Kick
+- Can now specify separate warn actions for players that have partial immunity (through `sh_afk_partial`), and no immunity.
+- Players in a frozen state now have their AFK time tracked, rather than reset, but will not be punished while they are frozen if they are providing no input.
+- See the [wiki page](https://github.com/Person8880/Shine/wiki/AFK-Kick) for the new format.
+
+#### Map Vote
+- Can now specify constraints on how many votes are needed to start a vote, pass a started vote, and pass an end-of-map vote.
+- Can also specify constraints on how many votes are needed to finish a started vote, and an end-of-map vote early.
+- See the [wiki page](https://github.com/Person8880/Shine/wiki/Map-Vote) for the new format.
+
+#### Vote Shuffle
+- Refactored the configuration to be more understandable.
+  - Balance modes are now strings, rather than a number (e.g. `"HIVE"` for Hive based).
+  - Actions to take on passing a vote are now configured separately for votes passed in the pre-game, and those in a round.
+  - The cooldown time for a vote is no longer tied to its enforcement duration.
+- See the [wiki page](https://github.com/Person8880/Shine/wiki/Vote-Random) for the new format.
+
+#### Other
+- Fixed the tournament mode plugin breaking the vanilla server configuration.
+- Fixed plugins calling `NetworkUpdate` when they are not enabled, and ensured errors are caught.
+- Made the chatbox command auto-completion return results faster.
+- SGUI elements no longer need to pass `true` to `Destroy`.
+- Error reports now contain a more detailed stack trace.
+
 ### Revision 271 - 16/09/17
 - Bots are now prevented from re-joining until the end of a round after a shuffle vote has passed and `ApplyToBots` is set to false.
 - Added Finnish translations for the afkkick plugin (thanks MisterOizo!)
