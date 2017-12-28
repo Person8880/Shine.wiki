@@ -1,4 +1,13 @@
 ## Workshop addon changelog
+### Revision 273 - 28/12/17
+#### Shuffle Improvements
+- Team preferences can now be explicitly specified by players.
+- When shuffling, a history of previous rounds indicating which players got to play the team they prefer is used to determine an overall score for how satisfied players are with their teams. If there are more players unhappy than happy, the final teams will be swapped entirely (i.e. marine becomes alien and vice-versa).
+
+#### AFK Tracking
+- Player AFK state is now always tracked, regardless of player count/round state. However, no action will be taken until the minimum player count/correct round state is reached.
+- When the minimum player count/correct round state is reached, any player that has been AFK for greater than the warn/kick time will be warned/kicked immediately, rather than starting from 0 AFK time.
+
 ### Revision 272 - 10/12/17
 #### AFK Kick
 - Can now specify separate warn actions for players that have partial immunity (through `sh_afk_partial`), and no immunity.
