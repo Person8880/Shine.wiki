@@ -9,19 +9,19 @@ lua/shine/extensions
 In this folder, place all the plugins you want to add. Run your mod alongside the main Shine mod and your plugins will be loaded.
 
 ## Shared and client side plugins
-New to revision 85, Shine now supports the loading of plugin files on the client as well as the server. For current server side plugins, no change is necessary. However, plugins that need a client side part need to be created differently.
+Shine supports the loading of plugin files on the client as well as the server.
 
 Server side only:
 
-- extensions/pluginname.lua
+- `extensions/pluginname.lua`
 
 Shared/client side:
 
-- extensions/pluginname/client.lua - This is only loaded on the client.
-- extensions/pluginname/shared.lua - This is loaded on both the server and the client.
-- extensions/pluginname/server.lua - This is only loaded on the server.
+- `extensions/pluginname/client.lua` - This is only loaded on the client.
+- `extensions/pluginname/shared.lua` - This is loaded on both the server and the client.
+- `extensions/pluginname/server.lua` - This is only loaded on the server.
 
-You do not need all three of those files, but at least one of shared.lua and client.lua must be present to load on the client.
+You do not need all three of those files, but at least one of `shared.lua` and `client.lua` must be present to load on the client.
 
 ### A basic example plugin is available here:
 It shows the structure of a shared plugin and basic usage of a datatable.
@@ -41,9 +41,9 @@ How a plugin is loaded depends on which state(s) it is using.
 4. Run `Plugin:Initialise()`, if this returns true, the plugin is assumed to have loaded successfully.
 
 ### Shared plugins, (i.e plugins with a shared.lua file)
-1. Load the shared.lua file in the plugin's folder.
+1. Load the `shared.lua` file in the plugin's folder.
 2. Check to make sure the plugin registered itself.
-3. On the server, load server.lua if it exists, with the global value `Plugin` set to the table registered in the shared.lua file. On the client, load client.lua if it exists, with the global value `Plugin` set to the table registered in the shared.lua file.
+3. On the server, load `server.lua` if it exists, with the global value `Plugin` set to the table registered in the `shared.lua` file. On the client, load `client.lua` if it exists, with the global value `Plugin` set to the table registered in the `shared.lua` file.
 
 The load process then stops here, and waits for the server to confirm that the plugin is set to enabled in the server's config. If it is, then the last two steps of the load process are:
 
@@ -53,33 +53,33 @@ The load process then stops here, and waits for the server to confirm that the p
 ### Client only plugins (i.e plugins with only a client.lua file)
 1. Load the client.lua file in the plugin's folder.
 2. Wait to be told to enable. A client side command can be used to enable the plugin.
-3. Enabling works as before, running `Plugin:LoadConfig()` if `Plugin.HasConfig = true` and returning `Plugin:Initialise()`.
+3. Enabling works as before, running `Plugin:LoadConfig()` if `Plugin.HasConfig = true` and then running `Plugin:Initialise()`.
 
 ## Important variables
-At the top of the plugin's file, you need to make the plugin's table. For shared plugins, you should create the plugin table in the shared.lua file. It will then get passed to the other two files.
+At the top of the plugin's file, you need to make the plugin's table. For shared plugins, you should create the plugin table in the `shared.lua` file. It will then get passed to the other two files.
 
-Following this, you can define the plugin's version server side for when people use sh_listplugins. This is optional, it will default to "1.0".
+Following this, you can define the plugin's version. This version is displayed by the `sh_listplugins` command, and is also used to perform config migrations. It will default to `"1.0"`.
 
-Next you need to decide if the plugin is going to have a config file or not. If it will, you need to define Plugin.HasConfig = true. Configs work on both the server and the client side, so you can have config files for each. If you want separate files for each side, then define the config names in the server.lua and client.lua files instead of in shared.lua.
+Next you need to decide if the plugin is going to have a config file or not. If it will, you need to define `Plugin.HasConfig = true`. Configs work on both the server and the client side, so you can have config files for each.
 
 ```lua
 local Plugin = {}
-Plugin.Version = "1.0"
+Plugin.Version = "1.0" -- The plugin's (config) version
 
-Plugin.HasConfig = true --Does this plugin have a config file?
-Plugin.ConfigName = "Example.json" --What's the name of the file?
-Plugin.DefaultConfig = { --What's the default config setup?
+Plugin.HasConfig = true -- Does this plugin have a config file?
+Plugin.ConfigName = "Example.json" -- What's the name of the file?
+Plugin.DefaultConfig = { -- What's the default config setup?
     DoYouLikeCake = true
 }
-Plugin.CheckConfig = true --Should we check for missing/unused entries when loading?
-Plugin.CheckConfigTypes = true --Should we check the types of values in the config to make sure they match our default's types?
+Plugin.CheckConfig = true -- Should we check for missing/unused entries when loading?
+Plugin.CheckConfigTypes = true -- Should we check the types of values in the config to make sure they match our default's types?
 
-Plugin.DefaultState = false --Should the plugin be enabled when it is first added to the config?
+Plugin.DefaultState = false -- Should the plugin be enabled when it is first added to the config?
 
-Plugin.NS2Only = false --Set to true to disable the plugin in NS2: Combat if you want to use the same code for both games in a mod.
+Plugin.NS2Only = false -- Set to true to disable the plugin in NS2: Combat if you want to use the same code for both games in a mod.
 ```
 
-You can also load configs from the web or some other method, you will need to create your own Plugin:LoadConfig() function which will override the default. This function is called before Initialise and should not depend on anything other than the file it is loading from.
+If you wish to use a different config loading method than the default, you will need to create your own `Plugin:LoadConfig()` function which will override the default. This function is called before `Initialise` and should not depend on anything else in the plugin.
 
 ## Inter-Plugin conflicts
 If you know your plugin will interfere with another plugin, then you can tell Shine to unload either your plugin or the other plugin. The tournament mode plugin uses this to unload the pregame and readyroom plugins automatically when enabled.
@@ -88,11 +88,11 @@ To define conflicts:
 
 ```lua
 Plugin.Conflicts = {
-    --Which plugins should we force to be disabled if they're enabled and we are?
+    -- Which plugins should we force to be disabled if they're enabled and we are?
     DisableThem = {
          "mapvote"
     },
-    --Which plugins should force us to be disabled if they're enabled and we are?
+    -- Which plugins should force us to be disabled if they're enabled and we are?
     DisableUs = {
          "tournamentmode"
     }
@@ -111,7 +111,7 @@ Initialise is called after loading the plugin's config, so you can freely access
 
 ```lua
 function Plugin:Initialise()
-    --Example of how to assert a condition when loading a plugin.
+    -- Example of how to assert a condition when loading a plugin.
     if not Shine.Config.EnableLogging then return false, "logging must be enabled." end 
 
     self.Count = 0
@@ -128,7 +128,7 @@ If you have more to cleanup, then you will want to define the function and call 
 
 ```lua
 function Plugin:Cleanup()
-    --Cleanup your extra stuff like data etc.
+    -- Cleanup your extra stuff like data etc.
     self.Count = nil
     self.BaseClass.Cleanup( self )
 end
@@ -142,10 +142,10 @@ Finally, at the very bottom of the file after defining everything, you need to r
 Shine:RegisterExtension( "example", Plugin )
 ```
 
-If you are making a **shared** plugin with a shared.lua file, you **must** register the plugin in the shared.lua file. It will then pass the table you've registered here to the client.lua and server.lua files as the global `Plugin` value.
+If you are making a **shared** plugin with a `shared.lua` file, you **must** register the plugin in the `shared.lua` file. It will then pass the table you've registered here to the `client.lua` and `server.lua` files as the global `Plugin` value.
 
 ## Hooking with plugins
-Although you can use Shine.Hook.Add() to hook, there's a much nicer way to hook with plugins. Simply take the Shine hook name you want to hook into, and make a method with the same name on the plugin's table.
+Although you can use `Shine.Hook.Add()` to hook, there's a much nicer way to hook with plugins. Simply take the Shine hook name you want to hook into, and make a method with the same name on the plugin's table.
 
 ```lua
 function Plugin:Think( DeltaTime )
@@ -153,12 +153,12 @@ function Plugin:Think( DeltaTime )
 end
 ```
 
-This will automatically be hooked to Shine's 'Think' hook, which is NS2's 'UpdateServer' hook on the server, and the 'UpdateClient' hook on the client. When the plugin is defined as enabled, this hook is ran. When the plugin is defined as disabled, it is not. There's no need to remove or add hooks in Initialise or Cleanup, it's all handled for you.
+This will automatically be hooked to Shine's 'Think' hook, which is NS2's 'UpdateServer' hook on the server, and the 'UpdateClient' hook on the client. When the plugin is defined as enabled, this hook is ran. When the plugin is defined as disabled, it is not. There's no need to remove or add hooks in `Initialise` or `Cleanup`, it's all handled for you.
 
-Plugin hooks take priority over hooks registered with Shine.Hook.Add(), apart from certain key hooks.
+Plugin hooks take priority over hooks registered with `Shine.Hook.Add()`, apart from certain key hooks.
 
 ## Adding console/chat commands
-Console and chat commands are a breeze to add. The way I like to do it is create them in a Plugin:CreateCommands() function, but feel free to make them where you want.
+Console and chat commands are a breeze to add. The way I like to do it is create them in a `Plugin:CreateCommands()` function, but feel free to make them where you want.
 
 ```lua
 function Plugin:CreateCommands()
@@ -170,12 +170,12 @@ function Plugin:CreateCommands()
 end
 ```
 
-Commands created using `Plugin:BindCommand()` will be removed for you on plugin unload providing you didn't define `Plugin:Cleanup()` or you call the base class cleanup in it (see the Plugin:Cleanup() section above).
+Commands created using `Plugin:BindCommand()` will be removed for you on plugin unload providing you didn't define `Plugin:Cleanup()` or you call the base class cleanup in it (see the `Plugin:Cleanup()` section above).
 
 I cover the console/chat command system in [greater detail here.](https://github.com/Person8880/Shine/wiki/Console-command-system)
 
 ## Plugin inheritance
-New to revision 157, plugins can now inherit values from another plugin, allowing for easier development of plugins that do similar things. Plugins can even inherit in a chain, there's nothing stopping you from inheriting from a plugin that also inherits.
+Plugins can inherit values from another plugin, allowing for easier development of plugins that do similar things. Plugins can even inherit in a chain, there's nothing stopping you from inheriting from a plugin that also inherits.
 
 To inherit from another plugin, you need to pass a third table argument to `Shine:RegisterExtension()` as follows:
 
@@ -192,7 +192,7 @@ Sometimes you might want to ignore some specific functions/values from the paren
 ```lua
 Shine:RegisterExtension( "myawesomeplugin", Plugin, {
     Base = "baseplugin",
-    --This plugin will not use the ClientConnect or ClientDisconnect functions from the parent plugin.
+    -- This plugin will not use the ClientConnect or ClientDisconnect functions from the parent plugin.
     BlacklistKeys = {
         ClientConnect = true,
         ClientDisconnect = true
@@ -207,7 +207,7 @@ Alternatively, you can set a specific whitelist of keys so that the plugin only 
 ```lua
 Shine:RegisterExtension( "myawesomeplugin", Plugin, {
     Base = "baseplugin",
-    --This plugin will ONLY use the ClientConnect and ClientDisconnect functions from the parent plugin.
+    -- This plugin will ONLY use the ClientConnect and ClientDisconnect functions from the parent plugin.
     WhitelistKeys = {
         ClientConnect = true,
         ClientDisconnect = true
