@@ -1,6 +1,6 @@
 ## Workshop addon changelog
 ### Revision 274 - 08/01/17
-- Fixed shuffling not ignoring commanders when player team satisfaction was low.
+- Fixed shuffling not ignoring commanders when player team satisfaction is low.
 
 ### Revision 273 - 28/12/17
 #### Shuffle Improvements
