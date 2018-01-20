@@ -1,5 +1,22 @@
 ## Workshop addon changelog
-### Revision 274 - 08/01/17
+### Revision 275 - 20/01/18
+#### Adverts
+* Adverts can now use templates to avoid repeating colours in messages.
+* Adverts can now have a coloured prefix.
+* Adverts can now be triggered on certain events, such as a round starting, as well as having a cycle.
+* Adverts may be filtered by map/game state.
+
+#### Vote Menu
+* When voting, buttons will show a tick on the button if you have already voted.
+* The "Map Vote" button now displays a counter for the current number of votes to change the map.
+
+#### Config
+* Fixed web configs not properly validating/migrating data.
+* Added a recursive config check option for plugins, which checks all values in the default config except arrays and explicitly ignored tables using `Shine.IgnoreWhenChecking()`.
+* Added `OnWebConfigReloaded` event for plugins.
+* Improved the output format of configs when they are updated to make it more readable.
+
+### Revision 274 - 08/01/18
 - Fixed shuffling not ignoring commanders when player team satisfaction is low.
 
 ### Revision 273 - 28/12/17
