@@ -12,7 +12,7 @@
 
 #### Config
 * Fixed web configs not properly validating/migrating data.
-* Added a recursive config check option for plugins, which checks all values in the default config except arrays and explicitly ignored tables using `Shine.IgnoreWhenChecking()`.
+* Added a recursive config check option (`CheckConfigRecursively`) for plugins, which checks all values in the default config except arrays and explicitly ignored tables using `Shine.IgnoreWhenChecking()`.
 * Added `OnWebConfigReloaded` event for plugins.
 * Improved the output format of configs when they are updated to make it more readable.
 
