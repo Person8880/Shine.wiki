@@ -73,6 +73,7 @@ Plugin.DefaultConfig = { -- What's the default config setup?
 }
 Plugin.CheckConfig = true -- Should we check for missing/unused entries when loading?
 Plugin.CheckConfigTypes = true -- Should we check the types of values in the config to make sure they match our default's types?
+Plugin.CheckConfigRecursively = false -- Should we check sub-table's values for missing/unused entries too?
 
 Plugin.DefaultState = false -- Should the plugin be enabled when it is first added to the config?
 
