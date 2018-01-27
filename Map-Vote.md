@@ -11,7 +11,7 @@ All players are also given access to the vote menu. If you bind a key to **sh_vo
 
 Vote menu:
 
-![Vote Menu](https://www.dropbox.com/s/meafo16q8840n1z/shinevotemenu.jpg?dl=1)
+![Vote Menu](/images/shinevotemenu.jpg)
 
 ## Default Config
 The default config looks something like this:
@@ -186,7 +186,7 @@ To define a minimum and/or maximum player count required for a map, you need to 
 ```json
 {
   "mode": "order",
-  "maps": [ 
+  "maps": [
     "ns2_biodome",
     "ns2_docking",
     "ns2_mineshaft",
@@ -209,7 +209,7 @@ Alongside player counts, you can also restrict maps to only be permitted if they
 ```json
 {
   "mode": "order",
-  "maps": [ 
+  "maps": [
     "ns2_biodome",
     "ns2_docking",
     "ns2_mineshaft",
@@ -233,7 +233,7 @@ To define a round or time limit for specific maps, you again need to edit your "
 ```json
 {
   "mode": "order",
-  "maps": [ 
+  "maps": [
     "ns2_biodome",
     "ns2_docking",
     "ns2_mineshaft",
@@ -257,7 +257,7 @@ This "chance" value should be a number between 0 and 1. The default value for a 
 ```json
 {
   "mode": "order",
-  "maps": [ 
+  "maps": [
     "ns2_biodome",
     "ns2_docking",
     "ns2_mineshaft",
@@ -279,7 +279,7 @@ If you want to set a cycle of vote options, then add the following to your MapCy
 ```json
 {
   "mode": "order",
-  "maps": [ 
+  "maps": [
     "ns2_biodome",
     "ns2_docking",
     "ns2_mineshaft",

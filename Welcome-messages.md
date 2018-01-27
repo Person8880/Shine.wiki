@@ -3,7 +3,7 @@ The welcome messages plugin displays custom messages when certain players join t
 
 Welcome messages will look something like this:
 
-![Advert Message](https://www.dropbox.com/s/nn2tz70yg5ewqyi/shinemessage.png?dl=1)
+![Advert Message](/images/shinemessage.png)
 
 ## Config
 The default config should look something like this:

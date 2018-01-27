@@ -3,15 +3,15 @@ The adverts plugin displays short messages in a defined interval.
 
 An advert will look something like this:
 
-![Advert](https://www.dropbox.com/s/edz96wrjln5frsa/shineadvert.png?dl=1)
+![Advert](/images/shineadvert.png)
 
 ## Config
 The default config looks something like this:
 
 ```json
 {
-    "Adverts": [ 
-        { 
+    "Adverts": [
+        {
           "Message": "Welcome to Natural Selection 2.",
           "Template": "ChatNotification"
         },
