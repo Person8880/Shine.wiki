@@ -9,7 +9,7 @@ The default config file should look something like this:
     "TimeBetweenUse": 30,
     "DistanceToCheck": 6,
     "MinTime": 5,
-    "DelayBeforeMovingInSeconds": 3
+    "DelayBeforeMovingInSeconds": 0
 }
 ```
 
