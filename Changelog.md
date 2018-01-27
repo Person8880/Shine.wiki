@@ -1,4 +1,15 @@
 ## Workshop addon changelog
+### Revision 276 - 27/01/18
+#### AFK Kick
+* Time resetting behaviour can now be configured to one of 3 modes:
+  * `STRICT` - the existing mode, where time is only reduced with activity, not reset.
+  * `LENIENT_FOR_SPECTATORS` - equivalent to the old `LenientModeForSpectators` option, resets time for spectator activity, but still applies strict tracking to non-spectators.
+  * `LENIENT` - resets time for any player activity.
+
+#### Unstuck
+* The plugin will no longer unstick players that are trapped in bone walls.
+* Added the `DelayBeforeMovingInSeconds` option, which allows for enforcing a delay between a player using the unstuck command and them being moved. If the player moves between this delay they will not be unstuck.
+
 ### Revision 275 - 20/01/18
 #### Adverts
 * Adverts can now use templates to avoid repeating colours in messages.
