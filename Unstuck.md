@@ -8,7 +8,8 @@ The default config file should look something like this:
 {
     "TimeBetweenUse": 30,
     "DistanceToCheck": 6,
-    "MinTime": 5
+    "MinTime": 5,
+    "DelayBeforeMovingInSeconds": 3
 }
 ```
 
@@ -19,6 +20,7 @@ The file should be called "Unstuck.json" and should be placed in the directory d
 |TimeBetweenUse|Determines how long (in seconds) a player must wait between successful uses of the unstuck command before being able to use it again.|
 |DistanceToCheck|Determines how far around the player to look for a spawn location.|
 |MinTime|Determines how long (in seconds) a player must wait between failed unstuck attempts.|
+|DelayBeforeMovingInSeconds|How long to force players to remain stationary after using the unstuck command before they will be moved.|
 
 ## Commands
 |Command|Chat Command|Arguments|Description|
