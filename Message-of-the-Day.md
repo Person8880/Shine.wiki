@@ -5,7 +5,7 @@ Players with access to **sh_showmotd** will not be shown the MotD on connect.
 
 The HTML MotD will look like this (obviously loading your set URL instead):
 
-![MotD Window](/images/shinehtmlmotd.jpg)
+![MotD Window](images/shinehtmlmotd.jpg)
 
 ## Config
 The default config file should look something like this:
