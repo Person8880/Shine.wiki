@@ -3,7 +3,7 @@ The adverts plugin displays short messages in a defined interval.
 
 An advert will look something like this:
 
-![Advert](../images/shineadvert.png)
+![Advert](images/shineadvert.png)
 
 ## Config
 The default config looks something like this:
