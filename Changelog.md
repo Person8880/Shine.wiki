@@ -1,4 +1,17 @@
 ## Workshop addon changelog
+### Revision 277 - 03/02/18
+#### Reserved Slots
+* Added new `SlotType` option. Can be either:
+  * `PLAYABLE` - the existing behaviour.
+  * `ALL` - treats all slots as a single max player limit, including spectator slots. This allows for reserving spectator slots.
+
+#### Map Vote
+* The end of map vote now blocks vanilla votes that would interfere or not function correctly while it is ongoing.
+
+#### Other
+* Changed the error message when attempting to vote kick a player that has a higher immunity to state they cannot be targeted.
+* Fixed a few issues with datatables.
+
 ### Revision 276 - 27/01/18
 #### AFK Kick
 * Time resetting behaviour can now be configured to one of 3 modes:
