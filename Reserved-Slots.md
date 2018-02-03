@@ -26,7 +26,8 @@ The default config will look something like this:
 ```json
 {
     "Slots": 2,
-    "TakeSlotInstantly": true
+    "TakeSlotInstantly": true,
+    "SlotType": "PLAYABLE"
 }
 ```
 
@@ -36,6 +37,7 @@ The file should be called "ReservedSlots.json" and should be placed in the direc
 |------|-----------|
 |Slots|Determines how many slots to hold as reserved.|
 |TakeSlotInstantly|Determines whether a player with reserved slot access instantly uses up a reserved slot when they join, even if the server is not full.|
+|SlotType|Determines which slots should be reserved. Can be either:<ul><li>`PLAYABLE` - reserves non-spectator slots only.</li><li>`ALL` - reserves both player and spectator slots, starting from spectator slots.</li></ul>
 
 ## Commands
 
