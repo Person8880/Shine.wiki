@@ -1,4 +1,24 @@
 ## Workshop addon changelog
+### Revision 277 - 24/02/18
+#### AFK Kick
+* Fixed spectators in first person being warned/kicked unfairly.
+
+#### Chatbox
+* Added auto-completion of location and player names. Press the tab key to cycle through available completions, and hold shift to cycle in reverse order.
+  * You may use the start of words, acronyms and abbreviations (e.g. xroads, ops), as well as a more loose containment match.
+  * For example, typing `dc` and pressing tab could complete the location named `Data Core`, or typing `xr` may complete `Crossroads`.
+
+#### Tournament Mode
+* Fixed a script error when a player rejoins the game.
+
+#### Vote All Talk
+* Added a [new plugin](https://github.com/Person8880/Shine/wiki/Vote-All-Talk) named `votealltalk` which adds a vote to enable or disable global all talk.
+
+#### Other
+* `TextEntry` objects can now have an auto-completion handler added to them. See the chatbox plugin for an example.
+* Plugins can now declare dependencies on other plugins being enabled by adding a `DependsOnPlugins` field, which should be a list of names of plugins that must be enabled to allow the given plugin to be enabled.
+* Fixed generated configs (created when a plugin has no config file) not having the plugin's version added to them.
+
 ### Revision 277 - 03/02/18
 #### Reserved Slots
 * Added new `SlotType` option. Can be either:
