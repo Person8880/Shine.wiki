@@ -1,7 +1,7 @@
 ## Overview
 The vote all talk plugin allows players to vote to enable/disable global all talk.
 
-Note that this plugin requires the `basecommands` plugin to be enabled.
+Note that this plugin requires the `basecommands` plugin to be enabled. When a vote passes it will permanently change the all talk state until either another vote passes, or an admin changes it.
 
 ## Config
 The default config file should look something like this:
