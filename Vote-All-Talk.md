@@ -1,0 +1,33 @@
+## Overview
+The vote all talk plugin allows players to vote to enable/disable global all talk.
+
+Note that this plugin requires the `basecommands` plugin to be enabled.
+
+## Config
+The default config file should look something like this:
+
+```json
+{
+    "NotifyOnVote": true,
+    "PercentNeeded": 0.6,
+    "VoteSettings": {
+        "AFKTimeInSeconds": 60,
+        "ConsiderAFKPlayersInVotes": true
+    },
+    "VoteTimeoutInSeconds": 60
+}
+```
+
+The file should be called “VoteAllTalk.json” and should be placed in the directory defined as your plugin config directory (default is config://shine/plugins).
+
+|Option|Description|
+|------|-----------|
+|NotifyOnVote|Whether to display votes to all players.|
+|PercentNeeded|The percentage of the total players needing to vote in order for the vote to pass.|
+|VoteSettings|Allows for controlling whether AFK players are considered in votes. Set `ConsiderAFKPlayersInVotes` to `false` to prevent AFK players from counting towards the total votes. 
+|VoteTimeoutInSeconds|After this many seconds with no votes, the vote count is reset to 0 if it never passed.|
+
+## Commands
+|Command|Chat Command|Arguments|Description|
+|-------|------------|---------|-----------|
+|sh_votealltalk|!votealltalk|N/A|Votes to enable or disable all talk.|
