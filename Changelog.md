@@ -1,5 +1,5 @@
 ## Workshop addon changelog
-### Revision 277 - 24/02/18
+### Revision 278 - 24/02/18
 #### AFK Kick
 * Fixed spectators in first person being warned/kicked unfairly.
 
