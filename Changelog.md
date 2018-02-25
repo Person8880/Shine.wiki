@@ -16,6 +16,7 @@
 
 #### Other
 * `TextEntry` objects can now have an auto-completion handler added to them. See the chatbox plugin for an example.
+* Multi-select lists (such as the admin menu's player list) now require holding either `ctrl` or `shift` to select multiple rows.
 * Plugins can now declare dependencies on other plugins being enabled by adding a `DependsOnPlugins` field, which should be a list of names of plugins that must be enabled to allow the given plugin to be enabled.
 * Fixed generated configs (created when a plugin has no config file) not having the plugin's version added to them.
 
