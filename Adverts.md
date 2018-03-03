@@ -35,7 +35,13 @@ The default config looks something like this:
             "Type": "chat"
         }
     },
-    "TriggeredAdverts": {},
+    "TriggeredAdverts": {
+        "START_OF_ROUND": [
+            {
+                "Message": "May the best team win!"
+            }
+        ]
+    },
     "__Version": "2.0"
 }
 ```
@@ -46,7 +52,7 @@ Option | Description
 ------ | -----------
 Adverts | A list of message cycles. See [the cycle options](#cycle-options) below.
 Templates | Defines named template adverts, whose values will be used on every advert with a matching `Template` value. Note that adverts may individually override template values.
-TriggeredAdverts | Defines a list of adverts that are triggered by certain events. These must include a `Trigger` value, which may be one of: <ul><li>`COUNTDOWN`</li><li>`START_OF_ROUND`</li><li>`END_OF_ROUND`</li><li>`MARINE_VICTORY`</li><li>`ALIEN_VICTORY`</li><li>`DRAW`</li></ul>
+TriggeredAdverts | Defines adverts that are triggered by certain events. These must be defined under a trigger name, which may be one of: <ul><li>`COUNTDOWN`</li><li>`START_OF_ROUND`</li><li>`END_OF_ROUND`</li><li>`MARINE_VICTORY`</li><li>`ALIEN_VICTORY`</li><li>`DRAW`</li></ul>
 
 ### Cycle Options
 
