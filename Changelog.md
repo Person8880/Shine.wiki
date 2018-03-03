@@ -2,13 +2,14 @@
 ### Revision 279 - 03/03/18
 #### Adverts
 * Fixed map filters not being applied.
-* It is now possible to specify multiple cycles of adverts.
-* Cycles can now have start/stop triggers.
-* Cycles can now have looping disabled so that they only display their advert list once.
-* Cycles can now have a default template.
-* Messages can now use multiple templates, with earlier templates overriding later ones.
-* Messages/templates can now specify their own delays to override a cycle's default interval.
-* Messages/templates can now specify a team filter to show the message only to players in the given team(s).
+* Improvements:
+  * It is now possible to specify multiple cycles of adverts.
+  * Cycles can now have start/stop triggers.
+  * Cycles can now have looping disabled so that they only display their advert list once.
+  * Cycles can now have a default template.
+  * Messages can now use multiple templates, with earlier templates overriding later ones.
+  * Messages/templates can now specify their own delays to override a cycle's default interval.
+  * Messages/templates can now specify a team filter to show the message only to players in the given team(s).
 * For more information, see [the wiki page](https://github.com/Person8880/Shine/wiki/Adverts).
 
 #### AFK Kick
