@@ -54,7 +54,7 @@ These options are available to cycles defined under `Adverts`.
 
 Option | Description | Example
 ------ | ----------- | -------
-DefaultTemplate | Sets the default template to apply to all messages in the cycle. Avoids having to repeat the `Template` key on each message.
+DefaultTemplate | Sets the default template to apply to all messages in the cycle. Avoids having to repeat the `Template` key on each message. | `"DefaultTemplate": "ChatNotification"`
 InitialDelayInSeconds | Determines how long to delay the first message when the cycle is first started. This will only apply on the first loop of a cycle, once it repeats the message's normal delay will be used. | `"InitialDelayInSeconds": 0`
 IntervalInSeconds | Determines how much time (in seconds) between messages by default. Individual messages may override this using `DelayInSeconds`. | `"IntervalInSeconds": 60"
 Messages | An array of messages to be displayed as part of the cycle. These will be displayed in order unless `RandomiseOrder` is set to `true`.
