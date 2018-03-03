@@ -12,16 +12,21 @@ The default config looks something like this:
 {
     "Adverts": [
         {
-          "Message": "Welcome to Natural Selection 2.",
-          "Template": "ChatNotification"
-        },
-        {
-          "Message": "This server is running the Shine administration mod.",
-          "Template": "ChatNotification"
+            "DefaultTemplate": "ChatNotification",
+            "IntervalInSeconds": 60,
+            "Loop": true,
+            "Messages": [
+                {
+                  "Message": "Welcome to Natural Selection 2."
+                },
+                {
+                  "Message": "This server is running the Shine administration mod."
+                }
+            ],
+            "RandomiseOrder": false
         }
     ],
-    "Interval": 60,
-    "RandomiseOrder": false,
+    "LogLevel": "Info",
     "Templates": {
         "ChatNotification": {
             "Colour": [ 255, 255, 255 ],
@@ -30,7 +35,8 @@ The default config looks something like this:
             "Type": "chat"
         }
     },
-    "TriggeredAdverts": []
+    "TriggeredAdverts": {},
+    "__Version": "2.0"
 }
 ```
 
@@ -38,13 +44,26 @@ The file should be called "Adverts.json" and should be placed in the directory d
 
 Option | Description
 ------ | -----------
-Adverts | A list of messages. If `RandomiseOrder` is false, they are displayed in the order they are defined. Otherwise, each cycle through the messages will have a randomised order.
-Interval | Determines how much time (in seconds) between messages.
-RandomiseOrder | Sets whether messages should be displayed in a random order, or in sequence.
+Adverts | A list of message cycles. See [the cycle options](#cycle-options) below.
 Templates | Defines named template adverts, whose values will be used on every advert with a matching `Template` value. Note that adverts may individually override template values.
 TriggeredAdverts | Defines a list of adverts that are triggered by certain events. These must include a `Trigger` value, which may be one of: <ul><li>`COUNTDOWN`</li><li>`START_OF_ROUND`</li><li>`END_OF_ROUND`</li><li>`MARINE_VICTORY`</li><li>`ALIEN_VICTORY`</li><li>`DRAW`</li></ul>
 
-## Advert Options
+### Cycle Options
+
+These options are available to cycles defined under `Adverts`.
+
+Option | Description | Example
+------ | ----------- | -------
+DefaultTemplate | Sets the default template to apply to all messages in the cycle. Avoids having to repeat the `Template` key on each message.
+InitialDelayInSeconds | Determines how long to delay the first message when the cycle is first started. This will only apply on the first loop of a cycle, once it repeats the message's normal delay will be used. | `"InitialDelayInSeconds": 0`
+IntervalInSeconds | Determines how much time (in seconds) between messages by default. Individual messages may override this using `DelayInSeconds`. | `"IntervalInSeconds": 60"
+Messages | An array of messages to be displayed as part of the cycle. These will be displayed in order unless `RandomiseOrder` is set to `true`.
+RandomiseOrder | Sets whether messages should be displayed in a random order, or in sequence. | `"RandomiseOrder": false`
+Loop | Sets whether to loop the message cycle, or run the cycle only once. | `"Loop": true`
+StartedBy | An optional array of trigger names that will start this cycle. Available triggers are the same as those for `TriggeredAdverts` listed above, but also including `STARTUP` to indicate that the cycle should be automatically started. | `"StartedBy": [ "START_OF_ROUND" ]`
+StoppedBy | An optional array of trigger names that will stop this cycle. Triggers are the same as `StartedBy`. | `"StoppedBy": [ "END_OF_ROUND" ]`
+
+### Advert Options
 Adverts should be a table with the keys listed below. Templates can be used to define the colours/prefix etc. for many adverts in one place.
 A template can provide any of the available options for an advert, but adverts may also override any of these values individually if desired.
 
@@ -72,4 +91,5 @@ Position | If `Type` is `csay`, then one of `bottom` or `top` to control where o
 Maps | A whitelist of maps that the advert can be displayed on. | `"Maps": { "ns2_docking": true }`
 ExcludedMaps | A blacklist of maps that the message should not be displayed on. | `"ExcludedMaps": { "ns2_docking": true }`
 GameState | The gamestate(s) to allow the message to display under. Only applies to cycle adverts.<br>May be either a single state or a list of states, whose values may be: <ul><li>`NotStarted`</li><li>`WarmUp`</li><li>`PreGame`</li><li>`Countdown`</li><li>`Started`</li><li>`Team1Won`</li><li>`Team2Won`</li><li>`Draw`</li></ul> | `"GameState": [ "WarmUp", "NotStarted" ]`
-Trigger | The trigger to display the advert for. Only applies to adverts in the `TriggeredAdverts` list. | `"Trigger": "START_OF_ROUND"`
+Team | The team(s) to display the message to. May be one of: <ul><li>`MARINE`</li><li>`ALIEN`</li><li>`READY_ROOM`</li><li>`SPECTATOR`</li></ul> | `"Team": [ "ALIEN", "MARINE" ]`
+DelayInSeconds | The time to wait after the previous message has been displayed before displaying this message. | `"DelayInSeconds": 30`
