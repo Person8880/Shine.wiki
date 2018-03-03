@@ -1,4 +1,28 @@
 ## Workshop addon changelog
+### Revision 279 - 03/03/18
+#### Adverts
+* Fixed map filters not being applied.
+* It is now possible to specify multiple cycles of adverts.
+* Cycles can now have start/stop triggers.
+* Cycles can now have looping disabled so that they only display their advert list once.
+* Cycles can now have a default template.
+* Messages can now use multiple templates, with earlier templates overriding later ones.
+* Messages/templates can now specify their own delays to override a cycle's default interval.
+* Messages/templates can now specify a team filter to show the message only to players in the given team(s).
+* For more information, see [the wiki page](https://github.com/Person8880/Shine/wiki/Adverts).
+
+#### AFK Kick
+* The AFK prefix will now only show on the scoreboard and not interfere with auto-complete or the admin menu.
+
+#### Base Commands
+* Added a new command, `sh_slotsummary`, to display a summary of player slot usage in the console.
+
+#### Map Vote
+* The "Map Vote" button now opens the voting page when clicked during a map vote, rather than displaying an error message.
+
+#### Reserved Slots
+* Fixed reserved slots being consumed by spectators when `TakeSlotsInstantly` is enabled and `SlotType` is `PLAYABLE`.
+
 ### Revision 278 - 24/02/18
 #### AFK Kick
 * Fixed spectators in first person being warned/kicked unfairly.
