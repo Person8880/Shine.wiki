@@ -60,6 +60,7 @@ sh_loadplugin | N/A | \<plugin\> | Loads or reloads the given plugin.
 sh_unloadplugin | N/A | \<plugin\> | Unloads the given plugin.
 sh_listplugins | N/A | N/A | Lists all enabled plugins.
 sh_reloadusers | N/A | N/A | Reloads user data.
+sh_slotsummary | N/A | N/A | Prints a summary of player/spectator/reserved slot usage to the console.
 sh_luarun | !luarun | \<lua\> | Runs the given Lua code on the server. Be careful with this.
 sh_rcon | !rcon | \<command\> | Runs the given command in the server console.
 sh_password | !password | \<password\> | Sets the server password.
