@@ -12,6 +12,7 @@ The default config file should look something like this:
     "Delay": 1,
     "OnlyCheckOnStarted": false,
     "IgnoreSpectators": false,
+    "CheckSteamOverlay": true,
     "KickOnConnect": false,
     "KickTimeIsAFKThreshold": 0.25,
     "MarkPlayersAFK": true,
@@ -41,6 +42,7 @@ MovementDelaySeconds | Sets the number of seconds after a player is warned befor
 Delay | Controls how long (in minutes) after a player joins the plugin should wait before starting to check them.
 OnlyCheckOnStarted | Controls whether to check only when a game is in progress, or all the time.
 IgnoreSpectators | Sets whether to exclude spectators from AFK checks.
+CheckSteamOverlay | Sets whether to treat players with their Steam overlay open as AFK.
 KickOnConnect | When true, players who are AFK past the kick time will not be kicked until the server is full and a new player tries to join.
 KickTimeIsAFKThreshold | When a player has been AFK for `KickTime * KickTimeIsAFKThreshold`, they will be marked as AFK on the scoreboard.
 MarkPlayersAFK | Sets whether to mark players as AFK on the scoreboard or not.
