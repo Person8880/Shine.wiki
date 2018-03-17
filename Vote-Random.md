@@ -82,7 +82,7 @@ The file should be called “VoteRandom.json” and should be placed in the dire
 |StandardDeviationTolerance|This value controls how much of an increase in the difference between the standard deviation of the teams is allowed when the difference in averages can be lowered but the difference between standard deviations cannot.|
 |AverageValueTolerance|This value controls how much of a difference between the two team's average skill value is considered good enough to stop switching players. Set to a value greater than 0 to enable. **This is not a guarantee that teams will be this amount of skill apart.**|
 |VoteTimeout|After this many seconds with no votes, the vote count is reset to 0 if it never passed.|
-|AlwaysEnabled|Forces teams to be shuffled at the start of each round and disables the vote.|
+|AlwaysEnabled|Forces teams to be shuffled at the start of each round and changes the vote to instead disable automatic shuffling for the next round if it passes.|
 |IgnoreCommanders|Sets whether to ignore commanders when sorting.|
 |IgnoreSpectators|Sets whether to ignore spectators when sorting.|
 |BlockAfterTime|If set to a value greater than 0, it will block votes for shuffling teams after this many minutes into a round.|
