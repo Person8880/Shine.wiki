@@ -1,4 +1,27 @@
 ## Workshop addon changelog
+### Revision 280 - 17/03/18
+#### AFK Kick
+* Checking the Steam overlay can now be disabled using the config option `CheckSteamOverlay = false`.
+
+#### Chatbox
+* Opening the chatbox in team chat will now change the background colour slightly to reflect the team you are on. This should help make it clearer when it has been opened in team chat mode vs. global chat.
+
+#### Map Vote
+* The map vote menu may now be opened automatically for players when a map vote starts using the config option `ForceMenuOpenOnMapVote = true`.
+  * The menu will not open if a game is in progress or about to start.
+  * Clients may override this behaviour in the client config menu or using the `sh_mapvote_onvote` command in the console.
+
+#### Vote Shuffle
+* Implemented an improved team optimisation pass that produces much more balanced teams compared to the old method in most cases.
+  * The optimisation process will pick the best team composition from the old and new methods.
+  * The new method is unaffected by the `StandardDeviationTolerance` option. This option should be considered deprecated.
+  * The behaviour of `AverageValueTolerance` remains unchanged.
+* When forcing shuffles with `AlwaysEnabled = true`, the vote will now be to disable the automatic shuffle for the next round start. If it is disabled, it can still be voted back to enabled again as long as the round doesn't start.
+
+#### Welcome Messages
+* Join and leave messages for specific players can now [have their own colour, prefix and prefix colour](https://github.com/Person8880/Shine/wiki/Welcome-messages#message-format).
+* The config is no longer used to track which players have had their message displayed across map changes. This has been moved to a separate file to prevent the config being constantly changed by the server.
+
 ### Revision 279 - 03/03/18
 #### Adverts
 * Fixed map filters not being applied.
