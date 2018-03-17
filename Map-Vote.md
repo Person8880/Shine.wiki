@@ -63,6 +63,7 @@ The default config looks something like this:
     "MaxOptions": 4,
     "VoteLength": 2,
     "ShowVoteChoices": true,
+    "ForceMenuOpenOnMapVote": false,
     "MaxNominationsPerPlayer": 3,
     "Constraints": {
         "MapVote": {
@@ -127,6 +128,7 @@ NextMapVote|The percentage of the way through the current map the next map vote 
 MaxOptions|Maximum number of maps to provide as voting options per vote.
 VoteLength|Time in minutes a map vote should last before determining the winner.
 ShowVoteChoices|Determines whether to broadcast when a player makes a choice in the vote.
+ForceMenuOpenOnMapVote|Determines whether to force the vote menu open when a vote starts and there is no round in progress. Clients may override this setting.
 MaxNominationsPerPlayer|Determines the maximum amount of maps an individual player is allowed to nominate per vote.
 Constraints|Determines the rules for starting/ending votes.<ul><li>`StartVote` controls the minimum number of players required to allow players to start a map vote (`MinPlayers`), and the number required to vote for one in order for it to start (`MinVotesRequired`).</li><li>`MapVote` controls the number of votes required to pass a player-initiated vote (`MinVotesRequired`), and the number of votes that will finish it early (`MinVotesToFinish`).</li><li>`NextMapVote` controls the number of votes required to pass an end-of-map vote (`MinVotesRequired`), and the number of votes that will finish it early (`MinVotesToFinish`).</li></ul>Each entry can be either:<ul><li>`ABSOLUTE` - an exact amount of players</li><li>`PERCENT` - a percentage of the total players</li></ul>
 VoteSettings|Allows for controlling whether AFK players are considered in map votes. Set `ConsiderAFKPlayersInVotes` to `false` to prevent AFK players from counting towards the total votes. `AFKTimeInSeconds` controls how long a player should be AFK before they are no longer counted.
