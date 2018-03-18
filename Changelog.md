@@ -1,4 +1,7 @@
 ## Workshop addon changelog
+### Revision 281 - 18/03/18
+* Fixed a minor script error when joining a server during a map vote.
+
 ### Revision 280 - 17/03/18
 #### AFK Kick
 * Checking the Steam overlay can now be disabled using the config option `CheckSteamOverlay = false`.
