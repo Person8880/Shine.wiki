@@ -47,12 +47,12 @@ Transformation | Action
 `{Value:Lower}` | Lowercases the value, including many non-ASCII characters.
 `{Value:Format:FormatString}` | Performs `string.format( FormatString, Value )`. For example, `{Value:Format:%.2f}` would format the value as a number with 2 decimal places.
 `{Value:Abs}` | Returns the absolute value of the given number.
-`{Value:BoolToPhrase:Text if true|Text if false}` | Takes a boolean, and outputs `Text if true` if the boolean is true, or `Text if false` if it is false.
+`{Value:BoolToPhrase:Text if true\|Text if false}` | Takes a boolean, and outputs `Text if true` if the boolean is true, or `Text if false` if it is false.
 `{Value:TeamName:captials singular}` | Takes a team number, and outputs the canonical name associated with it. Adding `capitals` capitalises the first letter, and adding `singular` returns a non-plural version (e.g. `marine team` instead of `marines`). For example, a team number of 1 and `{Value:TeamName:capitals}` outputs `Marines`.
-`{Value:Pluralise:Text if value is 1|Text if value is not 1}` | See the above section on plural rules.
+`{Value:Pluralise:Text if value is 1\|Text if value is not 1}` | See the above section on plural rules.
 `{Value:Duration:Text if duration is 0}` | Transforms the given value (taken to be a time in seconds) into a pretty string. If `Text if duration is 0` is provided, then this will be output if the value is 0. For example, in `enGB`, `Value = 60` would result in `1 minute`.
 `{Value:NonZero:Text if value is not 0}` | Outputs `Text if value is not 0` if the given value is not 0. Otherwise outputs nothing.
-`{Value:Sign:Text if negative|Text if non-negative}` | Outputs `Text if negative` if the value is less than 0, otherwise outputs `Text if non-negative`.
+`{Value:Sign:Text if negative\|Text if non-negative}` | Outputs `Text if negative` if the value is less than 0, otherwise outputs `Text if non-negative`.
 `{Value:Translation:source}` | Outputs the translated value associated with the input translation key, and optionally from the given source. Source can either be a plugin's name (e.g. `voterandom`), or `Core` to be taken from the core strings.
 
 ## Testing your translations
