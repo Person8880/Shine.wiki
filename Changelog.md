@@ -1,4 +1,8 @@
 ## Workshop addon changelog
+### Revision 282 - 25/03/18
+* Fixed edge cases that would result in the cursor disappearing when becoming a commander if menus were open at the time of entry.
+* Fixed edge cases where menus would remain on the screen without a mouse cursor when leaving a command structure.
+
 ### Revision 281 - 18/03/18
 * Fixed a minor script error when joining a server during a map vote.
 
