@@ -1,4 +1,16 @@
 ## Workshop addon changelog
+### Revision 283 - 01/04/18
+#### Chatbox
+* Fixed text potentially wrapping badly on lower resolutions.
+* Fixed the history always scrolling to the bottom when opened, regardless of previous scroll state.
+* Fixed changing the size of the chatbox always re-opening it in global chat mode regardless of the previous mode.
+
+#### Shuffle
+* Improved automatic team assignment logic when teams are blocked to better determine which team a new player should be placed on.
+
+#### General
+* Votes will now pass when a player leaving causes the total required votes to equal the total votes cast, rather than requiring another vote.
+
 ### Revision 282 - 25/03/18
 * Fixed edge cases that would result in the cursor disappearing when becoming a commander if menus were open at the time of entry.
 * Fixed edge cases where menus would remain on the screen without a mouse cursor when leaving a command structure.
