@@ -123,7 +123,7 @@ Maps|If GetMapsFromMapCycle is false, then this is the list of maps that can be 
 ForcedMaps|These maps will always be an option in a map vote.
 DontExtend|Maps in this table ignore the AlwaysExtend setting and are never allowed to be extended.
 IgnoreAutoCycle|These maps will not be cycled to unless they were voted as the next map.
-ExcludeLastMaps|Sets how many previous maps to exclude from map votes.<ul><li>`Min` - the minimum number of previous maps to exclude.</li><li>`Max` - the maximum number of previous maps to exclude.</li><li>UseStrictMatching - whether to treat maps with the same base name as equal when removing previous maps (e.g. `ns2_veil` and `ns2_veil_five`).</ul>At least `Min` will always be excluded, even if it brings the total below the desired number of choices. However, the `Max` may not always be removed if there are not enough choices remaining.
+ExcludeLastMaps|Sets how many previous maps to exclude from map votes.<ul><li>`Min` - the minimum number of previous maps to exclude.</li><li>`Max` - the maximum number of previous maps to exclude.</li><li>`UseStrictMatching` - whether to treat maps with the same base name as equal when removing previous maps (e.g. `ns2_veil` and `ns2_veil_five`).</ul>At least `Min` will always be excluded, even if it brings the total below the desired number of choices. However, the `Max` may not always be removed if there are not enough choices remaining.
 
 ### Voting options
 
