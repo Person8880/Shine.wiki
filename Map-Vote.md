@@ -37,19 +37,25 @@ The default config looks something like this:
       "ns2_descent": true
     },
     "GetMapsFromMapCycle": true,
-    "ExcludeLastMaps": 0,
+    "ExcludeLastMaps": {
+        "Min": 0,
+        "Max": 0,
+        "UseStrictMatching": true
+    },
 
     "AllowExtend": true,
-    "ExtendTime": 15,
+    "ExtendTimeInMinutes": 15,
     "AlwaysExtend": true,
+    "MaxExtends": 1,
+    "ConsiderSimilarMapsAsExtension": false,
 
     "MaxRevotes": 1,
     "ChooseRandomOnTie": true,
     "TieFails": false,
 
-    "VoteDelay": 10,
-    "ChangeDelay": 10,
-    "ForceChange": 60,
+    "VoteDelayInMinutes": 10,
+    "ChangeDelayInSeconds": 10,
+    "ForceChangeWhenSecondsLeft": 60,
 
     "CycleOnEmpty": false,
     "EmptyPlayerCount": 0,
@@ -58,10 +64,10 @@ The default config looks something like this:
 
     "EnableNextMapVote": true,
     "EnableRTV": true,
-    "NextMapVote": 1,
-    "MaxExtends": 1,
+    "BlockAfterRoundTimeInMinutes": 0,
+    "NextMapVoteMapTimeFraction": 1,
     "MaxOptions": 4,
-    "VoteLength": 2,
+    "VoteLengthInMinutes": 1,
     "ShowVoteChoices": true,
     "ForceMenuOpenOnMapVote": false,
     "MaxNominationsPerPlayer": 3,
@@ -100,7 +106,8 @@ The default config looks something like this:
     "VoteSettings": {
       "AFKTimeInSeconds": 60,
       "ConsiderAFKPlayersInVotes": true
-    }
+    },
+    "__Version": "1.10"
 }
 ```
 
@@ -116,7 +123,7 @@ Maps|If GetMapsFromMapCycle is false, then this is the list of maps that can be 
 ForcedMaps|These maps will always be an option in a map vote.
 DontExtend|Maps in this table ignore the AlwaysExtend setting and are never allowed to be extended.
 IgnoreAutoCycle|These maps will not be cycled to unless they were voted as the next map.
-ExcludeLastMaps|Sets how many previous maps to exclude from map votes.
+ExcludeLastMaps|Sets how many previous maps to exclude from map votes.<ul><li>`Min` - the minimum number of previous maps to exclude.</li><li>`Max` - the maximum number of previous maps to exclude.</li><li>UseStrictMatching - whether to treat maps with the same base name as equal when removing previous maps (e.g. `ns2_veil` and `ns2_veil_five`).</ul>At least `Min` will always be excluded, even if it brings the total below the desired number of choices. However, the `Max` may not always be removed if there are not enough choices remaining.
 
 ### Voting options
 
@@ -124,9 +131,10 @@ Option | Description
 ------ | -----------
 EnableNextMapVote|Decides whether to hold a vote for the next map.
 EnableRTV|Decides whether to allow players to 'rock the vote' (vote to change the map at any time).
-NextMapVote|The percentage of the way through the current map the next map vote should be held. For example, a value of 0.5 with a 30 minute map time would display the vote after 15 minutes. The default value is 1, which will hold the next map vote at the end of the map rather than after a fixed time.
+BlockAfterRoundTimeInMinutes|If greater than 0, sets how long in minutes after a round start to block player-initiated map votes.
+NextMapVoteMapTimeFraction|The percentage of the way through the current map the next map vote should be held. For example, a value of 0.5 with a 30 minute map time would display the vote after 15 minutes. The default value is 1, which will hold the next map vote at the end of the map rather than after a fixed time.
 MaxOptions|Maximum number of maps to provide as voting options per vote.
-VoteLength|Time in minutes a map vote should last before determining the winner.
+VoteLengthInMinutes|Time in minutes a map vote should last before determining the winner.
 ShowVoteChoices|Determines whether to broadcast when a player makes a choice in the vote.
 ForceMenuOpenOnMapVote|Determines whether to force the vote menu open when a vote starts and there is no round in progress. Clients may override this setting.
 MaxNominationsPerPlayer|Determines the maximum amount of maps an individual player is allowed to nominate per vote.
@@ -144,9 +152,9 @@ MaxRevotes|If both TieFails and ChooseRandomOnTie are false, then a revote is ca
 
 Option | Description
 ------ | -----------
-ChangeDelay|Time in seconds after a map vote before changing the map.
-VoteDelay|Time in minutes after a map change or failed vote before allowing another vote.
-ForceChange|Time in seconds left in the current map which should force a change to the next one. The default of 60 means that if a round ends with less than 1 minute remaining, the map will change.
+ChangeDelayInSeconds|Time in seconds after a map vote before changing the map.
+VoteDelayInMinutes|Time in minutes after a map change or failed vote before allowing another vote.
+ForceChangeWhenSecondsLeft|Time in seconds left in the current map which should force a change to the next one. The default of 60 means that if a round ends with less than 1 minute remaining, the map will change.
 
 ### Extending map options
 
@@ -156,6 +164,7 @@ AllowExtend|Sets whether to allow the current map into the vote or not.
 AlwaysExtend|Sets whether to always have the current map as a vote option.
 ExtendTime|Time in minutes to extend the current map if it is chosen as the next map.
 MaxExtends|Maximum number of times the current map can be extended before it is no longer an option.
+ConsiderSimilarMapsAsExtension|Whether to treat maps with the same base name as an extension of the current map (and thus exclude them when extension is not permitted).
 
 ### Empty map cycling options
 
