@@ -10,9 +10,9 @@ The default config file should look something like this:
     "MinPlayers": 10,
     "MovementDelaySeconds": 0,
     "Delay": 1,
+    "SampleIntervalInSeconds": 0.25,
     "OnlyCheckOnStarted": false,
     "IgnoreSpectators": false,
-    "CheckSteamOverlay": true,
     "KickOnConnect": false,
     "KickTimeIsAFKThreshold": 0.25,
     "MarkPlayersAFK": true,
@@ -26,7 +26,8 @@ The default config file should look something like this:
     "Leniency": {
         "NoImmunity": "STRICT",
         "PartialImmunity": "STRICT"
-    }
+    },
+    "__Version": "1.9"
 }
 ```
 
@@ -40,9 +41,9 @@ KickTime | Controls how long (in minutes) a player has to be AFK before being ki
 MinPlayers | Controls how many players should be present in the server before starting to kick AFK players.
 MovementDelaySeconds | Sets the number of seconds after a player is warned before any move actions are applied to them.
 Delay | Controls how long (in minutes) after a player joins the plugin should wait before starting to check them.
+SampleIntervalInSeconds | Controls how frequent movement should be sampled. Lower values will potentially be more costly to server performance with higher player counts, but result in more accurate tracking.
 OnlyCheckOnStarted | Controls whether to check only when a game is in progress, or all the time.
 IgnoreSpectators | Sets whether to exclude spectators from AFK checks.
-CheckSteamOverlay | Sets whether to treat players with their Steam overlay open as AFK.
 KickOnConnect | When true, players who are AFK past the kick time will not be kicked until the server is full and a new player tries to join.
 KickTimeIsAFKThreshold | When a player has been AFK for `KickTime * KickTimeIsAFKThreshold`, they will be marked as AFK on the scoreboard.
 MarkPlayersAFK | Sets whether to mark players as AFK on the scoreboard or not.
