@@ -56,6 +56,7 @@ The default config looks something like this:
     "VoteDelayInMinutes": 10,
     "ChangeDelayInSeconds": 10,
     "ForceChangeWhenSecondsLeft": 60,
+    "VoteTimeoutInSeconds": 60,
 
     "CycleOnEmpty": false,
     "EmptyPlayerCount": 0,
@@ -155,6 +156,7 @@ Option | Description
 ChangeDelayInSeconds|Time in seconds after a map vote before changing the map.
 VoteDelayInMinutes|Time in minutes after a map change or failed vote before allowing another vote.
 ForceChangeWhenSecondsLeft|Time in seconds left in the current map which should force a change to the next one. The default of 60 means that if a round ends with less than 1 minute remaining, the map will change.
+VoteTimeoutInSeconds|After this many seconds with no votes, the vote count is reset to 0 if it never passed.
 
 ### Extending map options
 
