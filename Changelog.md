@@ -1,4 +1,24 @@
 ## Workshop addon changelog
+### Revision 284 - 08/04/18
+#### AFK Kick
+* Removed Steam overlay checking due to the game not always seeing the correct Steam overlay state.
+* Improved performance by sampling move commands rather than checking them all. Use the `SampleIntervalInSeconds` to set how frequently to sample move commands.
+
+#### Chatbox
+* Added option to always scroll to the bottom when opening the chatbox.
+
+#### Map Vote
+* Added `BlockAfterRoundTimeInMinutes` option to block map votes after a given number of minutes in a round have passed.
+* Added `ExcludeLastMaps.UseStrictMatching` option to determine whether to strictly match previous map names when removing them from vote options. If `false`, then maps such as `ns2_veil` and `ns2_veil_five` are considered equal and thus if either were previously played they will exclude each other.
+* Added `ConsiderSimilarMapsAsExtension` option to determine if maps named similarly to the current map should be blocked from being vote options when extension of the current map is denied.
+* Added `VoteTimeoutInSeconds` option to allow votes to initiate a map vote to time-out if players stop voting to change the map.
+
+#### General
+* Improved performance of the hook system.
+* Improved performance of UTF-8 parsing.
+* Removed some unnecessary `Think` hooks in `basecommands` and `mapvote`.
+* Added `LinkedList` type, and changed `Queue` to use a more simplified approach.
+
 ### Revision 283 - 01/04/18
 #### Chatbox
 * Fixed text potentially wrapping badly on lower resolutions.
@@ -7,6 +27,10 @@
 
 #### Shuffle
 * Improved automatic team assignment logic when teams are blocked to better determine which team a new player should be placed on.
+
+#### Vote Surrender
+* Fixed votes not being reset correctly.
+* Prevented multiple surrender votes from passing simultaneously.
 
 #### General
 * Votes will now pass when a player leaving causes the total required votes to equal the total votes cast, rather than requiring another vote.
