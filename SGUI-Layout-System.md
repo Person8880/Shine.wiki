@@ -20,8 +20,10 @@ local AutoSize = UnitVector( Percentage( 100 ), 5 )
 The default set of single-value units are:
 
 * `Absolute` - Represents an absolute value. Does not change the input value.
+* `Auto` - Represents automatic sizing based on the contents of the element. This requires the control using it to implement `GetContentSizeForAxis( Axis )` (see the `auto_sizable_text.lua` mixin for an example).
 * `GUIScaled` - Takes the input, and calls `GUIScale()` on it when being computed.
 * `HighResScaled` - When the screen resolution is larger than 1080p, this will call `GUIScale()` on the value when being computed. If the screen resolution is 1080p or less, it just returns the value with no scaling.
+* `Max` - Returns the maximum value out of all units it is constructed with. Allows for defining constraints on sizes, such as the maximum width out of two auto-sized buttons.
 * `Scaled` - Takes a value and a scale. When computed, returns `Value * Scale`.
 * `Percentage` - Represents a percentage based on the size of the parent. That is, `Percentage( 80 )` would represent 80% of the parent's size.
 
@@ -43,7 +45,8 @@ The parameters table should look something like this:
     Margin = Spacing( 0, 0, 0, 0 ), -- Sets the space between this layout and other elements of its parent layout.
     Padding = Spacing( 0, 0, 0, 0 ), -- Sets how much space to add inside the layout.
     Parent = Element, -- Sets the layout's parent element.
-    Fill = true -- Sets whether the layout should fill the space of its container, if omitted this defaults to true.
+    Fill = true, -- Sets whether the layout should fill the space of its container, if omitted this defaults to true.
+    Alignment = SGUI.LayoutAlignment.MIN -- Sets the alignment of this layout. Applies only if the layout is nested inside another layout.
 }
 ```
 To assign a layout to an SGUI control, just use
@@ -69,9 +72,9 @@ would set the control to take 100% of the layout width, and be `GUIScale( 32 )` 
 If you do not set a control to fill or have an automatic size, then it will not have its size altered by the layout.
 
 ## Alignment
-Layouts also support alignment. There are currently two forms of alignment for layouts, `MIN` and `MAX`. For vertical, `MIN` means the element will be positioned from the top, while `MAX` means it will be positioned from the bottom. For horizontal, `MIN` means the left and `MAX` means the right.
+Layouts also support alignment. There are currently 3 forms of alignment for layouts, `MIN`, `MAX` and `CENTRE`. For vertical, `MIN` means the element will be positioned from the top, while `MAX` means it will be positioned from the bottom. For horizontal, `MIN` means the left and `MAX` means the right. `CENTRE` starts from the middle of the given direction, aligning elements symmetrically around the central point.
 
-To set a control's alignment:
+To set a control or layout's alignment:
 ```lua
 Control:SetAlignment( SGUI.LayoutAlignment.MIN )
 ```
