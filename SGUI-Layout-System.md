@@ -21,6 +21,8 @@ The default set of single-value units are:
 
 * `Absolute` - Represents an absolute value. Does not change the input value.
 * `Auto` - Represents automatic sizing based on the contents of the element. This requires the control using it to implement `GetContentSizeForAxis( Axis )` (see the `auto_sizable_text.lua` mixin for an example).
+  * Buttons and labels implement this by returning the width/height of their text.
+  * Text entries implement this for the Y-axis by returning the height of the font they are configured with.
 * `GUIScaled` - Takes the input, and calls `GUIScale()` on it when being computed.
 * `HighResScaled` - When the screen resolution is larger than 1080p, this will call `GUIScale()` on the value when being computed. If the screen resolution is 1080p or less, it just returns the value with no scaling.
 * `Max` - Returns the maximum value out of all units it is constructed with. Allows for defining constraints on sizes, such as the maximum width out of two auto-sized buttons.
