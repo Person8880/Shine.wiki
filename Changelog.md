@@ -1,4 +1,38 @@
 ## Workshop addon changelog
+### Revision 285 - 28/04/18
+#### Admin Menu
+* The admin menu has been overhauled to make it more useful.
+  * Notifications will be displayed when errors occur or actions are performed, rather than displaying in the chat or the console.
+  * The size has been increased slightly to allow lists to display more at once.
+  * The menu now scales correctly at resolutions larger than 1920x1080.
+* Commands tab:
+  * Buttons are now disabled until player(s) are selected. Commands that apply to only one player will be disabled when selecting multiple.
+  * Players are now sorted by team, then name by default.
+  * Added command buttons to ban players from the server or commanding to avoid needing to go into the respective ban tab.
+  * Fixed applying commands to bots always choosing a random bot. Commands will now properly apply to the selected bot(s).
+* Bans/Comm Bans tab:
+  * Data is now paginated, allowing much easier navigation and avoiding the list having excessive entries. Use the forward/back buttons, or click the page number to edit it.
+  * Bans can now be filtered using the search box at the top of the tab.
+  * Hovering over a ban entry will display more information (the duration, date issued and reason if available).
+* Plugins tab:
+  * Plugin state is now displayed using coloured icons rather than text to make it easier to read.
+
+#### Base Commands
+* Vanilla `pregamealltalk` will now be automatically disabled if `AllTalkPreGame` is enabled.
+* The "All talk is enabled" text will now persist if global all talk is enabled and no longer misleadingly state it is disabled when a game is about to start.
+* Fixed the "All talk is enabled" text overlapping the inventory at the bottom of the screen. It will now hide itself when the inventory is temporarily visible, and move itself to the top of the screen if the inventory is configured to be permanently visible.
+* It is no longer possible to gag bots.
+
+#### Map Vote
+* Fixed players not always being moved into the ready room at the end of a map due to changed behaviour in NS2 build 322.
+
+#### Vote Shuffle
+* Added `!forceshuffle` and `sh_forceshuffle` aliases to the `sh_enablerandom` command.
+
+#### General
+* Command notifications will now always be sent to the player that executed the command, even when `NotifyOnCommand` is disabled.
+* Improved error messages when targeting Steam IDs where the player is on the server. It will now use their name rather than their Steam ID in this case.
+
 ### Revision 284 - 08/04/18
 #### AFK Kick
 * Removed Steam overlay checking due to the game not always seeing the correct Steam overlay state.
