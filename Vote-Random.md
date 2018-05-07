@@ -69,7 +69,8 @@ The default config file should look like this:
     "VoteSettings": {
       "AFKTimeInSeconds": 60,
       "ConsiderAFKPlayersInVotes": true
-    }
+    },
+    "__Version": "2.3"
 }
 ```
 
