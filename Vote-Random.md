@@ -41,6 +41,11 @@ The default config file should look like this:
         "MaxHistoryRounds": 5,
         "MinRoundLengthToRecordInSeconds": 300
     },
+    "VoteConstraints": {
+        "MinPlayerFractionToConstrain": 0.9,
+        "MinAverageDiffToAllowShuffle": 0,
+        "MinStandardDeviationDiffToAllowShuffle": 0
+    },
     "VotePassActions": {
         "InGame": {
             "DurationInMinutes": 15,
@@ -90,6 +95,7 @@ The file should be called “VoteRandom.json” and should be placed in the dire
 |HighlightTeamSwaps|If set to true, players that switch teams will have a pulsing background on the scoreboard for 10 seconds after the team change.|
 |DisplayStandardDeviations|If set to true and the sorting mode is Hive skill, then the standard deviation of Hive skill values for Marines and Aliens will be displayed on the scoreboard.|
 |TeamPreferences|Controls how to track players that get to play their preferred team. This is used to attempt to give every player a fair chance at playing the team they want to by remembering who got to play on the team they wanted after a round.<ul><li>`MaxHistoryRounds` - determines how many rounds to record.</li><li>`MinRoundLengthToRecordInSeconds` - the minimum time a round must be played before team preferences are recorded.</li></ul>|
+|VoteConstraints|Controls when a shuffle vote should be permitted. Note that this only applies to the `HIVE` mode. <ul><li>`MinPlayerFractionToConstrain` - the fraction of players required to be on playing teams before constraints will be applied.</li><li>`MinAverageDiffToAllowShuffle` - if the difference in average skill exceeds this amount, voting is permitted.</li><li>`MinStandardDeviationDiffToAllowShuffle` - if the difference in standard deviation of skill exceeds this amount, and this amount is greater than 0, voting is permitted.</li></ul>
 |VotePassActions|Controls how a shuffle should be applied after a successful vote. The behaviour may be configured for votes that pass before a game has started (`PreGame`) and for votes that pass during a game (`InGame`).<ul><li>`ShufflePolicy` - determines when to apply the shuffle. May be one of:<ul><li>`INSTANT` - immediately when the vote passes (will also reset the round if one is in-progress)</li><li>`END_OF_PERIOD` - when the current game state ends (i.e. the in-progress round ends, or a new round starts)</li><li>`NEXT_ROUND` - when the next round begins</li></ul><li>`EnforcementPolicy` - how to enforce the teams (if at all). Available values are:<ul><li>`ASSIGN_PLAYERS` - auto-assign players onto teams</li><li>`BLOCK_TEAMS` - block players from switching teams</li></li><li>`EnforcementDurationType` - determines how long to enforce any restrictions defined in the `EnforcementPolicy`. Available values are:<ul><li>`NONE` - do not enforce anything</li><li>`TIME` - use the provided `DurationInMinutes` to enforce for the given time after the shuffle is applied</li><li>`PERIOD` - enforce for the entire period after the shuffle is applied (e.g. if the teams shuffle at the start of a round, then enforcement will last until the round ends)</li></li></ul>
 |VoteSettings|Allows for controlling whether AFK players are considered in votes. Set `ConsiderAFKPlayersInVotes` to `false` to prevent AFK players from counting towards the total votes. `AFKTimeInSeconds` controls how long a player should be AFK before they are no longer counted.|
 
