@@ -1,4 +1,15 @@
 ## Workshop addon changelog
+### Revision 286 - 12/05/18
+#### Admin Menu
+* Fixed script error when the bans tab has never been opened and a ban is being added through the commands tab.
+
+#### Base Commands
+* Added a hook for other mods/plugins to change the position and visibility of the "All talk is enabled" text to better fit extra HUD elements.
+
+#### Vote Shuffle
+* Added `VoteConstraints` configuration options to constrain when a vote can occur based on the current difference in average skill and optionally standard deviation of skill.
+* Fixed bots showing up in `sh_teamstats`.
+
 ### Revision 285 - 28/04/18
 #### Admin Menu
 * The admin menu has been overhauled to make it more useful.
