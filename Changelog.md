@@ -1,4 +1,15 @@
 ## Workshop addon changelog
+### Revision 287 - 05/06/18
+#### AFK Kick
+* Improved the message displayed when a player is warned and the server has less than `MinPlayers` connected. It will now inform them that they will be kicked only if they exceed `KickTime` and the number of players reaches `MinPlayers`.
+* The plugin now overrides the vanilla AFK timer to ensure infantry portals know when players are AFK.
+
+#### Vote Shuffle
+* Team statistics for `sh_teamstats` and vote constraints are now cached to improve performance in certain cases.
+
+#### Other
+* Added a rate limit to command execution. This can be changed with the `MaxCommandsPerSecond` option in the base config.
+
 ### Revision 286 - 12/05/18
 #### Admin Menu
 * Fixed script error when the bans tab has never been opened and a ban is being added through the commands tab.
