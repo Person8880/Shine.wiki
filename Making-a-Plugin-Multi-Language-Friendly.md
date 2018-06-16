@@ -125,11 +125,10 @@ function Plugin:SetupDataTable()
         }
     }
 
-    -- Setup some command notifications, note the table.Copy, as command notification messages automatically gain
-    -- the "AdminName" field.
+    -- Setup some command notifications.
     self:AddNetworkMessages( "AddTranslatedMessage", {
         -- Creates two translated messages, both having values MessageTypes.MessageType1, with keys "TRANSLATION_1" and "TRANSLATION_2".
-        [ table.Copy( MessageTypes.MessageType1 ) ] = {
+        [ MessageTypes.MessageType1 ] = {
             "TRANSLATION_1", "TRANSLATION_2"
         }
     } )
