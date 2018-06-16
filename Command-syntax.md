@@ -14,7 +14,7 @@ If you need to include quotes in the value, escape them with a `\` before the qu
     sh_kick "Name \"with quotes\"" Reason here.
 
 ## Targeting yourself
-If you have a strange name or part (or all) of it is shared with another player, it can often be annoying to try and apply a command to yourself. Shine allows you to target yourself with ^.
+If you have a strange name or part (or all) of it is shared with another player, it can often be annoying to try and apply a command to yourself. Shine allows you to target yourself with `^`.
 
 For example,
 
@@ -23,13 +23,22 @@ For example,
 would put you onto a random team.
 
 ## Targeting a specific NS2/Steam ID
-The default targeting will look through game ID, NS2/Steam ID and name to target (in that order). If you want to be sure of who you are targeting, you can use $<ID> to target a specific Steam/NS2 ID.
+The default targeting will look through  NS2/Steam ID, game ID and name to target (in that order). If you want to be sure of who you are targeting, you can use `$<ID>` to target a specific Steam/NS2 ID.
 
 For example,
 
     sh_forcerandom $123456
 
 would put the player with NS2 ID 123456 onto a random team.
+
+## Targeting a specific game ID
+As an alternative to targeting by Steam ID, you can also use `#<ID>` to target a specific game ID.
+
+For example,
+
+    sh_forcerandom #12
+
+would put the player with game ID 12 onto a random team.
 
 ## Teams
 For commands that require you to specify a team, just use 'alien' or 'marine' or any variation of them (as long as it's a single word). Shine will sort out the team number stuff for you so you don't have to know that Aliens are team 2 and Marines are team 1.
