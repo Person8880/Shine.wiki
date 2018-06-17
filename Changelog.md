@@ -1,4 +1,14 @@
 ## Workshop addon changelog
+### Revision 288 - 17/06/18
+#### Admin Menu
+* Fixed being unable to permanently gag players using the admin menu.
+
+#### Vote Shuffle
+* Fixed the new team skill icon overlapping the standard deviation values on the scoreboard.
+
+#### Other
+* Player matching in commands now favours Steam ID over game ID when provided a number. Use `#<ID>` to target by game ID specifically.
+
 ### Revision 287 - 05/06/18
 #### AFK Kick
 * Improved the message displayed when a player is warned and the server has less than `MinPlayers` connected. It will now inform them that they will be kicked only if they exceed `KickTime` and the number of players reaches `MinPlayers`.
