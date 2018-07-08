@@ -1,7 +1,7 @@
 ## Workshop addon changelog
 ### Revision 289 - 08/07/18
 #### AFK Kick
-* Any activity now immediately prevents a player from being eligible for kicking when using `KickOnConnect` when using strict mode, rather than requiring activity relative to the time AFK.
+* Any activity now immediately prevents a player from being eligible for kicking when using `KickOnConnect` and strict mode, rather than requiring activity relative to the time AFK.
 * Fixed a rare script error when attempting to move players into spectate/ready room.
 
 ### Revision 288 - 17/06/18
