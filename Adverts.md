@@ -40,9 +40,15 @@ The default config looks something like this:
             {
                 "Message": "May the best team win!"
             }
+        ],
+        "SYSTEM_TIME": [
+            {
+                "Message": "It's 06:00!",
+                "TriggerTimes": [ "06:00" ]
+            }
         ]
     },
-    "__Version": "2.0"
+    "__Version": "2.1"
 }
 ```
 
@@ -52,7 +58,7 @@ Option | Description
 ------ | -----------
 Adverts | A list of message cycles. See [the cycle options](#cycle-options) below.
 Templates | Defines named template adverts, whose values will be used on every advert with a matching `Template` value. Note that adverts may individually override template values.
-TriggeredAdverts | Defines adverts that are triggered by certain events. These must be defined under a trigger name, which may be one of: <ul><li>`COUNTDOWN`</li><li>`START_OF_ROUND`</li><li>`END_OF_ROUND`</li><li>`MARINE_VICTORY`</li><li>`ALIEN_VICTORY`</li><li>`DRAW`</li></ul>
+TriggeredAdverts | Defines adverts that are triggered by certain events. These must be defined under a trigger name, which may be one of: <ul><li>`COUNTDOWN`</li><li>`START_OF_ROUND`</li><li>`END_OF_ROUND`</li><li>`MARINE_VICTORY`</li><li>`ALIEN_VICTORY`</li><li>`DRAW`</li><li>`SYSTEM_TIME`</li></ul>
 
 ### Cycle Options
 
@@ -67,7 +73,9 @@ Messages | An array of messages to be displayed as part of the cycle. These will
 RandomiseOrder | Sets whether messages should be displayed in a random order, or in sequence. | `"RandomiseOrder": false`
 Loop | Sets whether to loop the message cycle, or run the cycle only once. | `"Loop": true`
 StartedBy | An optional array of trigger names that will start this cycle. Available triggers are the same as those for `TriggeredAdverts` listed above, but also including `STARTUP` to indicate that the cycle should be automatically started. | `"StartedBy": [ "START_OF_ROUND" ]`
+StartTriggerConfig | When using `SYSTEM_TIME` triggers, this should be a map of trigger type to its configuration. | `"StartTriggerConfig": { "SYSTEM_TIME": { "TriggerTimes": [ "06:00" ] } }`
 StoppedBy | An optional array of trigger names that will stop this cycle. Triggers are the same as `StartedBy`. | `"StoppedBy": [ "END_OF_ROUND" ]`
+StopTriggerConfig | Same as `StartTriggerConfig`, except providing configuration for stopping triggers. | `"StopTriggerConfig ": { "SYSTEM_TIME": { "TriggerTimes": [ "06:05" ] } }`
 
 ### Advert Options
 Adverts should be a table with the keys listed below. Templates can be used to define the colours/prefix etc. for many adverts in one place.
@@ -99,3 +107,4 @@ ExcludedMaps | A blacklist of maps that the message should not be displayed on. 
 GameState | The gamestate(s) to allow the message to display under. Only applies to cycle adverts.<br>May be either a single state or a list of states, whose values may be: <ul><li>`NotStarted`</li><li>`WarmUp`</li><li>`PreGame`</li><li>`Countdown`</li><li>`Started`</li><li>`Team1Won`</li><li>`Team2Won`</li><li>`Draw`</li></ul> | `"GameState": [ "WarmUp", "NotStarted" ]`
 Team | The team(s) to display the message to. May be one of: <ul><li>`MARINE`</li><li>`ALIEN`</li><li>`READY_ROOM`</li><li>`SPECTATOR`</li></ul> | `"Team": [ "ALIEN", "MARINE" ]`
 DelayInSeconds | The time to wait after the previous message has been displayed before displaying this message. | `"DelayInSeconds": 30`
+TriggerTimes | When an advert is under `SYSTEM_TIME` in `TriggeredAdverts`, this is the list of dates/times to display the advert. | `"TriggerTimes": [ "06:00" ]`
