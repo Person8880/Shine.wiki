@@ -1,4 +1,11 @@
 ## Workshop addon changelog
+### Revision 290 - 22/07/18
+#### Adverts
+* Advert cycles can now be [started/stopped at specific system times/dates](https://github.com/Person8880/Shine/issues/698#issuecomment-406803808) using the `SYSTEM_TIME` trigger type.
+
+#### Misc
+* Fixed chat commands accepting too many possible characters to be triggered. They can now only be triggered by either `!` or `/`.
+
 ### Revision 289 - 08/07/18
 #### AFK Kick
 * Any activity now immediately prevents a player from being eligible for kicking when using `KickOnConnect` and strict mode, rather than requiring activity relative to the time AFK.
