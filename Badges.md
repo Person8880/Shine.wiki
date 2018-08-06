@@ -31,8 +31,8 @@ You can also assign badges to users individually. It works the same as for group
 },
 ```
 
-## Assigning badges to rows (for the Badges+ mod)
-To assign badges to rows, use the following format for the "Badges" table:
+## Assigning badges to columns
+To assign badges to columns, use the following format for the "Badges" table:
 
 ```json
 "Badges": {
@@ -47,10 +47,10 @@ To assign badges to rows, use the following format for the "Badges" table:
 }
 ```
 
-where the number index is the badge row, and each row contains a list of badges in it. You can assign up to 10 rows, with 5 being the middle (default) row.
+where the number index is the badge column, and each column contains a list of badges in it. You can assign up to 10 columns, with 5 being the middle (default) column.
 
 ### Using a master table
-If you want to always have certain badges live on certain rows, you can set a master table of badge rows in `UserConfig.json` as follows:
+If you want to always have certain badges live on certain columns, you can set a master table of badge columns in `UserConfig.json` as follows:
 
 ```json
 {
@@ -79,4 +79,30 @@ If you want to always have certain badges live on certain rows, you can set a ma
     ...
 }
 ```
-In this example, `ExampleGroup1` will have `badge1` on their first row, and `badge2` on their second, while `ExampleGroup2` will have `badge1` on their first row and `badge3` on their third row.
+In this example, `ExampleGroup1` will have `badge1` on their first column, and `badge2` on their second, while `ExampleGroup2` will have `badge1` on their first column and `badge3` on their third column.
+
+### Forcing Badges
+
+To force members of a group or individual users to have specific badges, add a `ForcedBadges` table to the user/group entry. Each key corresponds to a badge column.
+
+For example:
+```json
+{
+    "Users": {
+        "123456": {
+            "ForcedBadges": {
+            	"5": "clawmarks"
+            },
+            "Group": "ExampleGroup1"
+        }
+    },
+    "Groups": {
+    	"ExampleGroup1": {
+    		"ForcedBadges": {
+    			"4": "test"
+    		}
+    	}
+    }
+}
+```
+Here the user has badges forced in columns 4 and 5 and will be unable to change/remove them.
