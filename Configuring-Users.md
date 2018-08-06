@@ -208,6 +208,12 @@ Immunity | Overrides the groups immunity level for this user.
 ## Special access commands
 Some plugins specify commands that aren't actually commands but instead grant access or immunity to features. These should be added in the same way as normal commands to groups.
 
-Command | Description
-------- | -----------
-sh_seelogechos | Sets whether a group can see when others use commands (printed to their console).
+Command | Description | Default Access
+------- | ----------- | --------------
+`sh_seelogechos` | Sets whether a group can see when others use commands (printed to their console). | Denied
+`sh_ns2_voteaddcommanderbots` | Sets whether a user can use the "Add Commander Bots" NS2 vote. | Allowed
+`sh_ns2_votechangemap` | Sets whether a user can use the "Change Map" NS2 vote. | Allowed
+`sh_ns2_votingforceeventeams` | Sets whether a user can use the "Force Even Teams" NS2 vote. | Allowed
+`sh_ns2_votekickplayer` | Sets whether a user can use the "Kick Player" vote. | Allowed
+`sh_ns2_voterandomizerr` | Sets whether a user can use the "Randomise Ready Room" vote. | Allowed
+`sh_ns2_voteresetgame` | Sets whether a user can use the "Reset Game" vote. | Allowed
