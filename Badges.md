@@ -1,7 +1,7 @@
 ## Overview
-This plugin should be enabled if you're using the "Player Badges" mod from the workshop. It overrides the plugin's functions for determining admins so it reads from Shine's user config instead of the default NS2 file.
+This plugin applies badges configured in Shine's user config.
 
-It has no config or commands, just enable it if you want the player badges to read from Shine's users.
+It has no config or commands, just enable it if you want player badges to be applied from Shine's users.
 
 ## Assigning badges to groups
 To assign a badge to a group, add either a `"Badge"` field, or a `"Badges"` field to the group's data. For example:
