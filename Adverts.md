@@ -58,7 +58,7 @@ Option | Description
 ------ | -----------
 Adverts | A list of message cycles. See [the cycle options](#cycle-options) below.
 Templates | Defines named template adverts, whose values will be used on every advert with a matching `Template` value. Note that adverts may individually override template values.
-TriggeredAdverts | Defines adverts that are triggered by certain events. These must be defined under a trigger name, which may be one of: <ul><li>`COUNTDOWN`</li><li>`START_OF_ROUND`</li><li>`END_OF_ROUND`</li><li>`MARINE_VICTORY`</li><li>`ALIEN_VICTORY`</li><li>`DRAW`</li><li>`SYSTEM_TIME`</li></ul>
+TriggeredAdverts | Defines adverts that are triggered by certain events. These must be defined under a trigger name, which may be one of: <ul><li>`COUNTDOWN`</li><li>`START_OF_ROUND`</li><li>`END_OF_ROUND`</li><li>`MARINE_VICTORY`</li><li>`ALIEN_VICTORY`</li><li>`DRAW`</li><li>`SYSTEM_TIME`</li><li>`COMMANDER_LOGGED_IN`</li><li>`MARINE_COMMANDER_LOGGED_IN`</li><li>`ALIEN_COMMANDER_LOGGED_IN`</li><li>`COMMANDER_LOGGED_OUT`</li><li>`MARINE_COMMANDER_LOGGED_OUT`</li><li>`ALIEN_COMMANDER_LOGGED_OUT`</li><li>`COMMANDER_EJECTED`</li><li>`MARINE_COMMANDER_EJECTED`</li><li>`ALIEN_COMMANDER_EJECTED`</li></ul>
 
 ### Cycle Options
 
