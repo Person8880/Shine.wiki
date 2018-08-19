@@ -11,10 +11,15 @@ The default config will look something like this:
     "AllTalkLocal": false,
     "AllTalkPreGame": false,
     "AllTalkSpectator": false,
-    "EjectVotesNeeded": 0.5,
+    "EjectVotesNeeded": [
+        {
+            "FractionOfTeamToPass": 0.5
+        }
+    ],
     "CommanderBotVoteDelayInSeconds": 300,
     "DisableLuaRun": false,
     "Interp": 100,
+    "LogLevel": "Info",
     "MoveRate": 26,
     "TickRate": 30,
     "SendRate": 20,
@@ -30,7 +35,8 @@ The default config will look something like this:
             "AFKTimeInSeconds": 60,
             "ConsiderAFKPlayersInVotes": true
         }
-    }
+    },
+    "__Version": "1.4"
 }
 ```
 
@@ -42,7 +48,7 @@ AllTalk | Enables all talk, use this if you want all talk to always be enabled.
 AllTalkLocal | Enables all talk specifically for the local voice chat channel.
 AllTalkPreGame | Enables all talk during the pre game time, where both teams are waiting for commanders to be chosen. Once the game is about to start, it is disabled. Make sure the other setting is false when using this, otherwise all talk will always be enabled.
 AllTalkSpectator | Enables hearing all teams chat when in spectator.
-EjectVotesNeeded | Sets the percentage of players on a team needed to vote to eject a commander. The default is 50%.
+EjectVotesNeeded | A sequence of entries determining the fraction of players on a team needed to vote to eject a commander. The default is a single entry at 50%. To add multiple entries, set `MaxSecondsAsCommander` in all entries except the last to restrict when they apply. This will make each entry apply only until the current commander has commanded for the given time in the current round.
 CommanderBotVoteDelayInSeconds | Sets the number of seconds after which a vote for commander bots will start.
 DisableLuaRun | If set to true, the "sh_luarun" command will not be created.
 FriendlyFire | Sets whether friendly fire should be enabled.
