@@ -1,4 +1,36 @@
 ## Workshop addon changelog
+### Revision 291 - 19/08/18
+#### Adverts
+* Added new advert triggers:
+  * `COMMANDER_LOGGED_IN`
+  * `MARINE_COMMANDER_LOGGED_IN`
+  * `ALIEN_COMMANDER_LOGGED_IN`
+  * `COMMANDER_LOGGED_OUT`
+  * `MARINE_COMMANDER_LOGGED_OUT`
+  * `ALIEN_COMMANDER_LOGGED_OUT`
+  * `COMMANDER_EJECTED`
+  * `MARINE_COMMANDER_EJECTED`
+  * `ALIEN_COMMANDER_EJECTED`
+* Each of the new triggers may be formatted with the commander's name using `{CommanderName}`.
+
+#### Badges
+* Badges can [now be forced](https://github.com/Person8880/Shine/wiki/Badges#forcing-badges) by adding a `ForcedBadges` entry to either a user or group.
+
+#### Base Commands
+* Eject votes [can now have different percentages](https://github.com/Person8880/Shine/issues/709#issuecomment-414123447) of the team required depending on how long a commander has commanded in the current round.
+
+#### Chatbox
+* Added an option to make the outer chat follow the chatbox when moved.
+
+#### Map Vote
+* Players nominating a map that has conditions that may mean it does not appear are now informed that conditions exist.
+
+#### Vote Shuffle
+* Players will no longer be auto-assigned to a team when both playing teams are empty.
+
+#### Other
+* NS2 votes can now be blocked for users/groups by assigning permissions of the form `sh_ns2_<votename>`. See [the wiki for a list](https://github.com/Person8880/Shine/wiki/Configuring-Users#special-access-commands).
+
 ### Revision 290 - 22/07/18
 #### Adverts
 * Advert cycles and individual adverts can now be [started/stopped at specific system times/dates](https://github.com/Person8880/Shine/issues/698#issuecomment-406803808) using the `SYSTEM_TIME` trigger type.
