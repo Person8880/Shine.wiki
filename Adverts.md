@@ -48,7 +48,7 @@ The default config looks something like this:
             }
         ]
     },
-    "__Version": "2.1"
+    "__Version": "2.2"
 }
 ```
 
