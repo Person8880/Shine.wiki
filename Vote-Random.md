@@ -31,9 +31,9 @@ The default config file should look like this:
     "AverageValueTolerance": 0,
     "VoteTimeout": 60,
     "AlwaysEnabled": false,
-    "IgnoreCommanders": false,
+    "IgnoreCommanders": true,
     "IgnoreSpectators": false,
-    "BlockAfterTime": 0,
+    "BlockAfterTime": 2,
     "ReconnectLogTime": 0,
     "HighlightTeamSwaps": false,
     "DisplayStandardDeviations": false,
@@ -43,7 +43,7 @@ The default config file should look like this:
     },
     "VoteConstraints": {
         "MinPlayerFractionToConstrain": 0.9,
-        "MinAverageDiffToAllowShuffle": 0,
+        "MinAverageDiffToAllowShuffle": 75,
         "MinStandardDeviationDiffToAllowShuffle": 0
     },
     "VotePassActions": {
@@ -116,5 +116,5 @@ StatsRecording -> RookieBoundary | Sets the value at which players are no longer
 |Command|Chat Command|Arguments|Description|
 |-------|------------|---------|-----------|
 |sh_voterandom|!random or !voterandom or !randomvote or !shuffle or !voteshuffle or !shufflevote|N/A|Votes to shuffle teams.|
-|sh_enablerandom|!enablerandom or !enableshuffle|\<true/false\>|Immediately shuffles (or disables team enforcing) without a vote.|
+|sh_enablerandom or sh_forceshuffle|!enablerandom or !enableshuffle or !forceshuffle|\<true/false\>|Immediately shuffles (or disables team enforcing) without a vote.|
 |sh_teamstats|N/A|N/A|Displays anonymous team skills, average skill and standard deviation in the console. Only works if Hive skill is the shuffling mode.|
