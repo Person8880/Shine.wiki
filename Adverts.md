@@ -104,7 +104,7 @@ Type | `chat` or `csay`. Only `chat` messages can use a prefix. | `"Type": "chat
 Position | If `Type` is `csay`, then one of `bottom` or `top` to control where on the screen the message displays. | `"Position": "top"`
 Maps | A whitelist of maps that the advert can be displayed on. | `"Maps": { "ns2_docking": true }`
 ExcludedMaps | A blacklist of maps that the message should not be displayed on. | `"ExcludedMaps": { "ns2_docking": true }`
-GameState | The gamestate(s) to allow the message to display under. Only applies to cycle adverts.<br>May be either a single state or a list of states, whose values may be: <ul><li>`NotStarted`</li><li>`WarmUp`</li><li>`PreGame`</li><li>`Countdown`</li><li>`Started`</li><li>`Team1Won`</li><li>`Team2Won`</li><li>`Draw`</li></ul> | `"GameState": [ "WarmUp", "NotStarted" ]`
+GameState | The gamestate(s) to allow the message to display under.<br>May be either a single state or a list of states, whose values may be: <ul><li>`NotStarted`</li><li>`WarmUp`</li><li>`PreGame`</li><li>`Countdown`</li><li>`Started`</li><li>`Team1Won`</li><li>`Team2Won`</li><li>`Draw`</li></ul> | `"GameState": [ "WarmUp", "NotStarted" ]`
 Team | The team(s) to display the message to. May be one of: <ul><li>`MARINE`</li><li>`ALIEN`</li><li>`READY_ROOM`</li><li>`SPECTATOR`</li></ul> | `"Team": [ "ALIEN", "MARINE" ]`
 DelayInSeconds | The time to wait after the previous message has been displayed before displaying this message. | `"DelayInSeconds": 30`
 TriggerTimes | When an advert is under `SYSTEM_TIME` in `TriggeredAdverts`, this is the list of dates/times to display the advert. The expected format for date/times is `YYYY-MM-dd HH:mm:ss`, and for times is `HH:mm:ss`, where seconds are optional. | `"TriggerTimes": [ "06:00" ]`
