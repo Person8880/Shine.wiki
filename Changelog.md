@@ -1,4 +1,21 @@
 ## Workshop addon changelog
+### Revision 292 - 15/09/18
+#### Adverts
+* Triggered adverts can now specify a game state filter.
+
+#### AFK Kick
+* Altered the format of the warning message when enough players are present to kick and `KickOnConnect` is not enabled to no longer use the vanilla AFK message.
+
+#### Base Commands
+* Fixed rate settings not applying correctly on the high rate alpha build and for any future changes to default rates, and moved them to their own `Rates` section of the config.
+* Added `Rates.ApplyRates` option to control whether rate values in the config should be applied or not. Set this to `false` to always use the default rates.
+
+#### Vote Shuffle
+* Updated `sh_teamstats` to indicate when the shuffling algorithm has been modified, and to show the number of players that got their preferred team in the last shuffle.
+
+#### Other
+* Fixed votes "passing" when the server becomes empty.
+
 ### Revision 291 - 19/08/18
 #### Adverts
 * Added new advert triggers:
