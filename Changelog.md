@@ -1,4 +1,7 @@
 ## Workshop addon changelog
+### Revision 293 - 13/10/18
+* Fixed the name filter plugin not always renaming players correctly.
+
 ### Revision 292 - 15/09/18
 #### Adverts
 * Triggered adverts can now specify a game state filter.
