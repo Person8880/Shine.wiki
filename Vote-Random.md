@@ -71,7 +71,7 @@ The default config file should look like this:
       "AFKTimeInSeconds": 60,
       "ConsiderAFKPlayersInVotes": true
     },
-    "__Version": "2.3"
+    "__Version": "2.4"
 }
 ```
 
