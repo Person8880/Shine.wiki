@@ -1,4 +1,17 @@
 ## Workshop addon changelog
+### Revision 294 - 18/11/18
+#### Base Commands
+* Added `sh_listgags` command to print all gagged players to the console.
+
+#### Vote Shuffle
+* Team preference can now be accounted for during team optimisation. Set the `TeamPreferences.CostWeighting` to one of `LOW`, `MEDIUM` or `HIGH` to control how strongly to consider team preference. Higher values may result in slightly more imbalanced teams, but should better respect team preferences.
+* Improved behaviour when team preference weighting is `NONE` to no longer ignore potential swaps when players have a team preference but are not on the team they want.
+* Team preferences are now automatically set whenever a player intentionally joins a team using either console commands or walking through a team door.
+  * This is set even if they cannot yet join the given team.
+  * This preference is reset at the end of a round.
+  * The existing team preference option is used as a default if no team has been selected.
+* The vote menu now displays the current team preference if one is set.
+
 ### Revision 293 - 13/10/18
 * Fixed the name filter plugin not always renaming players correctly.
 
