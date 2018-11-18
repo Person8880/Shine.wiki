@@ -12,6 +12,16 @@
   * The existing team preference option is used as a default if no team has been selected.
 * The vote menu now displays the current team preference if one is set.
 
+#### API
+##### Hooks
+* `PreLoadScript` and `PostLoadScript` are now always available, even after map load. They will be called only once per script (unless the script is reloaded by passing `true` to `Script.Load`).
+* In addition to the generic hooks, it is now possible to target specific script files with the convention `PreLoadScript:lua/path/to/script.lua`(and similarly for `PostLoadScript`).
+* `JoinTeam` is no longer called for plugins when shuffle is applying its team swaps to avoid plugins incorrectly interfering with the result. Use `PostJoinTeam` to track team changes, or `PreShuffleOptimiseTeams` to control team sizes.
+
+##### SGUI
+* Added `ShadowLabel` control, which provides a way to render text with a shadow behind it.
+* Updated `ColourLabel` to be able to use `ShadowLabel` controls and to layout its text elements vertically instead of horizontally.
+
 ### Revision 293 - 13/10/18
 * Fixed the name filter plugin not always renaming players correctly.
 
