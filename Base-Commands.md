@@ -93,6 +93,7 @@ sh_gag | !gag | \<player\> \<duration\> | Silences text chat from the given play
 sh_gagid | !gagid | \<steamid\> | Silences chat from the given Steam ID permanently, including after map changes.
 sh_ungag | !ungag | \<player\> | Allows the given player to use text chat again if they were gagged.
 sh_ungagid | !ungagid | \<steamid\> | Removes the given Steam ID from the permanent gag list.
+sh_listgags | N/A | N/A | Prints a list of all gagged players.
 sh_cheats | !cheats | N/A | Enables or disables cheats on the server.
 sh_forceroundstart | !forceroundstart | N/A | Forces the round to start.
 sh_friendlyfire | !ff or !friendlyfire | \<scale\> | Sets and saves the friendly fire scale. Set to 0 to disable.
