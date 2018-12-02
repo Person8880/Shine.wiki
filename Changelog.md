@@ -1,4 +1,11 @@
 ## Workshop addon changelog
+### Revision 295 - 02/12/18
+#### Vote Shuffle
+* Players that have never moved since loading in will now be treated as AFK and not placed on a team, regardless of how long they have been idle.
+
+#### Misc
+* Removed old NS2:Combat compatibility layer.
+
 ### Revision 294 - 18/11/18
 #### Base Commands
 * Added `sh_listgags` command to print all gagged players to the console.
