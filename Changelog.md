@@ -1,4 +1,32 @@
 ## Workshop addon changelog
+### Revision 296 - 06/01/19
+#### Bans
+* Fixed a script error that could occur when a vanilla ban entry has a non-number `time` value.
+
+#### Base Commands
+* `sh_changelevel` (`!map`) now accepts map names without the `ns2_` prefix, as well as partial map names. It will first attempt to find an exact matching map, then add `ns2_` to the start, and finally search all known maps for exactly one that contains the given map name. If a map is unknown (i.e. not in the map cycle or mounted as a `.level` file), it will no longer attempt to load it blindly and instead display an error message.
+
+#### Chatbox
+* Fixed an empty space being left at the bottom of the chatbox sometimes after many messages have been received.
+
+#### Pregame
+* The default start delay time is now 30 seconds.
+* Updated the [configuration format](https://github.com/Person8880/Shine/wiki/Pregame#config) to be more clear around time units and the selected mode.
+
+#### Vote Shuffle
+* Fixed an incorrect message being displayed when automatic score based/random teams are enabled/disabled.
+* When auto-assigning is enabled, the "you have been placed on a team" message will no longer show when the assigned team matches the desired team.
+
+#### User Config
+* Fixed a script error when evaluating permissions if the `InheritsFrom` value in a group is not an array.
+* String values for `InheritsFrom` are now interpreted as a single group whose name is the given string, rather than ignored.
+* Using the string value `"true"` for the `IsBlacklist` group flag is now interpreted the same as boolean `true`.
+
+#### API
+* Hooks are no longer duplicated when `Hook.SetupClassHook` or `Hook.SetupGlobalHook` are called with the same hook name and function/class method.
+* Adding the same hook name more than once with `Hook.SetupClassHook` or `Hook.SetupGlobalHook` against a different function/class method will now log a warning message.
+* Providing an unknown mode name to `Hook.SetupClassHook` or `Hook.SetupGlobalHook` will now result in an error rather than silently failing.
+
 ### Revision 295 - 02/12/18
 #### Vote Shuffle
 * Players that have never moved since loading in will now be treated as AFK and not placed on a team, regardless of how long they have been idle.
