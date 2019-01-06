@@ -1,16 +1,12 @@
 ## Overview
-The pregame plugin provides a way to customise the pregame time. It offers four modes:
+The pregame plugin provides a way to customise the pre-game time. It offers four modes:
 
-1. The old mode where you set a fixed pregame length using the `"PreGameTime"` option. Once that time is up, the game starts. This does not require any commanders to start the game.
-
-2. In this mode, the game will wait until one team has a commander. Once they do, either the other team gets a commander and the game starts, or the `"PreGameTime"` duration passes with only one commander and the game starts. Unlike option 3, this mode starts the `"PreGameTime"` timer **after one team has a commander.**
-
-3. In this mode, once either both teams get a commander, or the `"PreGameTime"` duration has expired and one team has a commander, the game starts. Note that unlike option 2, this mode starts the `"PreGameTime"` timer **immediately from the start of the map/end of the last round.**
-
-4. In this mode, the game is only allowed to start when the number of human players on playing teams equals or exceeds `MinPlayers` and there are two commanders.
-
-**This plugin only works in Natural Selection 2. It will not load in NS2: Combat.**
-
+<ul>
+<li><code>TIME</code> - The old mode where you set a fixed pre-game length using the <code>PreGameTimeInSeconds</code> option. Once that time is up, the game starts. This does not require any commanders to start the game.</li>
+<li><code>ONE_COMMANDER_COUNTDOWN</code> - In this mode, the game will wait until one team has a commander. Once they do, either the other team gets a commander and the game starts, or the <code>PreGameTimeInSeconds</code> duration passes with only one commander and the game starts. Unlike <code>MAX_WAIT_TIME</code>, this mode starts the <code>PreGameTimeInSeconds</code> timer <strong>only after one team has a commander.</strong></li>
+<li><code>MAX_WAIT_TIME</code> - In this mode, once either both teams get a commander, or the <code>PreGameTimeInSeconds</code> duration has expired and one team has a commander, the game starts. Note that unlike <code>ONE_COMMANDER_COUNTDOWN</code>, this mode starts the <code>PreGameTimeInSeconds</code> timer <strong>immediately from the start of the map/end of the last round.</strong></li>
+<li><code>MIN_PLAYER_COUNT</code> - In this mode, the game is only allowed to start when the number of human players on playing teams equals or exceeds <code>MinPlayers</code> and there are two commanders.</li>
+</ul>
 
 ## Config
 The default config looks something like this:
@@ -18,13 +14,14 @@ The default config looks something like this:
 ```json
 {
     "ShowCountdown": true,
-    "PreGameTime": 45,
-    "CountdownTime": 15,
-    "Mode": 2,
+    "PreGameTimeInSeconds": 45,
+    "CountdownTimeInSeconds": 15,
+    "Mode": "ONE_COMMANDER_COUNTDOWN",
     "MinPlayers": 0,
     "AbortIfNoCom": false,
     "AllowAttackPreGame": true,
-    "StartDelay": 0
+    "StartDelayInSeconds": 30,
+    "__Version": "1.7"
 }
 ```
 
@@ -32,11 +29,11 @@ The file should be called "PreGame.json" and should be placed in the directory d
 
 |Option|Description|
 |------|-----------|
-|Mode|Defines the mode of operation. Value equals the mode numbers above.|
-|MinPlayers|For mode 4, this determines how many human players must be present before the game is allowed to start.|
+|Mode|Defines the mode of operation. Should be one of the modes listed above.|
+|MinPlayers|When using the `MIN_PLAYER_COUNT` mode, this determines how many human players must be present before the game is allowed to start.|
 |ShowCountdown|Determines whether to display a countdown on player's screens for when the round will start.|
-|PreGameTime|See the above descriptions of the modes.|
-|CountdownTime|Time to wait when both teams have a commander before starting the game.|
-|AbortIfNoCom|If you are using "RequireComs" 1 or 2, then the countdown to start will be aborted if a commander leaves the chair and this is set to true.|
-|AllowAttackPreGame|If set to false, then attacking is denied for the entire pregame.|
-|StartDelay|If set to a time (in seconds) greater than 0, it will force the game to wait this long after a map change until a game can start.|
+|PreGameTimeInSeconds|See the above descriptions of the modes.|
+|CountdownTimeInSeconds|Time to wait when both teams have a commander before starting the game.|
+|AbortIfNoCom|If you are using the `ONE_COMMANDER_COUNTDOWN` or `MAX_WAIT_TIME` mode, then the countdown to start will be aborted if a commander leaves the chair and this is set to true.|
+|AllowAttackPreGame|If set to false, then attacking is denied for the entire pre-game.|
+|StartDelayInSeconds|If set to a time (in seconds) greater than 0, it will force the game to wait this long after a map change until a game can start.|
