@@ -8,13 +8,15 @@ The default config file should look something like this:
 
 ```json
 {
+    "BlockUntilSecondsIntoMap": 0,
     "NotifyOnVote": true,
     "PercentNeeded": 0.6,
     "VoteSettings": {
         "AFKTimeInSeconds": 60,
         "ConsiderAFKPlayersInVotes": true
     },
-    "VoteTimeoutInSeconds": 60
+    "VoteTimeoutInSeconds": 60,
+    "__Version": "1.1"
 }
 ```
 
@@ -22,6 +24,7 @@ The file should be called “VoteAllTalk.json” and should be placed in the dir
 
 |Option|Description|
 |------|-----------|
+|BlockUntilSecondsIntoMap|If set to a value greater than 0, voting will be blocked until this many seconds after a map change.|
 |NotifyOnVote|Whether to display votes to all players.|
 |PercentNeeded|The percentage of the total players needing to vote in order for the vote to pass.|
 |VoteSettings|Allows for controlling whether AFK players are considered in votes. Set `ConsiderAFKPlayersInVotes` to `false` to prevent AFK players from counting towards the total votes. 
