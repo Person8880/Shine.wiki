@@ -38,12 +38,13 @@ The default config file should look like this:
     "FallbackMode": "KDR",
     "StandardDeviationTolerance": 40,
     "AverageValueTolerance": 0,
-    "VoteTimeout": 60,
+    "VoteTimeoutInSeconds": 60,
     "AlwaysEnabled": false,
     "IgnoreCommanders": true,
     "IgnoreSpectators": false,
-    "BlockAfterTime": 2,
-    "ReconnectLogTime": 0,
+    "BlockUntilSecondsIntoMap": 0,
+    "BlockAfterRoundTimeInMinutes": 2,
+    "ReconnectLogTimeInSeconds": 0,
     "HighlightTeamSwaps": false,
     "DisplayStandardDeviations": false,
     "TeamPreferences": {
@@ -80,7 +81,7 @@ The default config file should look like this:
       "AFKTimeInSeconds": 60,
       "ConsiderAFKPlayersInVotes": true
     },
-    "__Version": "2.4"
+    "__Version": "2.5"
 }
 ```
 
@@ -95,14 +96,13 @@ The file should be called “VoteRandom.json” and should be placed in the dire
 |ApplyToBots|Sets whether to consider bots when shuffling teams. When disabled, all bots will be removed from the server on a successful shuffle.|
 |BalanceMode|Sets the method the plugin should use to balance the teams. Available modes are:<ul><li>`RANDOM`</li><li>`SCORE`</li><li>`KDR`</li><li>`HIVE`</li>|
 |FallbackMode|If you are using Hive skill rank sorting, this method will be used to sort those with a 0 skill rank (can be any mode except `HIVE`).|
-|StandardDeviationTolerance|This value controls how much of an increase in the difference between the standard deviation of the teams is allowed when the difference in averages can be lowered but the difference between standard deviations cannot.|
-|AverageValueTolerance|This value controls how much of a difference between the two team's average skill value is considered good enough to stop switching players. Set to a value greater than 0 to enable. **This is not a guarantee that teams will be this amount of skill apart.**|
-|VoteTimeout|After this many seconds with no votes, the vote count is reset to 0 if it never passed.|
+|VoteTimeoutInSeconds|After this many seconds with no votes, the vote count is reset to 0 if it never passed.|
 |AlwaysEnabled|Forces teams to be shuffled at the start of each round and changes the vote to instead disable automatic shuffling for the next round if it passes.|
 |IgnoreCommanders|Sets whether to ignore commanders when sorting.|
 |IgnoreSpectators|Sets whether to ignore spectators when sorting.|
-|BlockAfterTime|If set to a value greater than 0, it will block votes for shuffling teams after this many minutes into a round.|
-|ReconnectLogTime|If set to a value greater than 0, it will log players who reconnect within this number of seconds after a shuffle vote passes.|
+|BlockUntilSecondsIntoMap|If set to a value greater than 0, it will block votes for shuffling teams until this many seconds have passed after a map change.|
+|BlockAfterRoundTimeInMinutes|If set to a value greater than 0, it will block votes for shuffling teams after this many minutes into a round.|
+|ReconnectLogTimeInSeconds|If set to a value greater than 0, it will log players who reconnect within this number of seconds after a shuffle vote passes.|
 |HighlightTeamSwaps|If set to true, players that switch teams will have a pulsing background on the scoreboard for 10 seconds after the team change.|
 |DisplayStandardDeviations|If set to true and the sorting mode is Hive skill, then the standard deviation of Hive skill values for Marines and Aliens will be displayed on the scoreboard.|
 |TeamPreferences|Controls how to track players that get to play their preferred team. This is used to attempt to give every player a fair chance at playing the team they want to by remembering who got to play on the team they wanted after a round.<ul><li>`CostWeighting` - determines how strongly to weight team preferences when optimising teams (phase 3 above). Value must be one of:<ul><li>`NONE`</li><li>`LOW`</li><li>`MEDIUM`</li><li>`HIGH`</li></ul><li>`MaxHistoryRounds` - determines how many rounds to record to provide additional weighting information.</li><li>`MinRoundLengthToRecordInSeconds` - the minimum time a round must be played before team preferences are recorded.</li></ul>|
