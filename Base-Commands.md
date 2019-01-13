@@ -11,24 +11,27 @@ The default config will look something like this:
     "AllTalkLocal": false,
     "AllTalkPreGame": false,
     "AllTalkSpectator": false,
+    "CommanderBotVoteDelayInSeconds": 300,
+    "DisableLuaRun": false,
     "EjectVotesNeeded": [
         {
             "FractionOfTeamToPass": 0.5
         }
     ],
-    "CommanderBotVoteDelayInSeconds": 300,
-    "DisableLuaRun": false,
-    "Interp": 100,
-    "LogLevel": "Info",
-    "MoveRate": 26,
-    "TickRate": 30,
-    "SendRate": 20,
-    "BWLimit": 50,
     "FriendlyFire": false,
-    "FriendlyFireScale": 1,
     "FriendlyFirePreGame": true,
+    "FriendlyFireScale": 1,
     "GaggedPlayers": {
         "123": true
+    },
+    "LogLevel": "Info",
+    "Rates": {
+        "ApplyRates": true,
+        "BWLimit": 50,
+        "Interp": 100,
+        "MoveRate": 26,
+        "SendRate": 20,
+        "TickRate": 30
     },
     "VoteSettings": {
         "VoteKickPlayer": {
@@ -36,7 +39,7 @@ The default config will look something like this:
             "ConsiderAFKPlayersInVotes": true
         }
     },
-    "__Version": "1.4"
+    "__Version": "1.5"
 }
 ```
 
