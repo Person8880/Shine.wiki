@@ -1,4 +1,28 @@
 ## Workshop addon changelog
+### Revision 297 - 13/01/19
+#### Base Commands
+* Added `sh_reloadmap` command.
+* Fixed local voice chat all talk using the wrong origin for spectators that are observing a specific player in first person.
+
+#### Vote All Talk
+* Added `BlockUntilSecondsIntoMap` option.
+
+#### Vote Shuffle
+* Added `BlockUntilSecondsIntoMap` option, which determines how long to wait after a map change before a shuffle vote is allowed.
+* Renamed other time-based options to clarify their units.
+* Removed tolerance value options as they do not affect shuffle results in a positive way.
+* Team preference configuration is now output in `sh_teamstats`.
+* Fixed all players flashing on the scoreboard when opening it for the first time with players already on teams.
+
+#### Misc
+* Consistency checking is now enforced for extensions and other dynamically loaded files regardless of the server's consistency configuration to ensure only those present on the server may be loaded.
+* It is no longer possible to load/unload the client side of a shared plugin using console commands or the auto-load system.
+
+#### API
+* Extensions are now loaded in a way that permits catching and reporting syntax/execution errors during the load process. As a side effect of this, file hooks will no longer detect extension files being loaded.
+* Added a new way to define plugins that avoids needing to call `Shine:RegisterExtension()`. All plugins included in the main mod now use this approach, though the old approach will also continue to work and will not be removed.
+* Consistency checking is now enforced on all dynamically loaded scripts automatically when using `Shine.LoadScriptsByPath` on the server.
+
 ### Revision 296 - 06/01/19
 #### Bans
 * Fixed a script error that could occur when a vanilla ban entry has a non-number `time` value.
