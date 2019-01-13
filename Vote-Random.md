@@ -29,34 +29,37 @@ The default config file should look like this:
 
 ```json
 {
-    "VoteCooldownInMinutes": 15,
-    "MinPlayers": 10,
-    "PercentNeeded": 0.75,
-    "NotifyOnVote": true,
+    "AlwaysEnabled": false,
     "ApplyToBots": false,
     "BalanceMode": "HIVE",
+    "BlockAfterRoundTimeInMinutes": 2,
+    "BlockUntilSecondsIntoMap": 0,
+    "DisplayStandardDeviations": false,
     "FallbackMode": "KDR",
-    "StandardDeviationTolerance": 40,
-    "AverageValueTolerance": 0,
-    "VoteTimeoutInSeconds": 60,
-    "AlwaysEnabled": false,
+    "HighlightTeamSwaps": false,
     "IgnoreCommanders": true,
     "IgnoreSpectators": false,
-    "BlockUntilSecondsIntoMap": 0,
-    "BlockAfterRoundTimeInMinutes": 2,
+    "MinPlayers": 10,
+    "NotifyOnVote": true,
+    "PercentNeeded": 0.75,
     "ReconnectLogTimeInSeconds": 0,
-    "HighlightTeamSwaps": false,
-    "DisplayStandardDeviations": false,
+    "StatsRecording": {
+        "MinMinutesOnTeam": 5,
+        "RookieBoundary": 7500,
+        "RookieStat": "Score"
+    },
     "TeamPreferences": {
         "CostWeighting": "NONE",
         "MaxHistoryRounds": 5,
         "MinRoundLengthToRecordInSeconds": 300
     },
+    "UseLocalFileStats": false,
     "VoteConstraints": {
-        "MinPlayerFractionToConstrain": 0.9,
         "MinAverageDiffToAllowShuffle": 75,
+        "MinPlayerFractionToConstrain": 0.9,
         "MinStandardDeviationDiffToAllowShuffle": 0
     },
+    "VoteCooldownInMinutes": 15,
     "VotePassActions": {
         "InGame": {
             "DurationInMinutes": 15,
@@ -71,16 +74,11 @@ The default config file should look like this:
             "ShufflePolicy": "INSTANT"
         }
     },
-    "UseLocalFileStats": false,
-    "StatsRecording": {
-        "MinMinutesOnTeam":5,
-        "RookieStat":"Score",
-        "RookieBoundary":7500
-    },
     "VoteSettings": {
-      "AFKTimeInSeconds": 60,
-      "ConsiderAFKPlayersInVotes": true
+        "AFKTimeInSeconds": 60,
+        "ConsiderAFKPlayersInVotes": true
     },
+    "VoteTimeoutInSeconds": 60,
     "__Version": "2.5"
 }
 ```
