@@ -24,6 +24,14 @@ The team balancing process has 4 phases:
 3. Optimise the teams by simulating player swaps until the teams cannot be improved further.
 4. If team preferences are tracked, team-specific skills are not being used, and commanders are either swappable or not present, check the final teams to determine if the weighted majority of players have the team they want. If not, swap all marines to aliens and vice-versa.
 
+### Friend Groups
+
+When `TeamPreferences.PlayWithFriendsWeighting` is not `NONE`, players can group up with their friends and the optimiser will attempt to keep them on the same team.
+
+To group with other players, click their name on the scoreboard and choose "Join friend group". You can also add more players to the group in the same way, up to the server's configured maximum. To leave a friend group, click your own name and choose "Leave friend group".
+
+To prevent certain players from adding others to their group, deny access to the `sh_add_to_friendgroup` command. Clients may also opt-out individually in the client configuration menu or by using the `sh_shuffle_block_friend_groups` command.
+
 ## Config
 The default config file should look like this:
 
