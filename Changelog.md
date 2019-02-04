@@ -1,4 +1,27 @@
 ## Workshop addon changelog
+### Revision 298 - 04/02/19
+#### Map Vote
+* Improved [configuration options for nominations](https://github.com/Person8880/Shine/wiki/Map-Vote#nomination-options):
+  * Added options to impose a maximum number of nominations, either absolute or based on a fraction of the current player count.
+  * Added option to decide what happens if a nomination would bring the total map options above the maximum limit.
+  * Added options to allow nominating maps that are not in the map cycle or that would be excluded due to being played recently.
+
+#### Vote Shuffle
+* Added friend grouping, which allows players to indicate to the shuffle optimiser that they want to play on the same team.
+  * Like team preferences, this can be configured at 4 weighting levels using the `PlayWithFriendsWeighting` option: `NONE`, `LOW`, `MEDIUM` and `HIGH`. Higher levels may result in less balanced teams but will favour keeping groups together more strongly.
+  * Groups have a maximum size limit that can be configured using the `MaxFriendGroupSize` option.
+  * Joining a group is performed using the scoreboard. Simply click a player and choose "Join friend group". To leave a friend group, click yourself and choose "Leave friend group".
+  * Players can be prevented from adding others to friend groups on the server by denying access to `sh_add_to_friendgroup`.
+  * Players can also individually opt out of being added to friend groups by others using the client config menu (or the `sh_shuffle_block_friend_groups` command).
+
+#### Tournament Mode
+* Fixed script errors with countdown messages.
+
+#### Misc
+* Fixed plugin conflicts not being applied.
+* Altered plugin loading to ensure that all plugin names are lower case, regardless of the case of files on the file system.
+* Groups that inherit from other groups no longer need to define a `Commands` list.
+
 ### Revision 297 - 13/01/19
 #### Base Commands
 * Added `sh_reloadmap` command.
