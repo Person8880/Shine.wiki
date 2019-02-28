@@ -57,7 +57,7 @@ The default config file should look like this:
         "RookieStat": "Score"
     },
     "TeamPreferences": {
-        "CostWeighting": "NONE",
+        "CostWeighting": "MEDIUM",
         "MaxFriendGroupSize": 4,
         "MaxHistoryRounds": 5,
         "MinRoundLengthToRecordInSeconds": 300,
