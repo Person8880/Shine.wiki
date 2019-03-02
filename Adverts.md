@@ -93,10 +93,10 @@ For example:
 ```
 This would be an advert that is displayed at the top of the screen, rather than in the chat. Its colour is white, and it can only display when a round has not yet begun.
 
-### Available Options
+#### Available Options
 Option | Description | Example
 ------ | ----------- | -------
-Message | The message to display. | `"Message": "This is an advert"`
+Message | The message to display. Some triggers will also provide placeholder values (see below). | `"Message": "This is an advert"`
 Colour | The (RGB) colour to give the message. | `"Colour": [ 255, 255, 255 ]`
 Prefix | An optional prefix to display. | `"Prefix": "[Info]"`
 PrefixColour | The colour to give the prefix. | `"PrefixColour": [ 0, 200, 255 ]`
@@ -108,3 +108,19 @@ GameState | The gamestate(s) to allow the message to display under.<br>May be ei
 Team | The team(s) to display the message to. May be one of: <ul><li>`MARINE`</li><li>`ALIEN`</li><li>`READY_ROOM`</li><li>`SPECTATOR`</li></ul> | `"Team": [ "ALIEN", "MARINE" ]`
 DelayInSeconds | The time to wait after the previous message has been displayed before displaying this message. | `"DelayInSeconds": 30`
 TriggerTimes | When an advert is under `SYSTEM_TIME` in `TriggeredAdverts`, this is the list of dates/times to display the advert. The expected format for date/times is `YYYY-MM-dd HH:mm:ss`, and for times is `HH:mm:ss`, where seconds are optional. | `"TriggerTimes": [ "06:00" ]`
+
+#### Placeholders
+
+Some trigger events pass in values from the event that can be used in messages.
+
+Trigger | Placeholders | Example
+------- | ------------ | -------
+`COMMANDER_LOGGED_IN` | `CommanderName` | `{CommanderName} is now the commander.`
+`MARINE_COMMANDER_LOGGED_IN` | `CommanderName`
+`ALIEN_COMMANDER_LOGGED_IN` | `CommanderName`
+`COMMANDER_LOGGED_OUT` | `CommanderName` | `{CommanderName} is no longer the commander.`
+`MARINE_COMMANDER_LOGGED_OUT` | `CommanderName`
+`ALIEN_COMMANDER_LOGGED_OUT` | `CommanderName`
+`COMMANDER_EJECTED` | `CommanderName` | `{CommanderName} was ejected.`
+`MARINE_COMMANDER_EJECTED` | `CommanderName`
+`ALIEN_COMMANDER_EJECTED` | `CommanderName`
