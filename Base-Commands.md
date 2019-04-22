@@ -12,6 +12,7 @@ The default config will look something like this:
     "AllTalkPreGame": false,
     "AllTalkSpectator": false,
     "CommanderBotVoteDelayInSeconds": 300,
+    "CustomVotePrefix": "POLL: ",
     "DisableLuaRun": false,
     "EjectVotesNeeded": [
         {
@@ -39,7 +40,7 @@ The default config will look something like this:
             "ConsiderAFKPlayersInVotes": true
         }
     },
-    "__Version": "1.5"
+    "__Version": "1.6"
 }
 ```
 
@@ -53,6 +54,7 @@ AllTalkPreGame | Enables all talk during the pre game time, where both teams are
 AllTalkSpectator | Enables hearing all teams chat when in spectator.
 EjectVotesNeeded | A sequence of entries determining the fraction of players on a team needed to vote to eject a commander. The default is a single entry at 50%. To add multiple entries, set `MaxSecondsAsCommander` in all entries except the last to restrict when they apply. This will make each entry apply only until the current commander has commanded for the given time in the current round.
 CommanderBotVoteDelayInSeconds | Sets the number of seconds after which a vote for commander bots will start.
+CustomVotePrefix | A prefix to add to the start of all custom vote messages. This can be used to make it clear that a custom vote will not trigger any action at the end of it.
 DisableLuaRun | If set to true, the "sh_luarun" command will not be created.
 FriendlyFire | Sets whether friendly fire should be enabled.
 FriendlyFireScale | Sets a scale multiplier on friendly fire damage.
