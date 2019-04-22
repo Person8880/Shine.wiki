@@ -30,7 +30,7 @@ When `TeamPreferences.PlayWithFriendsWeighting` is not `NONE`, players can group
 
 To group with other players, click their name on the scoreboard and choose "Join friend group". You can also add more players to the group in the same way, up to the server's configured maximum. To leave a friend group, click your own name and choose "Leave friend group".
 
-To prevent certain players from adding others to their group, deny access to the `sh_add_to_friendgroup` command. Clients may also opt-out individually in the client configuration menu or by using the `sh_shuffle_block_friend_groups` command.
+To prevent certain players from adding others to their group, deny access to the `sh_add_to_friendgroup` command. Clients may also individually opt to either need to confirm an invite to join a group, or block all invites entirely in the client configuration menu. Additionally, clients may decide whether their groups are open to all, or require an invite.
 
 ## Config
 The default config file should look like this:
