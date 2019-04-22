@@ -6,7 +6,7 @@ If you have a bans file from the **default NS2** bans system or from **DAK**, **
 Web bans files can either be the default **NS2 BannedPlayers.json** format or the **Shine bans plugin config** format (note that bans must be in the "Banned" sub-table for the Shine format, so just copy the bans config file to your website if you use the Shine format).
 
 ## Config
-To add a ban for a player that's not in your server, you can either use the ingame command **sh_banid**, or add it to the file manually. A typical ban config file will look like this:
+To add a ban for a player that's not in your server, you can either use the in-game command **sh_banid**, or add it to the file manually. A typical ban config file will look like this:
 
 ```json
 {
@@ -20,6 +20,7 @@ To add a ban for a player that's not in your server, you can either use the inga
     "SubmitTimeout": 5,
     "CheckFamilySharing": false,
     "BanSharerOnSharedBan": false,
+    "AlwaysBlockFamilySharedPlayers": false,
     "Banned": {
       "123456": {
         "UnbanTime": 1357055089,
@@ -35,7 +36,8 @@ To add a ban for a player that's not in your server, you can either use the inga
         "Duration": 0,
         "Reason": "Trolling."
       },
-    }
+    },
+    "__Version": "1.6"
 }
 ```
 
@@ -57,6 +59,7 @@ MaxSubmitRetries | Sets how many times the plugin should retry sending a ban/unb
 SubmitTimeout | How long, in seconds, with no response before we consider the ban/unban request to be timed out.
 CheckFamilySharing | If true and a Steam API key has been provided in `BaseConfig.json`, then the plugin will check connecting players to see if they're on a family shared account. If so, and the account sharing NS2 to them is banned, they will be kicked out.
 BanSharerOnSharedBan | If true and a Steam API key is provided, any player that is playing through family sharing and then banned will cause the account sharing the game to them to also be banned for the same duration. Combine this with `CheckFamilySharing` to prevent any further use of the main account to family share.
+AlwaysBlockFamilySharedPlayers | If true and `CheckFamilySharing` is enabled (with a Steam API key configured), any player that is playing through family sharing will be prevented from connecting to the server, regardless of whether the player sharing the game with them is banned or not.
 
 ## Commands
 
