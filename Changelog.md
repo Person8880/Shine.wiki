@@ -1,4 +1,40 @@
 ## Workshop addon changelog
+### Revision 299 - 22/04/19
+#### Admin Menu
+* Fixed tab button text overflowing in non-English languages (though alignment is not centred when wrapped as NS2's text rendering does not support it).
+* Tabs now display icons to make them stand out better and allow collapsing the tabs for more room.
+
+#### Config Menu
+* Re-organised client settings into tabs per plugin to make it clearer which settings belong to which plugins.
+* Added translations for tab buttons.
+
+#### Bans
+* Added `AlwaysBlockFamilySharedPlayers` option to decide whether all players using family sharing should be blocked from the server, or just those that are sharing with a player that is banned. Note that this requires `CheckFamilySharing` to be enabled, and a Steam API key set in the base config.
+
+#### Base Commands
+* Added `CustomVotePrefix` option to set a prefix for custom vote messages, defaulting to `POLL: `. This makes it clearer that a custom vote is not going to perform any action at the end.
+
+#### Map Vote
+* Player-initiated map votes now prevent a round from starting (providing they occur during pre-game and not the countdown) until they complete to avoid rounds starting when the map is going to be changed.
+* The nominate command now accepts partial map names (e.g. "veil" instead of "ns2_veil").
+
+#### Vote Shuffle
+* Added `RemoveAFKPlayersFromTeams` option to control whether AFK players are moved to the ready room/ignored when shuffling, or placed onto teams. This defaults to `true` to preserve the existing behaviour.
+* Improved friend grouping functionality:
+  * There are now 3 client options for handling friend grouping requests:
+    * Always accept - existing default behaviour.
+    * Ask whether to accept - a new option that will display an invite that can be accepted/rejected when a player tries to add you to a group. 
+    * Never accept - existing block group requests option.
+  * Additionally, there is now the concept of a group leader, which is the player that first added another player. The leader can remove other players from the group, and optionally restrict invites to only come from themselves. This should prevent random players from joining a friend group uninvited.
+
+#### Misc
+* Fixed detection of the vote menu button to account for a clash between menu binds and binds set with the `bind` console command. If the vote menu button is bound to a button also set in the options menu, it is assumed the button is not bound and a warning will be displayed during map votes.
+
+#### API
+* Plugins are now loaded in alphabetical order on the client, matching the server's behaviour.
+* Added `AddClientSetting` helper method for client-side plugins, making it easier to add settings to the client config menu. Additionally, to group settings in a tab, add a `ConfigGroup` field to the plugin with an optional `Icon` field. The name is taken from the `CLIENT_CONFIG_TAB` translation key by default.
+* Many improvements to SGUI, see [the full changes on GitHub.](https://github.com/Person8880/Shine/pull/756)
+
 ### Revision 298 - 04/02/19
 #### Map Vote
 * Improved [configuration options for nominations](https://github.com/Person8880/Shine/wiki/Map-Vote#nomination-options):
