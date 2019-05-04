@@ -23,27 +23,19 @@ Shared/client side:
 
 You do not need all three of those files, but at least one of `shared.lua` and `client.lua` must be present to load on the client.
 
-### A basic example plugin is available here:
-It shows the structure of a shared plugin and basic usage of a datatable.
-- [client.lua](https://www.dropbox.com/s/0xaqgexcds34lsj/client.lua?dl=1)
-- [shared.lua](https://www.dropbox.com/s/ktc2xbdjtgc11fe/server.lua?dl=1)
-- [server.lua](https://www.dropbox.com/s/29t0fgm6g2coouv/shared.lua?dl=1)
-
-Details on the datatables system [can be found here](https://github.com/Person8880/Shine/wiki/Datatables).
-
 ## Plugin loading
 How a plugin is loaded depends on which state(s) it is using.
 
 ### Server side only
 1. Load plugin's Lua file.
-2. Check to make sure the plugin registered itself with `Shine:RegisterExtension()`.
+2. Check to make sure the plugin registered itself with `Shine:RegisterExtension()` **OR** returned a plugin object.
 3. If it's defined `Plugin.HasConfig = true`, run `Plugin:LoadConfig()`.
 4. Run `Plugin:Initialise()`, if this returns true, the plugin is assumed to have loaded successfully.
 
 ### Shared plugins, (i.e plugins with a shared.lua file)
 1. Load the `shared.lua` file in the plugin's folder.
-2. Check to make sure the plugin registered itself.
-3. On the server, load `server.lua` if it exists, with the global value `Plugin` set to the table registered in the `shared.lua` file. On the client, load `client.lua` if it exists, with the global value `Plugin` set to the table registered in the `shared.lua` file.
+2. Check to make sure the plugin registered itself **OR** returned a plugin object.
+3. On the server, load `server.lua` if it exists, with the table registered in the `shared.lua` file and the plugin's name passed in as arguments (accessed with `...`). On the client, load `client.lua` if it exists, again with the plugin table and name passed in as arguments.
 
 The load process then stops here, and waits for the server to confirm that the plugin is set to enabled in the server's config. If it is, then the last two steps of the load process are:
 
@@ -63,7 +55,10 @@ Following this, you can define the plugin's version. This version is displayed b
 Next you need to decide if the plugin is going to have a config file or not. If it will, you need to define `Plugin.HasConfig = true`. Configs work on both the server and the client side, so you can have config files for each.
 
 ```lua
-local Plugin = {}
+-- Start with a plugin object. The file is invoked with the plugin's name, meaning you don't have to hardcode it.
+-- Files in Lua are really just functions, and their arguments are accessed as a var-arg (hence the '...')
+local Plugin = Shine.Plugin( ... )
+
 Plugin.Version = "1.0" -- The plugin's (config) version
 
 Plugin.HasConfig = true -- Does this plugin have a config file?
@@ -136,14 +131,35 @@ end
 ```
 
 ## Registering your plugin
-Finally, at the very bottom of the file after defining everything, you need to register the extension.
+
+### Returning the plugin object
+
+When the plugin table is created using `Shine.Plugin( ... )`, it is already set up with the plugin's name and can simply be returned at the bottom of the file. The plugin loader will then register it for you without you needing to call `Shine:RegisterExtension()` in the plugin file.
+
+```lua
+local Plugin = Shine.Plugin( ... )
+
+-- Add all your plugin methods/fields...
+
+-- Return the plugin table to be registered automatically.
+-- As Lua files are just functions, this value is returned to the plugin loader.
+return Plugin
+```
+
+This approach has the advantage of never having to refer to the plugin's name in the code. It will be entirely determined by the file/folder path, which is also what the loader uses to determine what files to load for a given plugin name.
+
+**NOTE:** For a shared plugin, do this only in the `shared.lua` file. When `server.lua` and `client.lua` are invoked, they will be passed the plugin table from `shared.lua` as an argument.
+
+### Manually calling Shine:RegisterExtension
+
+Alternatively, at the very bottom of the file after defining everything, you can register the extension. This used to be the only way to register, but is now superseded by the above approach. Older plugins may still use this approach and it will continue to be supported.
 
 ```lua
 -- Registers the plugin "example" with the Plugin table.
 Shine:RegisterExtension( "example", Plugin )
 ```
 
-If you are making a **shared** plugin with a `shared.lua` file, you **must** register the plugin in the `shared.lua` file. It will then pass the table you've registered here to the `client.lua` and `server.lua` files as the global `Plugin` value.
+If you are making a **shared** plugin with a `shared.lua` file, you **must** register the plugin in the `shared.lua` file. It will then pass the table you've registered here to the `client.lua` and `server.lua` files as the global `Plugin` value (and as the first argument).
 
 ## Hooking with plugins
 Although you can use `Shine.Hook.Add()` to hook, there's a much nicer way to hook with plugins. Simply take the Shine hook name you want to hook into, and make a method with the same name on the plugin's table.
@@ -178,8 +194,17 @@ I cover the console/chat command system in [greater detail here.](https://github
 ## Plugin inheritance
 Plugins can inherit values from another plugin, allowing for easier development of plugins that do similar things. Plugins can even inherit in a chain, there's nothing stopping you from inheriting from a plugin that also inherits.
 
-To inherit from another plugin, you need to pass a third table argument to `Shine:RegisterExtension()` as follows:
+To inherit from another plugin, either:
 
+* Return a second table of options from your main plugin file (`shared.lua` if a shared plugin, otherwise the appropriate side's file):
+```lua
+local Options = {
+    Base = "baseplugin"
+}
+
+return Plugin, Options
+```
+* Pass the options table as the 3rd argument to `Shine:RegisterExtension()`:
 ```lua
 Shine:RegisterExtension( "myawesomeplugin", Plugin, {
     Base = "baseplugin"
@@ -191,7 +216,7 @@ Shine:RegisterExtension( "myawesomeplugin", Plugin, {
 Sometimes you might want to ignore some specific functions/values from the parent plugin, for instance, a hook that the parent has but the child plugin doesn't want. To do this, add a `BlacklistKeys` field to the table as follows:
 
 ```lua
-Shine:RegisterExtension( "myawesomeplugin", Plugin, {
+local Options = {
     Base = "baseplugin",
     -- This plugin will not use the ClientConnect or ClientDisconnect functions from the parent plugin.
     BlacklistKeys = {
@@ -199,6 +224,8 @@ Shine:RegisterExtension( "myawesomeplugin", Plugin, {
         ClientDisconnect = true
     }
 } )
+
+return Plugin, Options
 ```
 
 ### Whitelisting keys
@@ -206,7 +233,7 @@ Shine:RegisterExtension( "myawesomeplugin", Plugin, {
 Alternatively, you can set a specific whitelist of keys so that the plugin only inherits those values and no others. To do this, add a `WhitelistKeys` field to the table as follows:
 
 ```lua
-Shine:RegisterExtension( "myawesomeplugin", Plugin, {
+local Options = {
     Base = "baseplugin",
     -- This plugin will ONLY use the ClientConnect and ClientDisconnect functions from the parent plugin.
     WhitelistKeys = {
@@ -214,4 +241,6 @@ Shine:RegisterExtension( "myawesomeplugin", Plugin, {
         ClientDisconnect = true
     }
 } )
+
+return Plugin, Options
 ```
