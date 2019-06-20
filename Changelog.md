@@ -1,4 +1,20 @@
 ## Workshop addon changelog
+### Revision 300 - 20/06/19
+#### Map Vote
+* Fixed the map vote opening on top of other menus (such as NS2+'s end of round stats). The vote menu will now wait until all other menus are closed before opening automatically.
+
+#### Vote Shuffle
+* Fixed a script error that occurred when assigning players to teams caused by build 328 changes.
+
+#### Misc
+* Fixed various issues with SGUI:
+  * Skins now work as expected, and a new light theme skin has been added.
+  * Fixed hidden windows capturing mouse focus.
+  * Fixed scrolling behaviour when a panel can be scrolled both horizontally and vertically.
+  * Fixed inconsistent layout invalidation behaviour.
+* Translucent web pages no longer show the "Loading..." text when they have finished loading in the standard web page viewer.
+* Fixed a few other minor script errors.
+
 ### Revision 299 - 22/04/19
 #### Admin Menu
 * Fixed tab button text overflowing in non-English languages (though alignment is not centred when wrapped as NS2's text rendering does not support it).
