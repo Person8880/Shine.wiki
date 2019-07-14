@@ -1,4 +1,14 @@
 ## Workshop addon changelog
+### Revision 301 - 14/07/19
+#### Chatbox
+* Fixed a script error when running older mods that include an old version of `GUIChat`.
+
+#### Logging
+* Added logging messages when votes are started through the game's built-in voting system. These can be controlled by the `LogGameVotes` configuration option (defaulting to `true`).
+
+#### User Management
+* Fixed script error when viewing group information of a group that has commands that have argument restrictions or are explicitly denied in a whitelist.
+
 ### Revision 300 - 20/06/19
 #### Map Vote
 * Fixed the map vote opening on top of other menus (such as NS2+'s end of round stats). The vote menu will now wait until all other menus are closed before opening automatically.
