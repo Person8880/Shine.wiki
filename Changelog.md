@@ -1,4 +1,11 @@
 ## Workshop addon changelog
+### Revision 302 - 15/09/19
+#### Bans
+* Fixed alignment of page text entry.
+
+#### Map Vote
+* Fixed script error when moving players to the ready room at the end of the round when some players are bots.
+
 ### Revision 301 - 14/07/19
 #### Chatbox
 * Fixed a script error when running older mods that include an old version of `GUIChat`.
