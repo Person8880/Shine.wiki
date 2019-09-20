@@ -1,7 +1,7 @@
 ## Workshop addon changelog
 ### Revision 303 - 18/09/19
 * Fixed `ClientConnect` event being hooked too early after changes in the last update, which meant plugins such as AFK kick would fail to handle connection events properly.
-* Prevented welcome messages plugin from handling bad calls to `Server.DIsconnectClient()`.
+* Prevented welcome messages plugin from handling bad calls to `Server.DisconnectClient()`.
 
 ### Revision 302 - 15/09/19
 #### Bans
