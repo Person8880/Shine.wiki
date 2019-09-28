@@ -78,7 +78,7 @@ The default config looks something like this:
                 "Value": 0
             },
             "MinVotesToFinish": {
-                "Type": "PERCENT",
+                "Type": "FRACTION_OF_PLAYERS",
                 "Value": 0.8
             }
         },
@@ -88,7 +88,7 @@ The default config looks something like this:
                 "Value": 0
             },
             "MinVotesToFinish": {
-                "Type": "PERCENT",
+                "Type": "FRACTION_OF_PLAYERS",
                 "Value": 2
             }
         },
@@ -98,7 +98,7 @@ The default config looks something like this:
                 "Value": 10
             },
             "MinVotesRequired": {
-                "Type": "PERCENT",
+                "Type": "FRACTION_OF_PLAYERS",
                 "Value": 0.6
             }
         }
@@ -141,12 +141,12 @@ Option | Description
 EnableNextMapVote|Decides whether to hold a vote for the next map.
 EnableRTV|Decides whether to allow players to 'rock the vote' (vote to change the map at any time).
 BlockAfterRoundTimeInMinutes|If greater than 0, sets how long in minutes after a round start to block player-initiated map votes.
-NextMapVoteMapTimeFraction|The percentage of the way through the current map the next map vote should be held. For example, a value of 0.5 with a 30 minute map time would display the vote after 15 minutes. The default value is 1, which will hold the next map vote at the end of the map rather than after a fixed time.
+NextMapVoteMapTimeFraction|The fraction of the way through the current map the next map vote should be held. For example, a value of 0.5 with a 30 minute map time would display the vote after 15 minutes. The default value is 1, which will hold the next map vote at the end of the map rather than after a fixed time.
 MaxOptions|Maximum number of maps to provide as voting options per vote.
 VoteLengthInMinutes|Time in minutes a map vote should last before determining the winner.
 ShowVoteChoices|Determines whether to broadcast when a player makes a choice in the vote.
 ForceMenuOpenOnMapVote|Determines whether to force the vote menu open when a vote starts and there is no round in progress. Clients may override this setting.
-Constraints|Determines the rules for starting/ending votes.<ul><li>`StartVote` controls the minimum number of players required to allow players to start a map vote (`MinPlayers`), and the number required to vote for one in order for it to start (`MinVotesRequired`).</li><li>`MapVote` controls the number of votes required to pass a player-initiated vote (`MinVotesRequired`), and the number of votes that will finish it early (`MinVotesToFinish`).</li><li>`NextMapVote` controls the number of votes required to pass an end-of-map vote (`MinVotesRequired`), and the number of votes that will finish it early (`MinVotesToFinish`).</li></ul>Each entry can be either:<ul><li>`ABSOLUTE` - an exact amount of players</li><li>`PERCENT` - a percentage of the total players</li></ul>
+Constraints|Determines the rules for starting/ending votes.<ul><li>`StartVote` controls the minimum number of players required to allow players to start a map vote (`MinPlayers`), and the number required to vote for one in order for it to start (`MinVotesRequired`).</li><li>`MapVote` controls the number of votes required to pass a player-initiated vote (`MinVotesRequired`), and the number of votes that will finish it early (`MinVotesToFinish`).</li><li>`NextMapVote` controls the number of votes required to pass an end-of-map vote (`MinVotesRequired`), and the number of votes that will finish it early (`MinVotesToFinish`).</li></ul>Each entry can be either:<ul><li>`ABSOLUTE` - an exact amount of players</li><li>`FRACTION_OF_PLAYERS` - a fraction of the total players</li></ul>
 VoteSettings|Allows for controlling whether AFK players are considered in map votes. Set `ConsiderAFKPlayersInVotes` to `false` to prevent AFK players from counting towards the total votes. `AFKTimeInSeconds` controls how long a player should be AFK before they are no longer counted.
 
 ### Nomination Options
@@ -197,7 +197,7 @@ EmptyPlayerCount|When there is less than or equal to this many players on the se
 
 Option | Description
 ------ | -----------
-RoundLimit|Sets the maximum number of rounds allowed on the map. This overrides time based cycling and forces there to be this many rounds before a map cycle/vote.
+RoundLimit|Sets the maximum number of rounds allowed on the map. This adds an additional constraint that ensures there can be no more than the given amount of rounds before a map cycle/vote.
 
 ## Commands
 
