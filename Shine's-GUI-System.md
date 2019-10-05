@@ -52,16 +52,3 @@ Control:Destroy()
 ```
 
 Note that if this control has children, they are all destroyed along with it.
-
-## Limitations
-There is a single, very important and very disappointing limitation with GUI in NS2. You cannot place a culled object inside another culled object. For instance, you cannot place a text entry control inside a panel with a scrollbar that is culling objects outside its size.
-
-As far as I know, there's no way around this. You must make sure you never parent an object that is using stencils to another object that is also using stencils.
-
-The controls that use stencils are:
-
-* Panels when Panel:SetScrollable() is set.
-* CategoryPanels use stencils.
-* TabPanels use stencils for the tab list.
-* Lists use stencils.
-* TextEntries use stencils.
