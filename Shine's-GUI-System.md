@@ -4,8 +4,6 @@ Shine uses its own GUI system that is somewhat separate from the rest of the gam
 1. The game's code was often changing, and so I did not want to rely on things that may change at any moment.
 2. I did not like the way the game's GUI was written. It has many annoyances and is hard to work with.
 
-Note: a lot of SGUI has not been stress tested. There may be bugs or some strange behaviour. Please report if you have any issues.
-
 ## Basic principles
 All objects available are stored under `lua/shine/lib/gui/objects` and are loaded at client startup automatically.
 
