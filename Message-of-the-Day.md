@@ -18,9 +18,10 @@ The default config file should look something like this:
     "MessageText": [ "Welcome to my awesome server!", "Admins can be reached @ mywebsite.com", "Have a pleasant stay!" ],
     "MessageColour": [ 255, 255, 255 ],
     "Accepted": {
-      "123456": true
-    }
-  }
+        "123456": true
+    },
+    "__Version": "1.3"
+}
 ```
 
 The file should be called "MotD.json" and should be placed in the directory defined as your plugin config directory (default is config://shine/plugins).
