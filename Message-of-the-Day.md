@@ -13,7 +13,7 @@ The default config file should look something like this:
 ```json
 {
     "URL": "http://www.unknownworlds.com/ns2/",
-    "Mode": 1,
+    "Mode": "TEXT_ONLY",
     "Delay": 5,
     "MessageText": [ "Welcome to my awesome server!", "Admins can be reached @ mywebsite.com", "Have a pleasant stay!" ],
     "MessageColour": [ 255, 255, 255 ],
@@ -28,9 +28,9 @@ The file should be called "MotD.json" and should be placed in the directory defi
 ### Modes
 The MotD plugin has three modes available:
 
-1. Text based only. Shows your set messages to players that join.
-2. Web page only. Opens your set web page when players join.
-3. Hybrid. Shows your set messages to players that join, but opens your set web page when they open the MotD from the vote menu or using !motd.
+1. Text based only (`TEXT_ONLY`). Shows your set messages to players that join.
+2. Web page only (`WEBPAGE_ONLY`). Opens your set web page when players join.
+3. Hybrid (`TEXT_ON_CONNECT`). Shows your set messages to players that join, but opens your set web page when they open the MotD from the vote menu or using !motd.
 
 |Option|Description|
 |------|-----------|
