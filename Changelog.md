@@ -1,4 +1,20 @@
 ## Workshop addon changelog
+### Revision 304 - 05/10/19
+#### MOTD
+* The message displayed on connect now only displays the first time a player connects to the server, and not after every map change. If a player disconnects, then they will see the message again the next time they connect.
+* The `Mode` option now uses an enum instead of a number.
+
+#### Misc
+* Fixed `List` controls not resizing their scrollbar to match changes in the list's size (which caused the admin menu player list's scrollbar to be tiny).
+* All SGUI elements that made use of a stencil box now use the new cropping functionality instead.
+  * This makes nesting cropped elements finally possible.
+  * Note that certain text elements with a negative position will not be rendered at all inside a cropping box (an engine feature/bug).
+* SGUI labels now make use of the new multi-line text alignment functionality.
+  * This allows vertical button element's text to be centre-aligned properly now.
+* The `ShadowLabel` control has been deprecated and is now just an alias for `Label`. `Label` controls can now have a shadow specified (and make use of the new engine-level shadow functionality).
+* SGUI controls can now have multiple styling states enabled at once. Use the new `AddStlyingState`/`RemoveStylingState` methods instead of the old `SetStylingState`. When multiple states define a value for the same property, the last state to be added wins.
+* Fixed `TextEntry` carets being slightly offset too far to the left when deleting text.
+
 ### Revision 303 - 18/09/19
 * Fixed `ClientConnect` event being hooked too early after changes in the last update, which meant plugins such as AFK kick would fail to handle connection events properly.
 * Prevented welcome messages plugin from handling bad calls to `Server.DisconnectClient()`.
