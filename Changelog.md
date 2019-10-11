@@ -1,4 +1,12 @@
 ## Workshop addon changelog
+### Revision 305 - 11/10/19
+#### Chatbox
+* Fixed some labels (commander/rookie tags and wrapped lines) being invisible in the chatbox.
+
+#### Misc
+* Fixed an error being thrown when a plugin that uses a logger has an invalid `LogLevel` in its configuration file. Invalid levels are now replaced with `INFO` and a warning is logged.
+* Fixed tooltips and menus not inheriting styling from their parent element.
+
 ### Revision 304 - 05/10/19
 #### MOTD
 * The message displayed on connect now only displays the first time a player connects to the server, and not after every map change. If a player disconnects, then they will see the message again the next time they connect.
