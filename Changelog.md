@@ -1,4 +1,19 @@
 ## Workshop addon changelog
+### Revision 306 - 03/11/19
+#### AFK Kick
+* Improved debug log output to better explain what the plugin is attempting to do when applying warning actions.
+
+#### Chatbox
+* Fixed labels at the top of the chat history sometimes being invisible until scrolled into view.
+
+#### Commander Bans
+* Fixed script error that could occur when switching between the bans and commander bans tabs in quick succession.
+
+#### Misc
+* Fixed off-by-one error in `TextEntry` mouse to cursor translation which meant clicking near the start of a character would put the caret at the end of it.
+* `Label` controls now ensure they render properly when they are beneath a cropped element.
+* Sending network messages using `Shine:ApplyNetworkMessage` (e.g. through the plugin `SendNetworkMessage` method) now defaults to setting the reliable flag to `true` when omitted rather than throwing an error.
+
 ### Revision 305 - 11/10/19
 #### Chatbox
 * Fixed some labels (commander/rookie tags and wrapped lines) being invisible in the chatbox.
