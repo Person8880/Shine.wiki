@@ -2,7 +2,7 @@
 ### Revision 307 - 21/11/19
 #### Map Vote
 * Buttons that conflict with the vote menu binding are now listed with the action they are bound to during a map vote.
-* Fixed benign error when no map can be found in the map cycle that passes the configured restrictions when cycling the map.
+* Fixed a benign error when no map can be found in the map cycle that passes the configured restrictions when cycling the map.
 
 #### Misc
 * Moved all talk text down below the team HUD when it's displayed at the top of the screen.
