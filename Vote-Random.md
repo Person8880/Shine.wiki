@@ -37,19 +37,19 @@ The default config file should look like this:
 
 ```json
 {
-    "AlwaysEnabled": false,
     "ApplyToBots": false,
+    "AutoShuffleAtRoundStart": false,
     "BalanceMode": "HIVE",
     "BlockAfterRoundTimeInMinutes": 2,
+    "BlockBotsAfterShuffle": true,
     "BlockUntilSecondsIntoMap": 0,
     "DisplayStandardDeviations": false,
+    "EndOfRoundShuffleDelayInSeconds": 30,
     "FallbackMode": "KDR",
     "HighlightTeamSwaps": false,
     "IgnoreCommanders": true,
     "IgnoreSpectators": false,
-    "MinPlayers": 10,
     "NotifyOnVote": true,
-    "PercentNeeded": 0.75,
     "ReconnectLogTimeInSeconds": 0,
     "RemoveAFKPlayersFromTeams": true,
     "StatsRecording": {
@@ -68,22 +68,51 @@ The default config file should look like this:
     },
     "UseLocalFileStats": false,
     "VoteConstraints": {
-        "MinAverageDiffToAllowShuffle": 75,
-        "MinPlayerFractionToConstrain": 0.9,
-        "MinStandardDeviationDiffToAllowShuffle": 0
+        "InGame": {
+            "FractionNeededToPass": 0.75,
+            "MinAverageDiffToAllowShuffle": 75,
+            "MinPlayerFractionToConstrainSkillDiff": 0.9,
+            "MinPlayers": 10,
+            "MinStandardDeviationDiffToAllowShuffle": 0,
+            "StartOfRoundGraceTimeInSeconds": 0
+        },
+        "PreGame": {
+            "FractionNeededToPass": 0.75,
+            "MinAverageDiffToAllowShuffle": 75,
+            "MinPlayerFractionToConstrainSkillDiff": 0.9,
+            "MinPlayers": 10,
+            "MinStandardDeviationDiffToAllowShuffle": 0
+        }
     },
     "VoteCooldownInMinutes": 15,
     "VotePassActions": {
         "InGame": {
             "DurationInMinutes": 15,
             "EnforcementDurationType": "TIME",
-            "EnforcementPolicy": [ "ASSIGN_PLAYERS" ],
+            "EnforcementPolicy": [
+                {
+                    "MaxPlayers": 0,
+                    "MinPlayers": 0,
+                    "Type": "ASSIGN_PLAYERS"
+                },
+            ],
             "ShufflePolicy": "INSTANT"
         },
         "PreGame": {
             "DurationInMinutes": 15,
             "EnforcementDurationType": "TIME",
-            "EnforcementPolicy": [ "ASSIGN_PLAYERS", "BLOCK_TEAMS" ],
+            "EnforcementPolicy": [
+                {
+                    "MaxPlayers": 0,
+                    "MinPlayers": 0,
+                    "Type": "ASSIGN_PLAYERS"
+                },
+                {
+                    "MaxPlayers": 0,
+                    "MinPlayers": 0,
+                    "Type": "BLOCK_TEAMS"
+                }
+            ],
             "ShufflePolicy": "INSTANT"
         }
     },
@@ -92,7 +121,7 @@ The default config file should look like this:
         "ConsiderAFKPlayersInVotes": true
     },
     "VoteTimeoutInSeconds": 60,
-    "__Version": "2.7"
+    "__Version": "2.8"
 }
 ```
 
@@ -101,14 +130,14 @@ The file should be called “VoteRandom.json” and should be placed in the dire
 |Option|Description|
 |------|-----------|
 |VoteCooldownInMinutes|Determines the number of minutes to wait after a vote before another can be started.|
-|MinPlayers|Minimum number of players needed on the server for the vote to be enabled.|
-|PercentNeeded|Percentage of players needing to vote for it to pass.|
 |NotifyOnVote|Sets whether all players should be notified through the chat when a player votes to shuffle the teams.|
 |ApplyToBots|Sets whether to consider bots when shuffling teams. When disabled, all bots will be removed from the server on a successful shuffle.|
+|BlockBotsAfterShuffle|Sets whether to block bots from being added after a shuffle has occurred until a round has completed (and `ApplyToBots` is `false`).|
 |BalanceMode|Sets the method the plugin should use to balance the teams. Available modes are:<ul><li>`RANDOM`</li><li>`SCORE`</li><li>`KDR`</li><li>`HIVE`</li>|
 |FallbackMode|If you are using Hive skill rank sorting, this method will be used to sort those with a 0 skill rank (can be any mode except `HIVE`).|
+|EndOfRoundShuffleDelayInSeconds|Sets how long to wait after the end of a round before applying a queued shuffle (from an `END_OF_PERIOD` shuffle during a round, or an ongoing time-based enforcement of teams).| 
 |VoteTimeoutInSeconds|After this many seconds with no votes, the vote count is reset to 0 if it never passed.|
-|AlwaysEnabled|Forces teams to be shuffled at the start of each round and changes the vote to instead disable automatic shuffling for the next round if it passes.|
+|AutoShuffleAtRoundStart|Forces teams to be shuffled at the start of each round and changes the vote to instead disable automatic shuffling for the next round if it passes.|
 |IgnoreCommanders|Sets whether to ignore commanders when sorting.|
 |IgnoreSpectators|Sets whether to ignore spectators when sorting.|
 |BlockUntilSecondsIntoMap|If set to a value greater than 0, it will block votes for shuffling teams until this many seconds have passed after a map change.|
@@ -118,7 +147,7 @@ The file should be called “VoteRandom.json” and should be placed in the dire
 |DisplayStandardDeviations|If set to true and the sorting mode is Hive skill, then the standard deviation of Hive skill values for Marines and Aliens will be displayed on the scoreboard.|
 |RemoveAFKPlayersFromTeams|Sets whether to remove AFK players from teams when shuffling (and move them to the ready room).
 |TeamPreferences|Controls how to track players that get to play their preferred team. This is used to attempt to give every player a fair chance at playing the team they want to by remembering who got to play on the team they wanted after a round.<ul><li>`CostWeighting` - determines how strongly to weight team preferences when optimising teams (phase 3 above). Value must be one of:<ul><li>`NONE`</li><li>`LOW`</li><li>`MEDIUM`</li><li>`HIGH`</li></ul><li>`MaxHistoryRounds` - determines how many rounds to record to provide additional weighting information.</li><li>`MinRoundLengthToRecordInSeconds` - the minimum time a round must be played before team preferences are recorded.</li><li>`MaxFriendGroupSize` - the maximum size allowed for groups of friends.</li><li>`PlayWithFriendsWeighting` - how strongly to weight friend groups when optimising teams (phase 3 above). Value must be one of:<ul><li>`NONE`</li><li>`LOW`</li><li>`MEDIUM`</li><li>`HIGH`</li></ul></li><li>`FriendGroupInviteDurationInSeconds` - how long an invitation to join a friend group should be displayed to a player before being cancelled.</li><li>`FriendGroupInviteCooldownInSeconds`- how long after a friend group invitation is denied or cancelled before the inviter can send another invite to the same player.</li></ul>|
-|VoteConstraints|Controls when a shuffle vote should be permitted. Note that this only applies to the `HIVE` mode. <ul><li>`MinPlayerFractionToConstrain` - the fraction of players required to be on playing teams before constraints will be applied.</li><li>`MinAverageDiffToAllowShuffle` - if the difference in average skill exceeds this amount, voting is permitted.</li><li>`MinStandardDeviationDiffToAllowShuffle` - if the difference in standard deviation of skill exceeds this amount, and this amount is greater than 0, voting is permitted.</li></ul> Constraints are applied as an OR condition, that is, if either of the minimum skill difference values are met a vote is allowed.<br>Note that voting will also be permitted if the difference in the number of players on each team exceeds 1, regardless of skill values.
+|VoteConstraints|Controls when a shuffle vote should be permitted and what is required to pass. The behaviour may be configured for votes that pass before a game has started (`PreGame`) and for votes that pass during a game (`InGame`). The `InGame` rules can be delayed at the start of a round by using the `StartOfRoundGraceTimeInSeconds` option (e.g. to allow a lower fraction of votes for shuffle votes right at the start of a round).<br><br>Configurable options per game state are:<ul><li>`MinPlayers` - Minimum number of players needed on the server for the vote to be enabled.</li><li>`FractionNeededToPass` - Fraction of players needing to vote for it to pass.</li><li>`MinPlayerFractionToConstrainSkillDiff` - the fraction of players required to be on playing teams before skill difference constraints will be applied. Note that this only applies to the `HIVE` mode. </li><li>`MinAverageDiffToAllowShuffle` - if the difference in average skill exceeds this amount, voting is permitted.</li><li>`MinStandardDeviationDiffToAllowShuffle` - if the difference in standard deviation of skill exceeds this amount, and this amount is greater than 0, voting is permitted.</li></ul> Skill difference constraints are applied as an OR condition, that is, if either of the minimum skill difference values are met a vote is allowed.<br>Note that voting will also be permitted if the difference in the number of players on each team exceeds 1, regardless of skill values.
 |VotePassActions|Controls how a shuffle should be applied after a successful vote. The behaviour may be configured for votes that pass before a game has started (`PreGame`) and for votes that pass during a game (`InGame`).<ul><li>`ShufflePolicy` - determines when to apply the shuffle. May be one of:<ul><li>`INSTANT` - immediately when the vote passes (will also reset the round if one is in-progress)</li><li>`END_OF_PERIOD` - when the current game state ends (i.e. the in-progress round ends, or a new round starts)</li><li>`NEXT_ROUND` - when the next round begins</li></ul><li>`EnforcementPolicy` - how to enforce the teams (if at all). Available values are:<ul><li>`ASSIGN_PLAYERS` - auto-assign players onto teams</li><li>`BLOCK_TEAMS` - block players from switching teams</li></li><li>`EnforcementDurationType` - determines how long to enforce any restrictions defined in the `EnforcementPolicy`. Available values are:<ul><li>`NONE` - do not enforce anything</li><li>`TIME` - use the provided `DurationInMinutes` to enforce for the given time after the shuffle is applied</li><li>`PERIOD` - enforce for the entire period after the shuffle is applied (e.g. if the teams shuffle at the start of a round, then enforcement will last until the round ends)</li></li></ul>
 |VoteSettings|Allows for controlling whether AFK players are considered in votes. Set `ConsiderAFKPlayersInVotes` to `false` to prevent AFK players from counting towards the total votes. `AFKTimeInSeconds` controls how long a player should be AFK before they are no longer counted.|
 
