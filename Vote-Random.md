@@ -132,7 +132,7 @@ The file should be called “VoteRandom.json” and should be placed in the dire
 |VoteCooldownInMinutes|Determines the number of minutes to wait after a vote before another can be started.|
 |NotifyOnVote|Sets whether all players should be notified through the chat when a player votes to shuffle the teams.|
 |ApplyToBots|Sets whether to consider bots when shuffling teams. When disabled, all bots will be removed from the server on a successful shuffle.|
-|BlockBotsAfterShuffle|Sets whether to block bots from being added after a shuffle has occurred until a round has completed (and `ApplyToBots` is `false`).|
+|BlockBotsAfterShuffle|Sets whether to block bots from being added after a shuffle has occurred until a round has completed (if `ApplyToBots` is `false`).|
 |BalanceMode|Sets the method the plugin should use to balance the teams. Available modes are:<ul><li>`RANDOM`</li><li>`SCORE`</li><li>`KDR`</li><li>`HIVE`</li>|
 |FallbackMode|If you are using Hive skill rank sorting, this method will be used to sort those with a 0 skill rank (can be any mode except `HIVE`).|
 |EndOfRoundShuffleDelayInSeconds|Sets how long to wait after the end of a round before applying a queued shuffle (from an `END_OF_PERIOD` shuffle during a round, or an ongoing time-based enforcement of teams).| 
