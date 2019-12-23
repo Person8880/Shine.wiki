@@ -48,7 +48,7 @@ The default config looks something like this:
             }
         ]
     },
-    "__Version": "2.2"
+    "__Version": "2.3"
 }
 ```
 
@@ -70,12 +70,18 @@ DefaultTemplate | Sets the default template to apply to all messages in the cycl
 InitialDelayInSeconds | Determines how long to delay the first message when the cycle is first started. This will only apply on the first loop of a cycle, once it repeats the message's normal delay will be used. | `"InitialDelayInSeconds": 0`
 IntervalInSeconds | Determines how much time (in seconds) between messages by default. Individual messages may override this using `DelayInSeconds`. | `"IntervalInSeconds": 60"`
 Messages | An array of messages to be displayed as part of the cycle. These will be displayed in order unless `RandomiseOrder` is set to `true`.
+MaxPlayers | If the player count exceeds this value, the cycle will stop. | `"MaxPlayers": 15`
+MinPlayers | If the player count is less than this value, the cycle will stop. | `"MinPlayers": 5`
 RandomiseOrder | Sets whether messages should be displayed in a random order, or in sequence. | `"RandomiseOrder": false`
 Loop | Sets whether to loop the message cycle, or run the cycle only once. | `"Loop": true`
 StartedBy | An optional array of trigger names that will start this cycle. Available triggers are the same as those for `TriggeredAdverts` listed above, but also including `STARTUP` to indicate that the cycle should be automatically started. | `"StartedBy": [ "START_OF_ROUND" ]`
 StartTriggerConfig | When using `SYSTEM_TIME` triggers, this should be a map of trigger type to its configuration. | `"StartTriggerConfig": { "SYSTEM_TIME": { "TriggerTimes": [ "06:00" ] } }`
 StoppedBy | An optional array of trigger names that will stop this cycle. Triggers are the same as `StartedBy`. | `"StoppedBy": [ "END_OF_ROUND" ]`
 StopTriggerConfig | Same as `StartTriggerConfig`, except providing configuration for stopping triggers. | `"StopTriggerConfig ": { "SYSTEM_TIME": { "TriggerTimes": [ "06:05" ] } }`
+
+#### Player Count Restrictions
+
+Note that the min/max player restrictions will automatically start/stop cycles with no triggers, but only automatically **stop** cycles that have triggers. When a cycle's trigger fires, the player count rules are evaluated too, meaning the cycle may not actually start.
 
 ### Advert Options
 Adverts should be a table with the keys listed below. Templates can be used to define the colours/prefix etc. for many adverts in one place.
@@ -106,8 +112,14 @@ Maps | A whitelist of maps that the advert can be displayed on. | `"Maps": { "ns
 ExcludedMaps | A blacklist of maps that the message should not be displayed on. | `"ExcludedMaps": { "ns2_docking": true }`
 GameState | The gamestate(s) to allow the message to display under.<br>May be either a single state or a list of states, whose values may be: <ul><li>`NotStarted`</li><li>`WarmUp`</li><li>`PreGame`</li><li>`Countdown`</li><li>`Started`</li><li>`Team1Won`</li><li>`Team2Won`</li><li>`Draw`</li></ul> | `"GameState": [ "WarmUp", "NotStarted" ]`
 Team | The team(s) to display the message to. May be one of: <ul><li>`MARINE`</li><li>`ALIEN`</li><li>`READY_ROOM`</li><li>`SPECTATOR`</li></ul> | `"Team": [ "ALIEN", "MARINE" ]`
+MaxPlayers | If the player count exceeds this value, the advert will not be displayed. | `"MaxPlayers": 15`
+MinPlayers | If the player count is less than this value, the advert will not be displayed. | `"MinPlayers": 5`
 DelayInSeconds | The time to wait after the previous message has been displayed before displaying this message. | `"DelayInSeconds": 30`
 TriggerTimes | When an advert is under `SYSTEM_TIME` in `TriggeredAdverts`, this is the list of dates/times to display the advert. The expected format for date/times is `YYYY-MM-dd HH:mm:ss`, and for times is `HH:mm:ss`, where seconds are optional. | `"TriggerTimes": [ "06:00" ]`
+
+#### Player Count Restrictions
+
+Triggered adverts will not display if their min/max player restrictions are not met. Adverts in a cycle that are not valid for the current player count will be skipped without causing a delay, and the cycle will keep skipping adverts until it finds one that is valid to display.
 
 #### Placeholders
 
