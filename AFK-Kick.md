@@ -6,7 +6,7 @@ The default config file should look something like this:
 
 ```json
 {
-    "KickTime": 15,
+    "KickTimeInMinutes": 15,
     "MinPlayers": 10,
     "MovementDelaySeconds": 0,
     "Delay": 1,
@@ -18,7 +18,7 @@ The default config file should look something like this:
     "MarkPlayersAFK": true,
     "WarnMinPlayers": 5,
     "Warn": true,
-    "WarnTime": 5,
+    "WarnTimeInMinutes": 5,
     "WarnActions": {
         "NoImmunity": [ "NOTIFY", "MOVE_TO_READY_ROOM" ],
         "PartialImmunity": [ "NOTIFY", "MOVE_TO_SPECTATE" ]
@@ -27,7 +27,8 @@ The default config file should look something like this:
         "NoImmunity": "STRICT",
         "PartialImmunity": "STRICT"
     },
-    "__Version": "1.9"
+    "PlayerCountRules": [],
+    "__Version": "1.10"
 }
 ```
 
@@ -37,7 +38,7 @@ There are a few options available to tune the plugin to your liking.
 
 Option | Description
 ------ | -----------
-KickTime | Controls how long (in minutes) a player has to be AFK before being kicked out.
+KickTimeInMinutes | Controls how long (in minutes) a player has to be AFK before being kicked out.
 MinPlayers | Controls how many players should be present in the server before starting to kick AFK players.
 MovementDelaySeconds | Sets the number of seconds after a player is warned before any move actions are applied to them.
 Delay | Controls how long (in minutes) after a player joins the plugin should wait before starting to check them.
@@ -47,11 +48,29 @@ IgnoreSpectators | Sets whether to exclude spectators from AFK checks.
 KickOnConnect | When true, players who are AFK past the kick time will not be kicked until the server is full and a new player tries to join.
 KickTimeIsAFKThreshold | When a player has been AFK for `KickTime * KickTimeIsAFKThreshold`, they will be marked as AFK on the scoreboard.
 MarkPlayersAFK | Sets whether to mark players as AFK on the scoreboard or not.
+PlayerCountRules | An array of rules to set any of `WarnTimeInMinutes`, `KickTimeInMinutes` or `MarkPlayersAFK` based on the current player count.
 WarnMinPlayers | Controls how many players should be present in the server before starting to warn, but not kick, players.
 Warn | Controls whether players should be warned about being kicked.
-WarnTime | Controls how long (in minutes) a player has to be AFK before being warned.
+WarnTimeInMinutes | Controls how long (in minutes) a player has to be AFK before being warned.
 WarnActions | Controls the actions to take when a player is warned.<br><br>Those under `NoImmunity` apply to players with no access to `sh_afk` or `sh_afk_partial`. Those under `PartialImmunity` apply to those with access to `sh_afk_partial` only.<br><br>The available actions are: <ul><li>`NOTIFY` - plays a sound and flashes the taskbar</li><li>`MOVE_TO_READY_ROOM` - moves the player to the ready room (cannot be used with `MOVE_TO_SPECTATE`)</li><li>`MOVE_TO_SPECTATE` - moves the player to spectate (cannot be used with `MOVE_TO_READY_ROOM`)</li></ul>
 Leniency | Controls how the plugin resets a player's AFK time. As with `WarnActions`, this is configurable based on immunity. The options are: <ul><li>`STRICT` - AFK time is only reduced by activity, not reset.</li><li>`LENIENT_FOR_SPECTATORS` - spectators will reset their AFK time with activity, but strict mode is still applied to non-spectators.<li>`LENIENT` - AFK time is reset by activity for all players.</li></ul>
+
+### Player Count Rules
+
+Some configuration options can be configured based on player count. The `PlayerCountRules` field should contain an array of rules with a `MaxPlayers` and optionally `MinPlayers` bound at which the rule's configuration options are applied. For example:
+
+```json
+"PlayerCountRules": [
+    {
+        "MaxPlayers": 10,
+        "WarnTimeInMinutes": 1,
+        "KickTimeInMinutes": 5,
+        "MarkPlayersAFK": false
+    }
+]
+```
+
+This rule would set the warn time to 1 minute, the kick time to 5 minutes and disable marking players as AFK when the number of players on the server is less than or equal to 10. For all other player counts, the default values specified in the top-level configuration are used.
 
 ## Immunity
 If you wish to provide immunity to certain players, then give them access to the **sh_afk** command. This is not a console command, but if a user has permission to it they are immune to being warned and kicked.
