@@ -1,10 +1,10 @@
 ## Workshop addon changelog
 ### Revision 308 - 24/12/19
 #### Adverts
-* Advert streams and individual adverts can now specify a `MinPlayers` and/or `MaxPlayers` constraint to prevent them displaying if the player count is not in bounds.
-  * Streams with no trigger will automatically start/stop as the player count changes.
-  * Streams with a trigger will stop if the player count is no longer in range, but will **not** automatically start if the player count changes to be in range. The player count conditions are evaluated when the stream's trigger fires only.
-  * A stream with adverts with their own player count range will skip each advert that is not valid for the current player count until one is found that is.
+* Advert cycles and individual adverts can now specify a `MinPlayers` and/or `MaxPlayers` constraint to prevent them displaying if the player count is not in bounds.
+  * Cycles with no trigger will automatically start/stop as the player count changes.
+  * Cycles with a trigger will stop if the player count is no longer in range, but will **not** automatically start if the player count changes to be in range. The player count conditions are evaluated when the cycle's trigger fires only.
+  * A cycle with adverts with their own player count range will skip each advert that is not valid for the current player count until one is found that is.
 
 #### AFK Kick
 * Warning time, kick time and marking players AFK can now be configured based on player count using an array of intervals in the `PlayerCountRules` field.
