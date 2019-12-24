@@ -1,4 +1,29 @@
 ## Workshop addon changelog
+### Revision 308 - 24/12/19
+#### Adverts
+* Advert streams and individual adverts can now specify a `MinPlayers` and/or `MaxPlayers` constraint to prevent them displaying if the player count is not in bounds.
+  * Streams with no trigger will automatically start/stop as the player count changes.
+  * Streams with a trigger will stop if the player count is no longer in range, but will **not** automatically start if the player count changes to be in range. The player count conditions are evaluated when the stream's trigger fires only.
+  * A stream with adverts with their own player count range will skip each advert that is not valid for the current player count until one is found that is.
+
+#### AFK Kick
+* Warning time, kick time and marking players AFK can now be configured based on player count using an array of intervals in the `PlayerCountRules` field.
+
+#### Base Commands
+* The `sh_listmaps` command is now allowed for all players by default.
+
+#### Map Vote
+* Fixed occasional script error when moving players back to the ready room.
+
+#### Shuffle
+* Enforcement policies can now specify `MinPlayers` and `MaxPlayers` to decide when they apply.
+* Starting and passing conditions for the shuffle vote can now be configured depending on the current game state (`PreGame` or `InGame`) in the same way as `VotePassActions`.
+  * A grace time can be specified (`StartOfRoundGraceTimeInSeconds`) to delay the transition to `InGame` to allow votes to use more lenient pass conditions at the very start of a round.
+* Added `BlockBotsAfterShuffle` option to configure whether bots should be prevented from being added to teams after a shuffle vote (applies only if `ApplyToBots` is `false`).
+* Improved behaviour of automatic shuffling:
+  * Auto-shuffling now occurs after a reset round is started again.
+  * Shuffling due to previous votes now has a configurable delay time (`EndOfRoundShuffleDelayInSeconds`) after a round ends before it is applied.
+
 ### Revision 307 - 21/11/19
 #### Map Vote
 * Buttons that conflict with the vote menu binding are now listed with the action they are bound to during a map vote.
