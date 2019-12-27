@@ -39,13 +39,13 @@ There are a few options available to tune the plugin to your liking.
 Option | Description
 ------ | -----------
 KickTimeInMinutes | Controls how long (in minutes) a player has to be AFK before being kicked out.
-MinPlayers | Controls how many players should be present in the server before starting to kick AFK players.
+MinPlayers | Controls how many players should be present in the server before starting to kick AFK players. When using `KickOnConnect`, values less than the number of player slots will be ignored.
 MovementDelaySeconds | Sets the number of seconds after a player is warned before any move actions are applied to them.
 Delay | Controls how long (in minutes) after a player joins the plugin should wait before starting to check them.
 SampleIntervalInSeconds | Controls how frequent movement should be sampled. Lower values will potentially be more costly to server performance with higher player counts, but result in more accurate tracking.
 OnlyCheckOnStarted | Controls whether to check only when a game is in progress, or all the time.
 IgnoreSpectators | Sets whether to exclude spectators from AFK checks.
-KickOnConnect | When true, players who are AFK past the kick time will not be kicked until all player slots are filled and a new player tries to join.
+KickOnConnect | When true, players who are AFK past the kick time will not be kicked until the number of players is greater equal the larger of `MinPlayers` and the number of player slots, and a new player tries to join.
 KickTimeIsAFKThreshold | When a player has been AFK for `KickTime * KickTimeIsAFKThreshold`, they will be marked as AFK on the scoreboard.
 MarkPlayersAFK | Sets whether to mark players as AFK on the scoreboard or not.
 PlayerCountRules | An array of rules to set any of `WarnTimeInMinutes`, `KickTimeInMinutes` or `MarkPlayersAFK` based on the current player count.
