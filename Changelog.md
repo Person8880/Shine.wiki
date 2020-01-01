@@ -1,4 +1,26 @@
 ## Workshop addon changelog
+### Revision 309 - 01/01/20
+#### AFK Kick
+* Fixed players being kicked when a round is not in progress, `OnlyCheckOnStarted` is `true` and `KickOnConnect` is `true`.
+* `MinPlayers` is now used when `KickOnConnect` is `true` providing it is between the number of player slots, and the number of player + spectator slots.
+
+#### Logging
+* Added log messages when the Alien commander starts consuming, cancels consuming, and finishes consuming buildings, controlled by the `LogConsuming` config option (defaulting to `true`).
+* Added a log message when a Marine commander cancels recycling a building (controlled by the existing `LogRecycling` config option).
+
+#### Map Vote
+* Added `VoteSettings.ConsiderSpectatorsInVotes` option to control whether spectators are included in votes.
+
+#### Shuffle
+* Spectators are no longer considered part of the total player count for `MinPlayerFractionToConstrainSkillDiff`.
+* Added `VoteSettings.ConsiderSpectatorsInVotes` option to control whether spectators are included in votes.
+
+#### Vote All Talk
+* Added `VoteSettings.ConsiderSpectatorsInVotes` option to control whether spectators are included in votes.
+
+#### Misc
+* The admin menu button in the vote menu no longer pops into view the first time the menu is opened, and it will be added/removed automatically if user data is reloaded and a player's access to the admin menu has changed.
+
 ### Revision 308 - 24/12/19
 #### Adverts
 * Advert cycles and individual adverts can now specify a `MinPlayers` and/or `MaxPlayers` constraint to prevent them displaying if the player count is not in bounds.
