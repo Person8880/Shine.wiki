@@ -70,21 +70,21 @@ The default config file should look like this:
     "VoteConstraints": {
         "InGame": {
             "FractionNeededToPass": 0.75,
-            "MinAverageDiffToAllowShuffle": 75,
+            "MinAverageDiffToAllowShuffle": 100,
             "MinPlayerFractionToConstrainSkillDiff": 0.9,
             "MinPlayers": 10,
             "MinStandardDeviationDiffToAllowShuffle": 0,
             "StartOfRoundGraceTimeInSeconds": 0
         },
         "PreGame": {
-            "FractionNeededToPass": 0.75,
+            "FractionNeededToPass": 0.6,
             "MinAverageDiffToAllowShuffle": 75,
             "MinPlayerFractionToConstrainSkillDiff": 0.9,
             "MinPlayers": 10,
             "MinStandardDeviationDiffToAllowShuffle": 0
         }
     },
-    "VoteCooldownInMinutes": 15,
+    "VoteCooldownInMinutes": 1,
     "VotePassActions": {
         "InGame": {
             "DurationInMinutes": 15,
