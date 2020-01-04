@@ -13,7 +13,8 @@ The default config file should look something like this:
     "PercentNeeded": 0.6,
     "VoteSettings": {
         "AFKTimeInSeconds": 60,
-        "ConsiderAFKPlayersInVotes": true
+        "ConsiderAFKPlayersInVotes": true,
+        "ConsiderSpectatorsInVotes": true
     },
     "VoteTimeoutInSeconds": 60,
     "__Version": "1.1"
