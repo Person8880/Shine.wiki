@@ -114,7 +114,8 @@ The default config looks something like this:
     },
     "VoteSettings": {
       "AFKTimeInSeconds": 60,
-      "ConsiderAFKPlayersInVotes": true
+      "ConsiderAFKPlayersInVotes": true,
+      "ConsiderSpectatorsInVotes": true
     },
     "__Version": "1.11"
 }
