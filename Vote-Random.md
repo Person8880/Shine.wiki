@@ -118,7 +118,8 @@ The default config file should look like this:
     },
     "VoteSettings": {
         "AFKTimeInSeconds": 60,
-        "ConsiderAFKPlayersInVotes": true
+        "ConsiderAFKPlayersInVotes": true,
+        "ConsiderSpectatorsInVotes": true
     },
     "VoteTimeoutInSeconds": 60,
     "__Version": "2.8"
