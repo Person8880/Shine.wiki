@@ -13,8 +13,6 @@ The vote random plugin offers a vote to force shuffle the teams either for a set
 
 If you wish to make a player immune to being forced onto a team, give them access to **sh_randomimmune**. Note that when the `afkkick` plugin is also enabled, all shuffling modes will move players that have been AFK for over a minute into the ready room before shuffling the remaining players.
 
-Note that KDR and SPM are normalised into the 0 - 2000 range, so that the standard deviation and average tolerance config options have similar usage with all balance modes.
-
 ### Team Balancing Process
 
 The team balancing process has 4 phases:
