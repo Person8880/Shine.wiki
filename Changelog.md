@@ -1,4 +1,13 @@
 ## Workshop addon changelog
+### Revision 310 - 25/01/20
+#### Vote Shuffle
+* Fixed skill difference constraints preventing a shuffle when team player counts differ by 1 and there is an eligible player in the ready room that could be shuffled to make the teams even.
+* Added an indication of the team preference of the friend group a player is in to make it clear when a player's own preference differs from the rest of the group.
+
+#### Misc
+* Pressing the escape key when the vote menu is open now only closes the vote menu and does not also open the main menu.
+* Improved validation of user data.
+
 ### Revision 309 - 01/01/20
 #### AFK Kick
 * Fixed players being kicked when a round is not in progress, `OnlyCheckOnStarted` is `true` and `KickOnConnect` is `true`.
