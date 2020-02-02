@@ -10,6 +10,7 @@ The default config file should look something like this:
     "LogCommanderLogin": true,
     "LogConnections": true,
     "LogConstruction": true,
+    "LogConsuming": true,
     "LogEjectVotes": true,
     "LogGameVotes": true,
     "LogKills": true,
@@ -17,7 +18,7 @@ The default config file should look something like this:
     "LogRecycling": true,
     "LogRoundStartEnd": true,
     "LogTeamJoins": true,
-    "__Version": "1.1"
+    "__Version": "1.2"
 }
 ```
 
@@ -29,6 +30,7 @@ LogChat | Sets if chat messages are logged.
 LogCommanderLogin | Sets if commanders logging in and out of command structures is logged.
 LogConnections | Sets if players connecting and disconnecting is logged.
 LogConstruction | Sets if structures being built is logged.
+LogConsuming | Sets if consuming of Alien structures is logged.
 LogEjectVotes | Sets if eject votes are logged.
 LogGameVotes | Sets if votes initiated through the game's vote menu (e.g. kick player, randomise ready room) are logged.
 LogKills | Sets if kills are logged.
