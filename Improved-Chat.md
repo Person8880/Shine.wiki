@@ -1,7 +1,9 @@
 ## Overview
 The improved chat plugin allows for rich text messages to be displayed in the chat, and is required by the `adverts` and `welcomemessages` plugins if using rich text advert/join/leave messages.
 
-It also allows attaching tags to chat messages from certain users/groups.
+It also allows attaching tags to chat messages from certain users/groups, which look like this (showing the most extreme case with command + rookie tags also):
+
+![chat_tags](https://user-images.githubusercontent.com/2347788/72681514-468b0500-3abc-11ea-98b0-713e15de2056.png)
 
 ## Config
 The default config file should look something like this:
