@@ -11,6 +11,7 @@ The default config file should look something like this:
 ```json
 {
     "DisplayChatTagsInTeamChat": false,
+    "LogLevel": "INFO",
     "__Version": "1.0"
 }
 ```
