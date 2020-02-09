@@ -46,7 +46,24 @@ Messages in the `Users` table can have one or both of `Welcome` and `Leave` mess
 
 Option | Description
 ------ | -----------
-Prefix | The prefix text to display.
-PrefixColour | The colour to give the prefix text.
-Message | The main message to display.
-Colour | The colour to give the main message text.
+Prefix | The prefix text to display (ignored if the message is rich text).
+PrefixColour | The colour to give the prefix text (ignored if the message is rich text).
+Message | The main message to display. This can either be a string, or a list of colour/string pairs to define a rich text message.
+Colour | The colour to give the main message text (ignored if the message is rich text).
+
+#### Rich Text Messages
+When the [improved chat](https://github.com/Person8880/Shine/wiki/Improved-Chat) plugin is enabled, messages can be defined as a list with more than 2 colours.
+
+For example, the following would show the player's name in yellow with the rest of the text in white:
+```json
+"Welcome": {
+    "Message": [
+        [ 255, 255, 255 ],
+        "Oh noes! ",
+        [ 255, 255, 0 ],
+        "PlayerName",
+        [ 255, 255, 255 ],
+        " has joined."
+    ]
+}
+```
