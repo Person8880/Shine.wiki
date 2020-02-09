@@ -102,11 +102,11 @@ This would be an advert that is displayed at the top of the screen, rather than 
 #### Available Options
 Option | Description | Example
 ------ | ----------- | -------
-Message | The message to display. Some triggers will also provide placeholder values (see below). | `"Message": "This is an advert"`
-Colour | The (RGB) colour to give the message. | `"Colour": [ 255, 255, 255 ]`
-Prefix | An optional prefix to display. | `"Prefix": "[Info]"`
-PrefixColour | The colour to give the prefix. | `"PrefixColour": [ 0, 200, 255 ]`
-Type | `chat` or `csay`. Only `chat` messages can use a prefix. | `"Type": "chat"`
+Message | The message to display. Some triggers will also provide placeholder values (see below). If the [improved chat](https://github.com/Person8880/Shine/wiki/Improved-Chat) plugin is enabled, this can also be a list of colour/string pairs to create a rich text message (see below). | `"Message": "This is an advert"`
+Colour | The (RGB) colour to give the message (not applicable if `Message` is rich text). | `"Colour": [ 255, 255, 255 ]`
+Prefix | An optional prefix to display (not applicable if `Message` is rich text). | `"Prefix": "[Info]"`
+PrefixColour | The colour to give the prefix (not applicable if `Message` is rich text). | `"PrefixColour": [ 0, 200, 255 ]`
+Type | `chat` or `csay`. Only `chat` messages can use a prefix or be rich text. | `"Type": "chat"`
 Position | If `Type` is `csay`, then one of `bottom` or `top` to control where on the screen the message displays. | `"Position": "top"`
 Maps | A whitelist of maps that the advert can be displayed on. | `"Maps": { "ns2_docking": true }`
 ExcludedMaps | A blacklist of maps that the message should not be displayed on. | `"ExcludedMaps": { "ns2_docking": true }`
@@ -136,3 +136,34 @@ Trigger | Placeholders | Example
 `COMMANDER_EJECTED` | `CommanderName` | `{CommanderName} was ejected.`
 `MARINE_COMMANDER_EJECTED` | `CommanderName`
 `ALIEN_COMMANDER_EJECTED` | `CommanderName`
+
+#### Rich Text Messages
+
+When the [improved chat](https://github.com/Person8880/Shine/wiki/Improved-Chat) plugin is enabled, advert messages can be defined as rich text, allowing for more than 2 colours.
+
+For example, the following would display the given text in white, except the word "awesome" which would be green:
+
+```json
+{
+    "Message": [
+        [ 255, 255, 255 ],
+        "Welcome to our ",
+        [ 0, 255, 0 ],
+        "awesome",
+        [ 255, 255, 255 ],
+        "server!"
+    ]
+}
+```
+
+Each segment of text can use placeholders as with non-rich text messages.
+
+If using a template, you can define a `Message` list in the template, and all of its values will be added to the start of every message that uses the template. For example, the following template will add a blue "[Info]" prefix to any rich text message:
+
+```json
+"Templates": {
+    "RichTextChatNotification": {
+    	"Message": [ [ 0, 200, 255 ], "[Info] " ]
+    }
+}
+```
