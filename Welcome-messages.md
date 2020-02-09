@@ -28,7 +28,7 @@ The default config should look something like this:
     "MessageDelay": 5,
     "ShowGeneric": false,
     "ShowForBots": false,
-    "__Version": "1.3"
+    "__Version": "1.4"
   }
 ```
 
