@@ -16,7 +16,6 @@ This overhaul is entirely optional, the underlying chat interaction has been ref
   * When playing as an alien, the chat avoids overlapping any status indicators.
   * When playing as a commander, the chat avoids overlapping both the minimap and control group icons.
   * When spectating, the chat avoids overlapping the minimap.
-* Fixes commander/rookie state often being delayed in chat messages by networking the client ID instead of iterating the scoreboard data without a refresh.
 
 #### Adverts
 * Advert messages can now be defined as rich text when the `improvedchat` plugin is active. Use an array of strings and colours for the `Message` field in an advert to make it rich text.
