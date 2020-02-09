@@ -1,4 +1,52 @@
 ## Workshop addon changelog
+### Revision 311 - 09/02/20
+This update adds a new plugin, "improvedchat", that overhauls the chat system outside the chatbox (and updates the chatbox to account for it) to allow for rich text messages.
+
+This overhaul is entirely optional, the underlying chat interaction has been refactored into an API, where the `improvedchat` plugin is simply a provider that allows for rich text. If the plugin is disabled, the old vanilla chat is used and any rich text messages are converted into 2-colour messages.
+
+#### Improved Chat
+* Enables rich text messages in the chat, allowing other plugins to enrich messages with colour/images.
+* Allows certain users/groups to have a chat tag that is displayed before their chat messages, which consists of coloured text and an optional image (e.g. a badge icon). See the [wiki page](https://github.com/Person8880/Shine/wiki/Improved-Chat) for an explanation of how to configure chat tags.
+* Overhauls how chat is displayed, making new messages appear in a fixed position with old messages moving upwards, and enforcing a limit on the number of messages on screen to avoid them going off screen entirely. The behaviour can be configured, including:
+  * Configurable font size (automatic based on resolution, or a fixed size).
+  * Configurable background opacity (where the background is a black gradient that fades out from left to right).
+  * Configurable max messages to display before fading.
+  * Configurable positioning behaviour, either moving old messages upwards (the default), or using the old vanilla behaviour where new messages appear after old ones (with all the downsides of that approach).
+* When using the new display mode and not using a custom chat position (due to moving the chatbox and setting it to position outer messages), the chat position adapts automatically to the various UI elements:
+  * When playing as an alien, the chat avoids overlapping any status indicators.
+  * When playing as a commander, the chat avoids overlapping both the minimap and control group icons.
+  * When spectating, the chat avoids overlapping the minimap.
+* Fixes commander/rookie state often being delayed in chat messages by networking the client ID instead of iterating the scoreboard data without a refresh.
+
+#### Adverts
+* Advert messages can now be defined as rich text when the `improvedchat` plugin is active. Use an array of strings and colours for the `Message` field in an advert to make it rich text.
+
+#### Chatbox
+* The font size used in the chatbox can now be configured in its options.
+* Added an option to display timestamps against messages.
+* Improved how the chatbox size is derived from the current screen resolution and fixed numerous scaling issues.
+* Chat command parameters can now display auto-completions. This is populated for certain types by default. To auto-complete parameters, add an `AutoCompletions` table or function that returns a table to the command argument definition.
+
+#### Vote Shuffle
+* Improved the `sh_teamstats` command:
+  * Fixed sometimes including duplicate players in the team skill lists.
+  * Fixed counting spectators in the total number of players expected to be on the same team as the last shuffle.
+  * The number of players on each team is now shown.
+  * Added the player's current team preference weighting multiplier.
+
+#### Welcome Messages
+* Join/leave messages can now be defined as rich text, as with adverts.
+
+#### Misc
+* Fixed user config validation expecting a default group when it is not required.
+* Fixed TextEntry placeholders scaling incorrectly at resolutions other than 1920x1080.
+* Fixed scaling issues with NS2+'s global scaling option.
+* Fixed the local all talk option in the client config menu being inverted.
+* Screentext now has a shadow by default to make it slightly easier to read. This can be controlled on the client using the `ShadowEnabled`, `ShadowOffset` and `ShadowColour` fields.
+
+#### API Changes
+* Many improvements have been made to client side plugins and SGUI. See the [pull request on GitHub](https://github.com/Person8880/Shine/pull/793) for a list of notable API changes.
+
 ### Revision 310 - 25/01/20
 #### Vote Shuffle
 * Fixed skill difference constraints preventing a shuffle when team player counts differ by 1 and there is an eligible player in the ready room that could be shuffled to make the teams even.
