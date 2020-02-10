@@ -1,4 +1,17 @@
 ## Workshop addon changelog
+### Revision 312 - 10/02/20
+#### Chatbox
+* Fixed more scaling issues at resolutions other than 1920x1080.
+* Added a button to open the config menu chat settings.
+* Altered the settings scrollbar to be permanently visible.
+* Fixed occasional script error when auto-completing commands/arguments.
+
+#### Improved Chat
+* Fixed occasional script error when displaying a message due to the local player having no chat sound.
+
+#### Vote Shuffle
+* Fixed potential script error when shuffling players with friend groups.
+
 ### Revision 311 - 09/02/20
 This update adds a new plugin, "improvedchat", that overhauls the chat system outside the chatbox (and updates the chatbox to account for it) to allow for rich text messages.
 
