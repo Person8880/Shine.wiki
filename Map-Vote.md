@@ -17,7 +17,7 @@ Clients may configure which menu they use to vote.
 
 #### Minimal vote menu:
 
-![Vote Menu](images/shinevotemenu.jpg)
+![Vote Menu](images/minimal_vote_menu.png)
 
 #### Full vote menu:
 
