@@ -5,6 +5,17 @@ It also allows attaching tags to chat messages from certain users/groups, which 
 
 ![chat_tags](https://user-images.githubusercontent.com/2347788/72681514-468b0500-3abc-11ea-98b0-713e15de2056.png)
 
+In addition, it alters how chat is displayed, making new messages appear in a fixed position with old messages moving upwards and enforcing a limit on the number of messages on screen to avoid them going off screen entirely. The behaviour can be configured in the client configuration menu, including:
+* Configurable font size (automatic based on resolution, or a fixed size).
+* Configurable background opacity (where the background is a black gradient that fades out from left to right).
+* Configurable max messages to display before fading.
+* Configurable positioning behaviour, either moving old messages upwards (the default), or using the old vanilla behaviour where new messages appear after old ones (with all the downsides of that approach).
+
+When using the new display mode and not using a custom chat position (due to moving the chatbox and setting it to position outer messages), the chat position adapts automatically to the various UI elements:
+* When playing as an alien, the chat avoids overlapping any status indicators.
+* When playing as a commander, the chat avoids overlapping both the minimap and control group icons.
+* When spectating, the chat avoids overlapping the minimap.
+
 ## Config
 The default config file should look something like this:
 
