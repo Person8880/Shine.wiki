@@ -9,9 +9,19 @@ The plugin also now facilitates a mid map vote for the next map. The vote can al
 
 All players are also given access to the vote menu. If you bind a key to **sh_votemenu** (e.g type "bind N sh_votemenu" without the " into your console), you can use it to vote and revote in the currently running map vote. When a player joins, if they do not have anything bound to **M**, **N** or **C** then the vote menu will bind itself to that (unless they've already bound the vote menu to another key).
 
-Vote menu:
+There are 2 types of menu for voting in map votes:
+* Full vote menu - displays the maps with preview images in a full-screen grid, with the ability to view the overview of the map and open a mod's Steam workshop page. This is the default.
+* Minimal vote menu - the old radial menu built into the main vote menu, that can display overviews on hover but not preview images.
+
+Clients may configure which menu they use to vote.
+
+#### Minimal vote menu:
 
 ![Vote Menu](images/shinevotemenu.jpg)
+
+#### Full vote menu:
+
+![Map vote menu](https://user-images.githubusercontent.com/2347788/72681131-7e904900-3ab8-11ea-97e7-e5f658944184.png)
 
 ## Default Config
 The default config looks something like this:
@@ -338,3 +348,9 @@ Every map vote will then choose from only those maps in the current group. The g
 For example, starting on the group "Classic Maps", the only options available will be "ns2_docking", "ns2_tram", "ns2_summit" and "ns2_veil". Once the map changes, the group will change to "Update Maps". Now the only options will be "ns2_descent", "ns2_kodiak", "ns2_eclipse", "ns2_biodome" and "ns2_derelict".
 
 Note that other rules, such as player counts, chances, number of map choices etc. will all still affect the final map choice set. Also, **this requires the setting `"GetMapsFromMapCycle"` to be set to `true`.**
+
+## Map mod detection
+
+The full-screen map vote menu can display preview and overview images for maps that are loaded from mods. Normally a map's mod is automatically detected when first added to the map cycle using a Steam API query. However, if this query fails, the fallback is to assume the **first mod in the `mods` list** is the mod ID of the map itself.
+
+Thus when adding mod maps to the map cycle, ensure the map's mod ID is the first value in the `mods` list to avoid the wrong mod preview image displaying in the vote menu.
