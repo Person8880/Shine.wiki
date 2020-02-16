@@ -1,4 +1,28 @@
 ## Workshop addon changelog
+### Revision 313 - 16/02/20
+This update overhauls the map vote to use a full-screen grid menu that shows preview images for maps, both vanilla and mods, as well as being able to display overviews for both vanilla and mod maps.
+
+#### Map Vote
+* Map voting is now performed in a full-screen menu, showing a grid of options with preview images for each. Previews for mod maps are loaded using the Steam mod's preview image.
+* Maps that are mods are detected automatically by querying Steam for information about each mod in the `mods` list per map in the map cycle.
+  * If the Steam query fails for any reason, the first mod in a map's `mods` list is assumed to be the mod for the map itself.
+  * This data is queried once and then cached, so as long as the first query for a previously unseen mod succeeds there is no further reliance on Steam responding correctly.
+* Maps are now referred to using more friendly names, e.g. "Docking" instead of "ns2_docking". Gamemodes can define an `OnGetNiceMapName` hook to decide how to name their maps. The naming has defaults for common mod prefixes:
+  * "co" becomes "Combat:"
+  * "sg" becomes "Siege:"
+  * "gg" becomes "Gun Game:"
+  * "sws" becomes "SWS:"
+  * "ls" becomes "Last Stand:"
+* The old map vote menu can still be used by altering the map vote settings, either in the client config menu, or using the settings button at the top right of the new menu. It has been enhanced to also be able to load overviews for mod maps.
+* Both the old and new menus now highlight the current winner of the vote in green. In the case of a tie, each map is highlighted in yellow.
+* The old screentext used to indicate a map vote is in progress has been replaced with a more distinct UI element that clearly shows the required key to press to open the vote menu, as well as the countdown of time remaining.
+  * When in the ready room/spectate, this element is placed at the bottom centre of the screen to make it more obvious.
+  * When on a playing team, it remains at the top right to avoid being too distracting.
+  * If a user has not bound the vote menu, the old screen text will be shown.
+
+#### API Changes
+* More improvements have been made to SGUI, as well as the addition of a dynamic texture loading API. See the [PR on GitHub](https://github.com/Person8880/Shine/pull/794) for more information.
+
 ### Revision 312 - 10/02/20
 #### Chatbox
 * Fixed more scaling issues at resolutions other than 1920x1080.
