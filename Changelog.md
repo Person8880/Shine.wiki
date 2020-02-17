@@ -1,4 +1,13 @@
 ## Workshop addon changelog
+### Revision 314 - 17/02/20
+#### Base Commands
+* Fixed a script error when permanently enabling a server-side only plugin that was not previously loaded.
+
+#### Map Vote
+* Improved behaviour of map preview loading to avoid texture pop-in for maps not loaded from mods.
+* Improved map mod detection logic to avoid false positives in certain cases.
+* Fixed a rare script error when updating the map vote notification.
+
 ### Revision 313 - 16/02/20
 This update overhauls the map vote to use a full-screen grid menu that shows preview images for maps, both vanilla and mods, as well as being able to display overviews for both vanilla and mod maps.
 
