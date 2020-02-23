@@ -1,4 +1,21 @@
 ## Workshop addon changelog
+### Revision 315 - 23/02/20
+#### Improved Chat
+* Empty chat tag text is now ignored.
+
+#### Map Vote
+* Fixed the map vote notification sometimes blocking mouse input (most noticeable when attempting to click the chatbox settings button).
+
+#### Server Switch
+* Fixed config validation preventing use of hostnames.
+* Improved config validation to reject invalid IP address values.
+* Hostnames can now be up to 63 bytes long (up from 15).
+
+#### Misc
+* Fixed mouse input being blocked in the main menu when an SGUI window is opened (such as the MOTD).
+* TextEntry controls now handle the `Home` and `End` buttons as expected.
+* Fixed text sometimes disappearing when clicking a slider's label to edit it.
+
 ### Revision 314 - 17/02/20
 #### Base Commands
 * Fixed a script error when permanently enabling a server-side only plugin that was not previously loaded.
