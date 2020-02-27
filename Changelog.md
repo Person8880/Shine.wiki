@@ -1,4 +1,11 @@
 ## Workshop addon changelog
+### Revision 316 - 27/02/20
+#### Badges
+* Improved performance of badge assignment by assigning badges lazily as users connect or to connected users on reload, rather than parsing the entire user data every time it reloads.
+
+#### Misc
+* Improved performance of saving the daily log file after startup.
+
 ### Revision 315 - 23/02/20
 #### Improved Chat
 * Empty chat tag text is now ignored.
