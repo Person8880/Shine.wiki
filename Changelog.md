@@ -1,7 +1,7 @@
 ## Workshop addon changelog
 ### Revision 317 - 01/03/20
 #### Badges
-* Fixed regression in previous update that prevented forced badges from being assigned to members of the default group or reconnecting players.
+* Fixed regression in the previous update that prevented forced badges from being assigned to members of the default group or reconnecting players.
 
 #### Map Vote
 * Fixed the current winning map(s) not being highlighted when opening the map vote menu after votes have been cast.
