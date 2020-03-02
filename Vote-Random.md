@@ -47,6 +47,7 @@ The default config file should look like this:
     "HighlightTeamSwaps": false,
     "IgnoreCommanders": true,
     "IgnoreSpectators": false,
+    "LogLevel": "INFO",
     "NotifyOnVote": true,
     "ReconnectLogTimeInSeconds": 0,
     "RemoveAFKPlayersFromTeams": true,
