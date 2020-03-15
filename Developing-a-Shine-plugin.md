@@ -71,8 +71,6 @@ Plugin.CheckConfigTypes = true -- Should we check the types of values in the con
 Plugin.CheckConfigRecursively = false -- Should we check sub-table's values for missing/unused entries too?
 
 Plugin.DefaultState = false -- Should the plugin be enabled when it is first added to the config?
-
-Plugin.NS2Only = false -- Set to true to disable the plugin in NS2: Combat if you want to use the same code for both games in a mod.
 ```
 
 If you wish to use a different config loading method than the default, you will need to create your own `Plugin:LoadConfig()` function which will override the default. This function is called before `Initialise` and should not depend on anything else in the plugin.
@@ -101,7 +99,7 @@ Once you have the variables above set, you can define a few entry point function
 ### Plugin:Initialise()
 This function is called when the plugin's config is loaded and Shine wants to enable the plugin.
 
-In this you should set up the plugin and prepare any fields you may need. Once you have set up, set your plugin to enabled and return true. If you have a condition to meet in order for the plugin to be enabled, then you can return false, ErrorString if the condition isn't met. Shine will then print this error in the load process and abort loading the plugin.
+In this you should set up the plugin and prepare any fields you may need. Once you have set up everything, return `true` to indicate loading succeeded. If you have a condition to meet in order for the plugin to be enabled, then you can return `false, ErrorString` if the condition isn't met. Shine will then print this error in the load process and abort loading the plugin.
 
 Initialise is called after loading the plugin's config, so you can freely access the config from it. Both server and client side plugins need to have this function, and it behaves in the same way on both sides.
 
@@ -111,7 +109,6 @@ function Plugin:Initialise()
     if not Shine.Config.EnableLogging then return false, "logging must be enabled." end 
 
     self.Count = 0
-    self.Enabled = true
 
     return true
 end
