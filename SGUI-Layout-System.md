@@ -23,9 +23,14 @@ The default set of single-value units are:
 * `Auto` - Represents automatic sizing based on the contents of the element. This requires the control using it to implement `GetContentSizeForAxis( Axis )` (see the `auto_sizable_text.lua` mixin for an example).
   * Buttons and labels implement this by returning the width/height of their text.
   * Text entries implement this for the Y-axis by returning the height of the font they are configured with.
-* `GUIScaled` - Takes the input, and calls `GUIScale()` on it when being computed.
-* `HighResScaled` - When the screen resolution is larger than 1080p, this will call `GUIScale()` on the value when being computed. If the screen resolution is 1080p or less, it just returns the value with no scaling.
+  * Row and column controls (and horizontal/vertical layouts) implement this by adding up the size of every child along their main axis, and taking the maximum size along their cross-axis.
+  * The base control implements this by adding the size of all children along the given axis.
+* `GUIScaled` - Takes the input, and calls `SGUI.LinearScale()` on it when being computed.
+* `HighResScaled` - When the screen resolution is larger than 1920x1080, this will call `SGUI.LinearScale()` on the value when being computed. If the screen resolution is 1920x1080 or less, it just returns the value with no scaling.
+* `Integer` - Wraps another unit, returning its value as an integer (rounded up).
 * `Max` - Returns the maximum value out of all units it is constructed with. Allows for defining constraints on sizes, such as the maximum width out of two auto-sized buttons.
+* `Min` - Returns the minimum value out of all units it is constructed with.
+* `MultipleOf2` - Wraps another unit, returning the nearest multiple of 2 (rounded half-up) to the value computed from the wrapped unit value.
 * `Scaled` - Takes a value and a scale. When computed, returns `Value * Scale`.
 * `Percentage` - Represents a percentage based on the size of the parent. That is, `Percentage( 80 )` would represent 80% of the parent's size.
 
