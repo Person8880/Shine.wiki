@@ -211,6 +211,7 @@ Some plugins specify commands that aren't actually commands but instead grant ac
 Command | Description | Default Access
 ------- | ----------- | --------------
 `sh_seelogechos` | Sets whether a group can see when others use commands (printed to their console). | Denied
+`sh_view_system_notifications` | Sets whether a group can view system notifications (in the admin menu status tab). | Denied
 `sh_ns2_voteaddcommanderbots` | Sets whether a user can use the "Add Commander Bots" NS2 vote. | Allowed
 `sh_ns2_votechangemap` | Sets whether a user can use the "Change Map" NS2 vote. | Allowed
 `sh_ns2_votingforceeventeams` | Sets whether a user can use the "Force Even Teams" NS2 vote. | Allowed
