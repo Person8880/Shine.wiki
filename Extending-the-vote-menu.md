@@ -12,9 +12,12 @@ Note that all these functions are client side only.
 ## VoteMenu:AddPage
 This will add a page to the vote menu.
 
-    Shine.VoteMenu:AddPage( string Name, function OnPopulate[, function Think ])
+    Shine.VoteMenu:AddPage( string Name, function OnPopulate[, function Think, function OnCleanup ])
 
-The name should be unique and is used for switching to the page. The `OnPopulate` function is called when the page is switched to and is passed the vote menu as an argument. You should use the button adding functions below to populate the page in this function. The `Think` function is optional, and is for updating entries dynamically if needed.
+* The name should be unique and is used for switching to the page.
+* The `OnPopulate` function is called when the page is switched to and is passed the vote menu as an argument. You should use the button adding functions below to populate the page in this function.
+* The `Think` function is optional, and is for updating entries dynamically if needed.
+* The `OnCleanup` function is also optional, and is called when the page is being switched away, allowing for cleaning up non-standard UI elements added by the page.
 
 Example:
 
@@ -35,9 +38,12 @@ end )
 ## VoteMenu:EditPage
 This will add to the populate and/or think functions of the given page. This lets you add to the population and think functions of an existing page.
 
-    Shine.VoteMenu:EditPage( string Name, function ExtraPopulate[, function ExtraThink ])
+    Shine.VoteMenu:EditPage( string Name, function ExtraPopulate[, function ExtraThink, function ExtraOnCleanup ])
 
-The name should be the name of an existing page you want to add to, the `ExtraPopulate` function will be run after the original populate function so you can add extra buttons. The `ExtraThink` function allows you to add to the think function of the page.
+* The name should be the name of an existing page you want to add to.
+* The `ExtraPopulate` function will be run after the original populate function so you can add extra buttons.
+* The `ExtraThink` function allows you to add to the think function of the page.
+* The `ExtraOnCleanup` function allows you to add extra cleanup logic to the page.
 
 Example:
 
