@@ -77,10 +77,12 @@ The default config looks something like this:
     "EnableRTV": true,
     "BlockAfterRoundTimeInMinutes": 0,
     "NextMapVoteMapTimeFraction": 1,
-    "MaxOptions": 4,
+    "MaxOptions": 8,
     "VoteLengthInMinutes": 1,
     "ShowVoteChoices": true,
     "ForceMenuOpenOnMapVote": false,
+    "VotingMode": "SINGLE_CHOICE",
+    "MaxVoteChoicesPerPlayer": 4,
     "Constraints": {
         "MapVote": {
             "MinVotesRequired": {
@@ -127,7 +129,7 @@ The default config looks something like this:
       "ConsiderAFKPlayersInVotes": true,
       "ConsiderSpectatorsInVotes": true
     },
-    "__Version": "1.11"
+    "__Version": "1.12"
 }
 ```
 
@@ -153,7 +155,9 @@ EnableNextMapVote|Decides whether to hold a vote for the next map.
 EnableRTV|Decides whether to allow players to 'rock the vote' (vote to change the map at any time).
 BlockAfterRoundTimeInMinutes|If greater than 0, sets how long in minutes after a round start to block player-initiated map votes.
 NextMapVoteMapTimeFraction|The fraction of the way through the current map the next map vote should be held. For example, a value of 0.5 with a 30 minute map time would display the vote after 15 minutes. The default value is 1, which will hold the next map vote at the end of the map rather than after a fixed time.
+VotingMode|The voting mode to use. One of: <ul><li>`SINGLE_CHOICE` - players can select only one map. Choosing another map removes their previous choice. The map with the most votes at the end of the vote wins.</li><li>`MULTIPLE_CHOICE` - players can select up to `MaxVoteChoicesPerPlayer` maps. The map with the most votes at the end of the vote wins.</li></ul>
 MaxOptions|Maximum number of maps to provide as voting options per vote.
+MaxVoteChoicesPerPlayer|Maximum number of maps a player can choose in a vote when `VotingMode` is `MULTIPLE_CHOICE`.
 VoteLengthInMinutes|Time in minutes a map vote should last before determining the winner.
 ShowVoteChoices|Determines whether to broadcast when a player makes a choice in the vote.
 ForceMenuOpenOnMapVote|Determines whether to force the vote menu open when a vote starts and there is no round in progress. Clients may override this setting.
