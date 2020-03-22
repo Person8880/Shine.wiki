@@ -1,4 +1,30 @@
 ## Workshop addon changelog
+### Revision 318 - 22/03/20
+#### Admin Menu
+* Added a new "Status" tab, which provides a way to see various system notifications from startup or reloading remote configuration.
+  * Notifications include:
+    * JSON syntax errors in the base configuration, plugin configurations or remotely loaded configuration.
+    * Validation errors in the base, user and plugin configurations.
+    * Plugins configured to load but not installed.
+  * This requires access to `sh_view_system_notifications`.
+* Fixed various errors when loading/unloading plugins while the admin menu is open.
+
+#### Improved Chat
+* Fixed a rare script error when animations are disabled and a message goes off screen.
+
+#### Map Vote
+* Added an option to use [approval voting](https://en.wikipedia.org/wiki/Approval_voting) by setting `VotingMode` to `MULTIPLE_CHOICE`.
+  * This allows players to select more than 1 map in a vote. The map with the most votes at the end will win.
+  * The maximum number of choices a player can make is controlled by the `MaxVoteChoicesPerPlayer` option.
+
+#### Misc
+* Significantly reduced the potential performance impact of JSON parsing when reloading remote configuration during a round by incrementally parsing over multiple server ticks. For large (>1MiB) JSON configuration data, this should prevent the server freezing momentarily which can disrupt gameplay.
+* Fixed vertical tab panels (e.g. the admin menu and client config menu) not sizing their tab buttons correctly at resolutions > 1920x1080 when expanded.
+
+#### API
+* Absolutely positioned SGUI controls can now use auto-fonts and aspect ratios (as `PreComputeWidth` and `PreComputeHeight` are now called at layout time).
+* Vote menu pages can now specify a third callback argument to `VoteMenu:AddPage()`, which will be called when the page is being switched away. This allows cleaning up non-standard UI elements associated with the page or other such logic.
+
 ### Revision 317 - 01/03/20
 #### Badges
 * Fixed regression in the previous update that prevented forced badges from being assigned to members of the default group or reconnecting players.
