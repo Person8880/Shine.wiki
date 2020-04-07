@@ -8,7 +8,7 @@ The default config file should look something like this:
 
 ```json
 {
-    "EnableAfterRoundStartMinutes": 0,
+    "EnableAfterRoundStartMinutes": 20,
     "NotifyOnVote": true,
     "FractionNeededToPass": 0.9,
     "VoteSettings": {
