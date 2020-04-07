@@ -62,6 +62,7 @@ These are all the plugins that are shipped with Shine.
 * [Unstuck](https://github.com/Person8880/Shine/wiki/Unstuck)
 * [User Management](https://github.com/Person8880/Shine/wiki/User-Management)
 * [Vote All Talk](https://github.com/Person8880/Shine/wiki/Vote-All-Talk)
+* [Vote Draw](https://github.com/Person8880/Shine/wiki/Vote-Draw)
 * [Vote Shuffle](https://github.com/Person8880/Shine/wiki/Vote-Random)
 * [Vote Surrender](https://github.com/Person8880/Shine/wiki/Vote-Surrender)
 * [Welcome Messages](https://github.com/Person8880/Shine/wiki/Welcome-messages)
