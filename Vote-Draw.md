@@ -13,7 +13,7 @@ The default config file should look something like this:
     "FractionNeededToPass": 0.9,
     "VoteSettings": {
         "AFKTimeInSeconds": 60,
-        "ConsiderAFKPlayersInVotes": false
+        "ConsiderAFKPlayersInVotes": true
     },
     "VoteTimeoutInSeconds": 60,
     "__Version": "1.0"
