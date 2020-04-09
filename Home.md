@@ -18,7 +18,7 @@ The latest changes to the mod will be listed here or on the workshop's change no
 * [Changelog](https://github.com/Person8880/Shine/wiki/Changelog)
 
 ## Setting up
-To load the mod, add `-mods "706d242"` for Natural Selection 2 to your server's launch options. If you have other mods already there, then simply add the ID on the end, e.g. `-mods "aa8da06 706d242"`.
+To load the mod, add `-mods "706d242"` to your server's launch options. If you have other mods already there, then simply add the ID on the end, e.g. `-mods "aa8da06 706d242"`.
 
 Also ensure in your MapCycle.json file, there is a "mods" entry, and that the ID is also there, i.e
 
