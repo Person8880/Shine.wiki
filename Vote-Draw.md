@@ -26,7 +26,7 @@ The file should be called “VoteDraw.json” and should be placed in the direct
 |------|-----------|
 |EnableAfterRoundStartMinutes|How long after the start of a round (in minutes) before the vote is enabled.|
 |NotifyOnVote|Whether to display votes to all players.|
-|FractionNeededToPass|The fraction of the total players currently on playing teams needing to vote in order for the vote to pass.|
+|FractionNeededToPass|The fraction of the total players currently on playing teams needing to vote in order for the vote to pass (between 0 and 1).|
 |VoteSettings|Allows for controlling whether AFK players are considered in votes. Set `ConsiderAFKPlayersInVotes` to `false` to prevent AFK players from counting towards the total votes. 
 |VoteTimeoutInSeconds|After this many seconds with no votes, the vote count is reset to 0 if it never passed.|
 
