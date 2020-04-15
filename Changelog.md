@@ -1,4 +1,31 @@
 ## Workshop addon changelog
+### Revision 319 - 15/04/20
+#### Chatbox
+* Fixed a rare script error when auto-completing chat commands.
+* Fixed chat command completions sometimes being invisible.
+* Fixed the settings scrollbar sometimes being invisible.
+* Fixed the main scrollbar sometimes having the wrong colour when dragging it.
+
+#### Map Vote
+* Fixed the map vote menu incorrectly stating that only one map may be chosen when multiple choice is enabled and the menu is opened automatically before a client has pressed a key.
+
+#### Unstuck
+* Improved the algorithm for finding a safe position to reduce the number of times unsticking a player fails.
+* Added the `MovementToleranceDistance` option which controls the maximum distance a player's position is allowed to move from the location they request to be unstuck from. This can help in cases where a player is stuck jittering around a location.
+
+#### Vote Draw
+The `votedraw` plugin is a new plugin that provides a vote to end the current round as a draw. Players on both teams can vote after a configurable time has passed since the round started. This can be used as an alternative to conceding when the game reaches a stalemate and neither team wishes to lose.
+
+For more information see the [wiki page](https://github.com/Person8880/Shine/wiki/Vote-Draw).
+
+#### Misc
+* Improved performance of many hotspots in the code (hook calls, SGUI control events etc.).
+* Added a system error notification when a plugin fails to load due to a Lua error.
+* Datatable values are now sent at client connection time, rather than waiting for input.
+
+#### API
+* Various API changes have been made around hooks and SGUI. For details, see the [PR on GitHub](https://github.com/Person8880/Shine/pull/815).
+
 ### Revision 318 - 22/03/20
 #### Admin Menu
 * Added a new "Status" tab, which provides a way to see various system notifications from startup or reloading remote configuration.
