@@ -1,7 +1,24 @@
 ## Overview
 This plugin applies badges configured in Shine's user config.
 
-It has no config or commands, just enable it if you want player badges to be applied from Shine's users.
+## Config
+The default config file should look something like this:
+
+```json
+{
+    "BadgeNames": {
+        "example": "Example Name"
+    },
+    "LogLevel": "INFO",
+    "__Version": "2.3"
+}
+```
+
+The file should be called "Badges.json" and should be placed in the directory defined as your plugin config directory (default is config://shine/plugins).
+
+|Option|Description|
+|------|-----------|
+|BadgeNames|Configures the name to show for the given badges when hovering over them on the scoreboard.|
 
 ## Assigning badges to groups
 To assign a badge to a group, add either a `"Badge"` field, or a `"Badges"` field to the group's data. For example:
