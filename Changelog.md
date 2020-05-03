@@ -1,4 +1,12 @@
 ## Workshop addon changelog
+### Revision 320 - 03/05/20
+#### Badges
+* Added the `BadgeNames` option which allows setting the names displayed when hovering over badges in the scoreboard. See [the wiki page](https://github.com/Person8880/Shine/wiki/Badges#config) for details.
+
+#### Misc
+* Fixed a few minor bugs in SGUI.
+* Added minor performance improvements to the improved chat plugin's chat message display.
+
 ### Revision 319 - 15/04/20
 #### Chatbox
 * Fixed a rare script error when auto-completing chat commands.
