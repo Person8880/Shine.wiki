@@ -79,7 +79,7 @@ sh_alltalk | !alltalk | \<true/false\> | Enables or disables all talk. Leave the
 sh_alltalklocal | !alltalklocal | \<true/false\> | Enables or disables local all talk. Leave the argument blank to toggle it.
 sh_alltalkpregame | !alltalkpregame | \<true/false\> | Enables or disables all talk for the pre-game. Leave the argument blank to toggle it.
 sh_kick | !kick | \<player\> (reason) | Kicks the given player from the server.
-sh_status | N/A | N/A | Prints a list of all connected players and their information.
+sh_status | N/A | N/A | Prints a list of all connected players and their information.<br>**Note:** this command is allowed by default. However, granting `sh_status` explicitly will make IP addresses show in the output.
 sh_who | N/A | \<optional player\> | Prints ranking information of all connected players, or the given player.
 sh_changelevel | !map | \<mapname\> | Changes the map to the given map name.
 sh_cyclemap | !cyclemap | N/A | Changes the map to the next in the map cycle.
