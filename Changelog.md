@@ -1,4 +1,14 @@
 ## Workshop addon changelog
+### Revision 321 - 14/06/20
+#### Reserved Slots
+* Altered the disconnect message when a player is rejected due to a reserved spectator slot to make it clearer that the slot was reserved, rather than the server being full.
+
+#### Vote Shuffle
+* Added an option to automatically accept friend group requests from Steam friends (with the default being to accept them).
+
+#### Misc
+* Fixed console table output sometimes being mis-aligned.
+
 ### Revision 320 - 03/05/20
 #### Badges
 * Added the `BadgeNames` option which allows setting the names displayed when hovering over badges in the scoreboard. See [the wiki page](https://github.com/Person8880/Shine/wiki/Badges#config) for details.
