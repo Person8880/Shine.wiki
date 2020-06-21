@@ -1,4 +1,11 @@
 ## Workshop addon changelog
+### Revision 322 - 21/06/20
+#### Vote Draw
+* Fixed the vote not resetting after a round ends.
+
+#### Misc
+* Added minor performance improvements to various areas.
+
 ### Revision 321 - 14/06/20
 #### Reserved Slots
 * Altered the disconnect message when a player is rejected due to a reserved spectator slot to make it clearer that the slot was reserved, rather than the server being full.
