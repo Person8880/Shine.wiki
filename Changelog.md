@@ -1,4 +1,13 @@
 ## Workshop addon changelog
+### Revision 323 - 12/07/20
+#### Chatbox
+* Added an icon on the left hand side of the text entry to indicate the current mode (team/all chat).
+* Improved readability of settings labels when in front of a bright background.
+* Settings for the improved chat plugin are now also added to the chatbox settings as a second tab to improve ease of access.
+
+#### Misc
+* Reduced blurriness of icons at 1280x720.
+
 ### Revision 322 - 21/06/20
 #### Vote Draw
 * Fixed the vote not resetting after a round ends.
