@@ -1,4 +1,14 @@
 ## Workshop addon changelog
+### Revision 324 - 13/09/20
+#### AFK Kick
+* Fixed players that join a team without moving their mouse or pressing movement buttons being treated as AFK.
+
+#### Server Switch
+* Fixed a rare script error when the plugin is disabled after the vote menu page has been opened.
+
+#### Misc
+* Fixed some minor UI layout issues.
+
 ### Revision 323 - 12/07/20
 #### Chatbox
 * Added an icon on the left hand side of the text entry to indicate the current mode (team/all chat).
