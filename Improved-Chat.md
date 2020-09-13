@@ -5,7 +5,7 @@ It also allows attaching tags to chat messages from certain users/groups, which 
 
 ![chat_tags](https://user-images.githubusercontent.com/2347788/72681514-468b0500-3abc-11ea-98b0-713e15de2056.png)
 
-In addition, it alters how chat is displayed, making new messages appear in a fixed position with old messages moving upwards and enforcing a limit on the number of messages on screen to avoid them going off screen entirely. The behaviour can be configured in the client configuration menu, including:
+In addition, it alters how chat is displayed, making new messages appear in a fixed position with old messages moving upwards and enforcing a limit on the number of messages on screen to avoid them going off screen entirely. The behaviour can be configured in the client configuration menu and the chatbox settings, including:
 * Configurable font size (automatic based on resolution, or a fixed size).
 * Configurable background opacity (where the background is a black gradient that fades out from left to right).
 * Configurable max messages to display before fading.
