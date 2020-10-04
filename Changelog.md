@@ -1,4 +1,7 @@
 ## Workshop addon changelog
+### Revision 325 - 04/10/20
+* Fixed the base config being saved unnecessarily after every map change.
+
 ### Revision 324 - 13/09/20
 #### AFK Kick
 * Fixed players that join a team without moving their mouse or pressing movement buttons being treated as AFK.
