@@ -22,6 +22,14 @@ The team balancing process has 4 phases:
 3. Optimise the teams by simulating player swaps until the teams cannot be improved further.
 4. If team preferences are tracked, team-specific skills are not being used, and commanders are either swappable or not present, check the final teams to determine if the weighted majority of players have the team they want. If not, swap all marines to aliens and vice-versa.
 
+#### Team/Role Based Skills
+
+For Hive skill based shuffling, team and commander skills can be used to provide more information to the team optimiser to balance the teams.
+
+Team skills are used when `UseTeamSkill` is enabled under `BalanceModeConfig`, and are applied during the simulated swaps based on the target team a player is being swapped to.
+
+Commander skills are used when `UseCommanderSkill` is enabled and are applied to players that are a commander at the time a shuffle occurs (using the team-specific value if `UseTeamSkill` is enabled). Note that if commanders are considered swappable, their commander skill will only be used when they have not been swapped. Additionally, the use of commander skill values relies on players **continuing to be the commander** after the shuffle vote. If a player stops being commander, the team balance will likely be disrupted.
+
 ### Friend Groups
 
 When `TeamPreferences.PlayWithFriendsWeighting` is not `NONE`, players can group up with their friends and the optimiser will attempt to keep them on the same team.
