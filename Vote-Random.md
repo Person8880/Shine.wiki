@@ -38,6 +38,12 @@ The default config file should look like this:
     "ApplyToBots": false,
     "AutoShuffleAtRoundStart": false,
     "BalanceMode": "HIVE",
+    "BalanceModeConfig": {
+        "HIVE": {
+            "UseCommanderSkill": true,
+            "UseTeamSkill": true
+        }
+    },
     "BlockAfterRoundTimeInMinutes": 2,
     "BlockBotsAfterShuffle": true,
     "BlockUntilSecondsIntoMap": 0,
@@ -121,7 +127,7 @@ The default config file should look like this:
         "ConsiderSpectatorsInVotes": true
     },
     "VoteTimeoutInSeconds": 60,
-    "__Version": "2.8"
+    "__Version": "2.9"
 }
 ```
 
@@ -134,6 +140,7 @@ The file should be called “VoteRandom.json” and should be placed in the dire
 |ApplyToBots|Sets whether to consider bots when shuffling teams. When disabled, all bots will be removed from the server on a successful shuffle.|
 |BlockBotsAfterShuffle|Sets whether to block bots from being added after a shuffle has occurred until a round has completed (if `ApplyToBots` is `false`).|
 |BalanceMode|Sets the method the plugin should use to balance the teams. Available modes are:<ul><li>`RANDOM`</li><li>`SCORE`</li><li>`KDR`</li><li>`HIVE`</li>|
+|BalanceModeConfig|Configures per-mode configuration options. Currently only the `HIVE` mode has extra configuration options, which are: <ul><li>`UseTeamSkill` - enables the use of per-team skill values when shuffling players.</li><li>`UseCommanderSkill` - enables the user of commander-specific skill values when a player is a commander at the time a shuffle occurs.</li></ul>
 |FallbackMode|If you are using Hive skill rank sorting, this method will be used to sort those with a 0 skill rank (can be any mode except `HIVE`).|
 |EndOfRoundShuffleDelayInSeconds|Sets how long to wait after the end of a round before applying a queued shuffle (from an `END_OF_PERIOD` shuffle during a round, or an ongoing time-based enforcement of teams).| 
 |VoteTimeoutInSeconds|After this many seconds with no votes, the vote count is reset to 0 if it never passed.|
