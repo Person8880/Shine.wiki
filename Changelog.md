@@ -1,4 +1,17 @@
 ## Workshop addon changelog
+### Revision 326 - 18/10/20
+#### AFK Kick
+* Improved detection of certain commander actions such as dropping medpacks.
+
+#### Improved Chat
+* Fixed the chat position not being reset correctly when disabling the "move outer messages" option in the chatbox.
+
+#### Vote Shuffle
+* Added support for team and commander skill values which are enabled by default. Use the `BalanceModeConfig.HIVE` section of the plugin config to enable/disable them. Note that these will only work with the upcoming build 335 game update. See the [plugin's wiki page](https://github.com/Person8880/Shine/wiki/Vote-Random#teamrole-based-skills) for details on how these new values are used.
+
+#### Misc
+* Applied various compatibility fixes for changes to the chat in the upcoming build 335 game update.
+
 ### Revision 325 - 04/10/20
 * Fixed the base config being saved unnecessarily after every map change.
 
