@@ -1,4 +1,11 @@
 ## Workshop addon changelog
+### Revision 327 - 21/10/20
+#### Adverts
+* Fixed a rare script error at startup.
+
+#### Misc
+* Fixed a few more issues with the upcoming build 335 game update.
+
 ### Revision 326 - 18/10/20
 #### AFK Kick
 * Improved detection of certain commander actions such as dropping medpacks.
