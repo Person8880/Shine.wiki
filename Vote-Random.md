@@ -143,7 +143,7 @@ The file should be called “VoteRandom.json” and should be placed in the dire
 
 |Option|Description|
 |------|-----------|
-|ApplyToBots|Sets whether to consider bots when shuffling teams. When disabled, all bots will be removed from the server on a successful shuffle.|
+|ApplyToBots|Sets whether to consider bots when shuffling teams. When disabled, all bots (except commander bots) will be removed from the server on a successful shuffle.|
 |AutoShuffleAtRoundStart|Forces teams to be shuffled at the start of each round and changes the vote to instead disable automatic shuffling for the next round if it passes.|
 |BalanceModeConfig|Configures per-mode configuration options. Currently only the `HIVE` mode has extra configuration options, which are: <ul><li>`UseTeamSkill` - enables the use of per-team skill values when shuffling players.</li><li>`UseCommanderSkill` - enables the user of commander-specific skill values when a player is a commander at the time a shuffle occurs.</li></ul>
 |BalanceMode|Sets the method the plugin should use to balance the teams. Available modes are:<ul><li>`RANDOM`</li><li>`SCORE`</li><li>`KDR`</li><li>`HIVE`</li>|
