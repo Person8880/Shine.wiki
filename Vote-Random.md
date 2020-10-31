@@ -44,7 +44,7 @@ The default config file should look like this:
 ```json
 {
     "ApplyToBots": false,
-    "AutoShuffleAtRoundStart": false,
+    "AutoShuffleAtRoundStart": true,
     "BalanceMode": "HIVE",
     "BalanceModeConfig": {
         "HIVE": {
@@ -60,7 +60,7 @@ The default config file should look like this:
     "FallbackMode": "KDR",
     "HighlightTeamSwaps": false,
     "IgnoreCommanders": true,
-    "IgnoreSpectators": false,
+    "IgnoreSpectators": true,
     "LogLevel": "INFO",
     "NotifyOnVote": true,
     "ReconnectLogTimeInSeconds": 0,
