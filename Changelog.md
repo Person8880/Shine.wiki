@@ -1,4 +1,15 @@
 ## Workshop addon changelog
+### Revision 328 - 31/10/20
+#### Map Vote
+* Fixed the vote menu button not displaying the number of votes cast to start a map vote.
+
+#### Pregame
+* Added a new `AutoAddCommanderBots` option (default `true`) that will add commander bots when starting a game for any team without a commander.
+
+#### Vote Shuffle
+* Commander bots are no longer removed by a shuffle when `ApplyToBots` is `false`.
+* The `sh_teamstats` command will now indicate whether team/commander skills are being used or not.
+
 ### Revision 327 - 21/10/20
 #### Adverts
 * Fixed a rare script error at startup.
