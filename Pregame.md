@@ -13,15 +13,17 @@ The default config looks something like this:
 
 ```json
 {
-    "ShowCountdown": true,
-    "PreGameTimeInSeconds": 45,
-    "CountdownTimeInSeconds": 15,
-    "Mode": "ONE_COMMANDER_COUNTDOWN",
-    "MinPlayers": 0,
     "AbortIfNoCom": false,
     "AllowAttackPreGame": true,
+    "AutoAddCommanderBots": true,
+    "CountdownTimeInSeconds": 15,
+    "LogLevel": "INFO",
+    "MinPlayers": 0,
+    "Mode": "ONE_COMMANDER_COUNTDOWN",
+    "PreGameTimeInSeconds": 45,
+    "ShowCountdown": true,
     "StartDelayInSeconds": 30,
-    "__Version": "1.7"
+    "__Version": "1.8"
 }
 ```
 
@@ -29,11 +31,12 @@ The file should be called "PreGame.json" and should be placed in the directory d
 
 |Option|Description|
 |------|-----------|
-|Mode|Defines the mode of operation. Should be one of the modes listed above.|
-|MinPlayers|When using the `MIN_PLAYER_COUNT` mode, this determines how many human players must be present before the game is allowed to start.|
-|ShowCountdown|Determines whether to display a countdown on player's screens for when the round will start.|
-|PreGameTimeInSeconds|See the above descriptions of the modes.|
-|CountdownTimeInSeconds|Time to wait when both teams have a commander before starting the game.|
 |AbortIfNoCom|If you are using the `ONE_COMMANDER_COUNTDOWN` or `MAX_WAIT_TIME` mode, then the countdown to start will be aborted if a commander leaves the chair and this is set to true.|
 |AllowAttackPreGame|If set to false, then attacking is denied for the entire pre-game.|
+|AutoAddCommanderBots|Determines whether to add commander bots when starting a round for teams that do not have a commander.|
+|CountdownTimeInSeconds|Time to wait when both teams have a commander before starting the game.|
+|MinPlayers|When using the `MIN_PLAYER_COUNT` mode, this determines how many human players must be present before the game is allowed to start.|
+|Mode|Defines the mode of operation. Should be one of the modes listed above.|
+|PreGameTimeInSeconds|See the above descriptions of the modes.|
+|ShowCountdown|Determines whether to display a countdown on player's screens for when the round will start.|
 |StartDelayInSeconds|If set to a time (in seconds) greater than 0, it will force the game to wait this long after a map change until a game can start.|
