@@ -88,7 +88,7 @@ sh_listmaps | N/A | N/A | Lists all maps found on the server.
 sh_reset | !reset | N/A | Resets the game round.
 sh_rr | !rr | \<players\> | Moves the given player(s) to the ready room.
 sh_forcerandom | !random | \<players\> | Forces the given player(s) onto a random team.
-sh_setteam | !team or !setteam | \<players\> \<team\> | Moves the given player(s) onto the given team.
+sh_setteam | !team or !setteam | \<players\> \<team\> (force) | Moves the given player(s) onto the given team.
 sh_autobalance | !autobalance | \<true/false\> \<player amount\> \<delay\> | Enables or disables auto balance. Player amount defaults to 2, delay defaults to 10 seconds.
 sh_eject | !eject | \<player\> | Forces the given player out of the command chair.
 sh_say | !say | \<message\> | Says the given message to all players from the name given in the config value ChatName.
