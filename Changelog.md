@@ -1,4 +1,24 @@
 ## Workshop addon changelog
+### Revision 329 - 08/11/20
+#### Base Commands
+* The `sh_setteam` command now has a 3rd parameter to force the player onto the given team (which will ignore even team size restrictions) and will indicate when changing a player's team fails.
+
+#### Map Vote
+* Fixed the full screen map vote menu using the wrong colour for alien commanders or while respawning on the alien team.
+
+#### Pregame
+* Fixed the round starting twice if a round start is forced while a round start timer is active.
+
+#### Vote Shuffle
+* Fixed commander bots being forced onto the wrong team when using the player assignment enforcement mode.
+* Fixed rare possible case where commander bots may be swapped to the opposite team when shuffling right after they join the team.
+
+#### Misc
+* Improved the behaviour of SGUI windows in the commander UI:
+  * The mouse now changes to the standard UI cursor when inside an SGUI window and avoids showing actions when hovered where a structure or unit would be underneath.
+  * Clicking buttons near the logout button (such as the close/config buttons in the full screen map vote menu) now properly captures the input instead of also clicking the logout button.
+  * Fixed tooltips not displaying.
+
 ### Revision 328 - 31/10/20
 #### Map Vote
 * Fixed the vote menu button not displaying the number of votes cast to start a map vote.
