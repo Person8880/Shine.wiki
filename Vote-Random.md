@@ -136,7 +136,7 @@ The default config file should look like this:
         "ConsiderSpectatorsInVotes": true
     },
     "VoteTimeoutInSeconds": 60,
-    "__Version": "2.9"
+    "__Version": "2.10"
 }
 ```
 
