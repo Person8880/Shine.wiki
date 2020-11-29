@@ -1,4 +1,9 @@
 ## Workshop addon changelog
+### Revision 330 - 29/11/20
+#### Vote Shuffle
+* Friend groups are now saved across map changes and will be restored for up to 5 minutes after a map change by default (controlled by the `TeamPreferences.FriendGroupRestoreTimeoutSeconds` option).
+* Fixed team optimisation using incorrect skill values if external plugins altered the teams to have more than a 1 player size difference before a shuffle.
+
 ### Revision 329 - 08/11/20
 #### Base Commands
 * The `sh_setteam` command now has a 3rd parameter to force the player onto the given team (which will ignore even team size restrictions) and will indicate when changing a player's team fails.
