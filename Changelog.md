@@ -1,4 +1,15 @@
 ## Workshop addon changelog
+### Revision 331 - 06/12/20
+#### Map Vote
+* Added the `VoteSettings.ConsiderSpectatorsDuringActiveRound` option. When `false`, spectators cannot vote during an active round. Note that the existing `VoteSettings.ConsiderSpectatorsInVotes` option must still be `true` for spectators to be able to vote.
+
+#### Vote All Talk
+* Added the `VoteSettings.ConsiderSpectatorsDuringActiveRound` option.
+
+#### Vote Shuffle
+* Added the `VoteSettings.ConsiderSpectatorsDuringActiveRound` option.
+* Fixed errors related to logging when loading the plugin.
+
 ### Revision 330 - 29/11/20
 #### Vote Shuffle
 * Friend groups are now saved across map changes and will be restored for up to 5 minutes after a map change by default (controlled by the `TeamPreferences.FriendGroupRestoreTimeoutSeconds` option).
