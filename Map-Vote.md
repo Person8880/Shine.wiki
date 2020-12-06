@@ -127,9 +127,10 @@ The default config looks something like this:
     "VoteSettings": {
       "AFKTimeInSeconds": 60,
       "ConsiderAFKPlayersInVotes": true,
+      "ConsiderSpectatorsDuringActiveRound": true,
       "ConsiderSpectatorsInVotes": true
     },
-    "__Version": "1.12"
+    "__Version": "1.13"
 }
 ```
 
@@ -162,7 +163,7 @@ VoteLengthInMinutes|Time in minutes a map vote should last before determining th
 ShowVoteChoices|Determines whether to broadcast when a player makes a choice in the vote.
 ForceMenuOpenOnMapVote|Determines whether to force the vote menu open when a vote starts and there is no round in progress. Clients may override this setting.
 Constraints|Determines the rules for starting/ending votes.<ul><li>`StartVote` controls the minimum number of players required to allow players to start a map vote (`MinPlayers`), and the number required to vote for one in order for it to start (`MinVotesRequired`).</li><li>`MapVote` controls the number of votes required to pass a player-initiated vote (`MinVotesRequired`), and the number of votes that will finish it early (`MinVotesToFinish`).</li><li>`NextMapVote` controls the number of votes required to pass an end-of-map vote (`MinVotesRequired`), and the number of votes that will finish it early (`MinVotesToFinish`).</li></ul>Each entry can be either:<ul><li>`ABSOLUTE` - an exact amount of players</li><li>`FRACTION_OF_PLAYERS` - a fraction of the total players</li></ul>
-VoteSettings|Allows for controlling whether AFK players are considered in map votes. Set `ConsiderAFKPlayersInVotes` to `false` to prevent AFK players from counting towards the total votes. `AFKTimeInSeconds` controls how long a player should be AFK before they are no longer counted.
+VoteSettings|Allows for controlling whether AFK players and spectators are considered in map votes. Set `ConsiderAFKPlayersInVotes` to `false` to prevent AFK players from counting towards the total votes. `AFKTimeInSeconds` controls how long a player should be AFK before they are no longer counted. Set `ConsiderSpectatorsInVotes` to `false` to prevent spectators from counting towards the total votes, and `ConsiderSpectatorsDuringActiveRound` to `false` (with `ConsiderSpectatorsInVotes` set to `true`) to prevent spectators from voting during an active round.
 
 ### Nomination Options
 Option | Description
