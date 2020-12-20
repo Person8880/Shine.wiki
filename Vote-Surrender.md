@@ -9,18 +9,18 @@ The default config file should look something like this:
 ```json
 {
     "AllowVoteWithMultipleBases": true,
-    "LastCommandStructureMinHealthPercent": 0,
+    "LastCommandStructureMinHealthFraction": 0,
     "MinPlayers": 6,
-    "PercentNeeded": 0.75,
-    "PercentNeededInEarlyGame": 0,
+    "FractionOfPlayersNeeded": 0.75,
+    "FractionOfPlayersNeededInEarlyGame": 0,
     "SkipSequence": false,
-    "VoteDelay": 10,
+    "VoteDelayInMinutes": 10,
     "VoteSettings": {
       "AFKTimeInSeconds": 60,
       "ConsiderAFKPlayersInVotes": true
     },
-    "VoteTimeout": 120,
-    "__Version": "1.5"
+    "VoteTimeoutInSeconds": 120,
+    "__Version": "1.6"
 }
 ```
 
@@ -29,14 +29,14 @@ The file should be called “VoteSurrender.json” and should be placed in the d
 |Option|Description|
 |------|-----------|
 |AllowVoteWithMultipleBases|If false, then a surrender vote can only be cast if the team has only 1 tech point.|
-|LastCommandStructureMinHealthPercent|Sets the fraction of health (between 0 and 1, 1 = 100%) that the last command structure must be greater-equal to allow a vote.|
+|LastCommandStructureMinHealthFraction|Sets the fraction of health (between 0 and 1, 1 = 100%) that the last command structure must be greater-equal to allow a vote.|
 |MinPlayers|Determines how many players must be on a team in order for a player to start a surrender vote.|
-|PercentNeeded|Determines the fraction of players on a team needing to vote to surrender for it to pass.|
-|PercentNeededInEarlyGame|Determines the fraction of players on a team needing to vote to surrender for it to pass at the start of a round (up to `VoteDelay` minutes after the round starts). A value of `0` disables voting during this time.|
+|FractionOfPlayersNeeded|Determines the fraction of players on a team needing to vote to surrender for it to pass.|
+|FractionOfPlayersNeededInEarlyGame|Determines the fraction of players on a team needing to vote to surrender for it to pass at the start of a round (up to `VoteDelay` minutes after the round starts). A value of `0` disables voting during this time.|
 |SkipSequence|Sets whether to skip the concede sequence when a vote passes.|
-|VoteDelay|Determines how long after a round start (in minutes) players must wait before being able to start a surrender vote.|
+|VoteDelayInMinutes|Determines how long after a round start (in minutes) players must wait before being able to start a surrender vote.|
 |VoteSettings|Allows for controlling whether AFK players are considered in votes. Set `ConsiderAFKPlayersInVotes` to `false` to prevent AFK players from counting towards the total votes. `AFKTimeInSeconds` controls how long a player should be AFK before they are no longer counted.|
-|VoteTimeout|After this many seconds with no votes, the vote count is reset to 0 if it never passed.|
+|VoteTimeoutInSeconds|After this many seconds with no votes, the vote count is reset to 0 if it never passed.|
 
 ## Commands
 |Command|Chat Command|Arguments|Description|
