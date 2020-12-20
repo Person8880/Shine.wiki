@@ -1,4 +1,12 @@
 ## Workshop addon changelog
+### Revision 332 - 20/12/20
+#### Vote Surrender
+* Updated configuration format to add proper units to field names.
+
+#### Misc
+* Fixed a script error that occurred as a commander when notifications are visible.
+* Fixed chat positioning issues in the upcoming build 336 game update.
+
 ### Revision 331 - 06/12/20
 #### Map Vote
 * Added the `VoteSettings.ConsiderSpectatorsDuringActiveRound` option. When `false`, spectators cannot vote during an active round. Note that the existing `VoteSettings.ConsiderSpectatorsInVotes` option must still be `true` for spectators to be able to vote.
