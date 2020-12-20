@@ -32,7 +32,7 @@ The file should be called “VoteSurrender.json” and should be placed in the d
 |LastCommandStructureMinHealthFraction|Sets the fraction of health (between 0 and 1, 1 = 100%) that the last command structure must be greater-equal to allow a vote.|
 |MinPlayers|Determines how many players must be on a team in order for a player to start a surrender vote.|
 |FractionOfPlayersNeeded|Determines the fraction of players on a team needing to vote to surrender for it to pass.|
-|FractionOfPlayersNeededInEarlyGame|Determines the fraction of players on a team needing to vote to surrender for it to pass at the start of a round (up to `VoteDelay` minutes after the round starts). A value of `0` disables voting during this time.|
+|FractionOfPlayersNeededInEarlyGame|Determines the fraction of players on a team needing to vote to surrender for it to pass at the start of a round (up to `VoteDelayInMinutes` minutes after the round starts). A value of `0` disables voting during this time.|
 |SkipSequence|Sets whether to skip the concede sequence when a vote passes.|
 |VoteDelayInMinutes|Determines how long after a round start (in minutes) players must wait before being able to start a surrender vote.|
 |VoteSettings|Allows for controlling whether AFK players are considered in votes. Set `ConsiderAFKPlayersInVotes` to `false` to prevent AFK players from counting towards the total votes. `AFKTimeInSeconds` controls how long a player should be AFK before they are no longer counted.|
