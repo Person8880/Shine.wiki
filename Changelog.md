@@ -1,4 +1,18 @@
 ## Workshop addon changelog
+### Revision 333 - 07/03/21
+#### Map Vote
+* Fixed a rare error when a next map vote fails and no map is permitted in the map cycle. The current map will now be extended in this case.
+* Improved error handling when moving players into the ready room after a round.
+
+#### User Management
+* Fixed an error when using the `sh_listusers` command if some users do not have a group assigned.
+
+#### Vote Draw
+* Fixed a round ending not resetting the vote immediately.
+
+#### Misc
+* Improved plugin config file loading error messages.
+
 ### Revision 332 - 20/12/20
 #### Vote Surrender
 * Updated configuration format to add proper units to field names.
