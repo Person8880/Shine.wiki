@@ -1,6 +1,11 @@
 ## Overview
 This plugin will kick out players that remain AFK for more than the set amount of time.
 
+### Immunity
+If you wish to provide immunity to certain players, then give them access to the **`sh_afk`** command. This is not a console command, but if a user has permission to it they are immune to being warned and kicked.
+
+Also, you can instead assign **`sh_afk_partial`**, which will make a player immune to being kicked, but not immune to being warned.
+
 ## Configuration
 The default config file should look something like this:
 
@@ -72,7 +77,8 @@ Some configuration options can be configured based on player count. The `PlayerC
 
 This rule would set the warn time to 1 minute, the kick time to 5 minutes and disable marking players as AFK when the number of players on the server is less than or equal to 10. For all other player counts, the default values specified in the top-level configuration are used.
 
-## Immunity
-If you wish to provide immunity to certain players, then give them access to the **sh_afk** command. This is not a console command, but if a user has permission to it they are immune to being warned and kicked.
+## Commands
 
-Also, you can instead assign **sh_afk_partial**, which will make a player immune to being kicked, but not immune to being warned.
+Command | Chat Command | Arguments | Description
+------- | ------------ | --------- | -----------
+sh_afk_status | N/A | (player) | Prints a summary of the AFK state of the given player or all players to the console. This includes the last move time and last seen action, accrued AFK time, whether the player is considered frozen, whether the player has been seen to move at all etc.
