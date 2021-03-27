@@ -1,4 +1,9 @@
 ## Workshop addon changelog
+### Revision 334 - 27/03/21
+#### AFK Kick
+* Fixed players that join a team during the round start countdown being ignored until moved to the ready room/spectators.
+* Added the `sh_afk_status` command which prints a summary of the AFK state of a player or all players to the console.
+
 ### Revision 333 - 07/03/21
 #### Map Vote
 * Fixed a rare error when a next map vote fails and no map is permitted in the map cycle. The current map will now be extended in this case.
