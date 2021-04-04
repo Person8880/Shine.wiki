@@ -1,4 +1,8 @@
 ## Workshop addon changelog
+### Revision 335 - 04/04/21
+#### Vote Shuffle
+* Added the `BalanceModeConfig.HIVE.BlendAlienCommanderAndFieldSkills` option. When enabled, shuffle will use the average of an alien commander's field and commander skill, instead of just their commander skill. This may improve results for commanders that frequently leave the hive to fight.
+
 ### Revision 334 - 27/03/21
 #### AFK Kick
 * Fixed players that join a team during the round start countdown being ignored until moved to the ready room/spectators.
