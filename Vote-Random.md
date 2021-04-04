@@ -48,6 +48,7 @@ The default config file should look like this:
     "BalanceMode": "HIVE",
     "BalanceModeConfig": {
         "HIVE": {
+            "BlendAlienCommanderAndFieldSkills": false,
             "UseCommanderSkill": true,
             "UseTeamSkill": true
         }
@@ -137,7 +138,7 @@ The default config file should look like this:
         "ConsiderSpectatorsInVotes": true
     },
     "VoteTimeoutInSeconds": 60,
-    "__Version": "2.11"
+    "__Version": "2.12"
 }
 ```
 
@@ -147,7 +148,7 @@ The file should be called “VoteRandom.json” and should be placed in the dire
 |------|-----------|
 |ApplyToBots|Sets whether to consider bots when shuffling teams. When disabled, all bots (except commander bots) will be removed from the server on a successful shuffle.|
 |AutoShuffleAtRoundStart|Forces teams to be shuffled at the start of each round and changes the vote to instead disable automatic shuffling for the next round if it passes.|
-|BalanceModeConfig|Configures per-mode configuration options. Currently only the `HIVE` mode has extra configuration options, which are: <ul><li>`UseTeamSkill` - enables the use of per-team skill values when shuffling players.</li><li>`UseCommanderSkill` - enables the user of commander-specific skill values when a player is a commander at the time a shuffle occurs.</li></ul>
+|BalanceModeConfig|Configures per-mode configuration options. Currently only the `HIVE` mode has extra configuration options, which are: <ul><li>`BlendAlienCommanderAndFieldSkills` - enables blending of an alien commander's field and commander skill, using the average of the two. This may improve balance for alien commanders that frequently leave the hive to fight, and is only applicable if `UseCommanderSkill` is `true`.</li><li>`UseTeamSkill` - enables the use of per-team skill values when shuffling players.</li><li>`UseCommanderSkill` - enables the user of commander-specific skill values when a player is a commander at the time a shuffle occurs.</li></ul>
 |BalanceMode|Sets the method the plugin should use to balance the teams. Available modes are:<ul><li>`RANDOM`</li><li>`SCORE`</li><li>`KDR`</li><li>`HIVE`</li>|
 |BlockAfterRoundTimeInMinutes|If set to a value greater than 0, it will block votes for shuffling teams after this many minutes into a round.|
 |BlockBotsAfterShuffle|Sets whether to block bots from being added after a shuffle has occurred until a round has completed (if `ApplyToBots` is `false`).|
