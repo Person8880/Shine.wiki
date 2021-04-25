@@ -3,7 +3,7 @@
 #### Bans
 * Added the `sh_ban_family_share_immune` permission, which can be used to make certain users immune to family sharing checks.
 
-#### Misc
+#### Base Commands
 * Fixed a rare script error with the `sh_forcerandom` command.
 
 ### Revision 335 - 04/04/21
