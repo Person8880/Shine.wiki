@@ -1,4 +1,11 @@
 ## Workshop addon changelog
+### Revision 336 - 25/04/21
+#### Bans
+* Added the `sh_ban_family_share_immune` permission, which can be used to make certain users immune to family sharing checks.
+
+#### Misc
+* Fixed a rare script error with the `sh_forcerandom` command.
+
 ### Revision 335 - 04/04/21
 #### Vote Shuffle
 * Added the `BalanceModeConfig.HIVE.BlendAlienCommanderAndFieldSkills` option. When enabled, shuffle will use the average of an alien commander's field and commander skill, instead of just their commander skill. This may improve results for commanders that frequently leave the hive to fight.
