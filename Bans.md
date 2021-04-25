@@ -71,6 +71,12 @@ sh_banid | !banid | \<steamid\> \<duration\> \<reason\> | Bans the given Steam I
 sh_listbans | N/A | N/A | Lists all stored bans to your console.
 sh_forcebansync | N/A | N/A | Forces the plugin to request bans from your website.
 
+## Permissions
+
+Permission | Description
+---------- | -----------
+sh_ban_family_share_immune | Makes a user immune to family sharing checks. This means that if `CheckFamilySharing` is `true`, the user **will not be blocked** from connecting if the player sharing the game to them is banned, nor will they be blocked if `AlwaysBlockFamilySharedPlayers` is `true`.
+
 ## Web API
 To submit bans to your website, you need to setup a script that takes the input the bans plugin gives it, and returns a fixed result.
 
