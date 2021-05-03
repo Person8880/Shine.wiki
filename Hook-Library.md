@@ -2,19 +2,26 @@
 The hook library provides a more advanced hooking mechanism for NS2's event hooks and for other parts of the game. Note that plugins can hook by adding the hook name as a method in their table, they do not need to use Shine.Hook directly.
 
 ## Available hooks:
-You can add more events using the `SetupClassHook` and `SetupGlobalHook` functions.
+You can add more events using the `SetupClassHook` and `SetupGlobalHook` functions. Note that these lists are not comprehensive as plugins may define their own hooks. See the source code for an up to date list of hooks.
 
 ### Server hooks
 ```lua
-CanPlayerHearPlayer( Gamerules, Listener, Speaker ) --Return true to allow, false to deny.
+-- Called by the voice chat system when a player is talking.
+-- Return true to allow, false to deny.
+CanPlayerHearPlayer( Gamerules, Listener, Speaker )
 
-CastVoteByPlayer( Gamerules, VoteID, Player ) --Return a value to stop the vote.
+-- Called when a player casts a vote through the request menu (e.g. concede).
+-- Return a value to stop the vote.
+CastVoteByPlayer( Gamerules, VoteID, Player ) 
 
-CheckGameStart( Gamerules ) --Use this and UpdatePregame to alter game starting rules.
+-- Use this and UpdatePregame to alter game starting rules.
+CheckGameStart( Gamerules )
 
-ClientConnect( Client ) --Called the moment a client spawns into the game.
+-- Called the moment a client spawns into the game.
+ClientConnect( Client )
 
-ClientConfirmConnect( Client ) --Called when the client first presses a button after joining.
+-- Called when the client first presses a button after joining.
+ClientConfirmConnect( Client )
 
 ClientDisconnect( Client )
 
@@ -24,17 +31,23 @@ CommLogout( Building )
 
 EndGame( Gamerules, WinningTeam )
 
-JoinTeam( Gamerules, Player, NewTeam, Force ) --Return a team number to alter the new team, return false to halt.
+-- Called before a player joins a new team, except during a shuffle.
+-- Return a team number to alter the new team, return false to halt.
+JoinTeam( Gamerules, Player, NewTeam, Force, ShineForce )
 
-MapChange() --Called the moment before the map is changed.
+-- Called the moment before the map is changed.
+MapChange()
 
 MapLoadEntity( MapName, GroupName, Values )
 
-MapPostLoad() --Called after the server has finished loading the map.
+-- Called after the server has finished loading the map.
+MapPostLoad()
 
-MapPreLoad() --Called just before the server is going to load the map.
+-- Called just before the server is going to load the map.
+MapPreLoad()
 
-NS2EventHook( Name, Func ) --Called when an event is being hooked with the built in system. Return true and a replacement function to override.
+-- Called when an event is being hooked with the built in system. Return true and a replacement function to override.
+NS2EventHook( Name, Func )
 
 OnBuildingRecycled( Building, ID )
 
@@ -44,7 +57,9 @@ OnCommanderTechTreeAction( Commander, TechNode, Position, Normal, IsCommanderPic
 
 OnConstructInit( Building )
 
-OnCycleMap() --Return a value to stop the map cycling, called when the map cycle system tries to change map.
+-- Called when the map cycle system tries to change map.
+-- Return a value to stop the map cycling
+OnCycleMap()
 
 OnEntityKilled( Gamerules, TargetEntity, Attacker, Inflictor, Point, Direction )
 
@@ -52,36 +67,52 @@ OnRecycle( Building, ID )
 
 PlayerNameChange( Player, NewName, OldName )
 
-PlayerSay( Client, MessageTable ) --Return a string to change the message contents.
+-- Called when a player sends a chat message.
+-- Return a string to change the message contents, or an empty string to hide the message.
+PlayerSay( Client, MessageTable )
 
-PostJoinTeam( Gamerules, Player, OldTeam, NewTeam, Force, ShineForce ) --Called after a successful team join.
+-- Called after a successful team join, including during a shuffle.
+PostJoinTeam( Gamerules, Player, OldTeam, NewTeam, Force, ShineForce )
 
 SetGameState( Gamerules, NewState, OldState )
 
-ShouldCycleMap() --Return false to stop the map cycling, called when the map cycle system wants to know if it can cycle the map.
+-- Called when the map cycle system wants to know if it can cycle the map.
+-- Return false to stop the map cycling.
+ShouldCycleMap()
 
-Think( DeltaTime ) --Called every server tick.
+-- Called every server tick.
+Think( DeltaTime )
 
-OnFirstThink() --Called on the first think after loading.
+-- Called on the first think after loading.
+OnFirstThink()
 
-UpdatePregame( Gamerules, TimePassed ) --Return a value to override the default function.
+-- Return a value to override the default function.
+UpdatePregame( Gamerules, TimePassed )
 ```
+
 ### Client hooks:
 
 ```lua
-ClientDisconnected( Reason ) --Called when the local client disconnects from the server.
+-- Called when the local client disconnects from the server.
+ClientDisconnected( Reason )
 
-OnMapLoad() --Called once the map's loaded.
+-- Called once the map's loaded.
+OnMapLoad()
 
-OnResolutionChanged( OldX, OldY, NewX, NewY ) --Called on screen resolution change.
+-- Called on screen resolution change.
+OnResolutionChanged( OldX, OldY, NewX, NewY )
 
-PlayerKeyPress( Key, Down, Amount ) --Called when a player presses a key. Return true to halt the input from going any further.
+-- Called when a player presses a key. Return true to halt the input from going any further.
+PlayerKeyPress( Key, Down, Amount )
 
-PlayerType( Char ) --Called for typing into text elements, return true to halt the input from going any further.
+-- Called for typing into text elements, return true to halt the input from going any further.
+PlayerType( Char )
 
-StartChat( TeamOnly ) --Called when the player is starting to text chat.
+-- Called when the player is starting to text chat.
+StartChat( TeamOnly )
 
-Think( DeltaTime ) --Called every frame rendered.
+-- Called every frame rendered.
+Think( DeltaTime )
 ```
 
 ## Shine.Hook.Add
