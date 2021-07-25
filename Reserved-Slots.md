@@ -37,7 +37,7 @@ The file should be called "ReservedSlots.json" and should be placed in the direc
 |------|-----------|
 |Slots|Determines how many slots to hold as reserved.|
 |TakeSlotInstantly|Determines whether a player with reserved slot access instantly uses up a reserved slot when they join, even if the server is not full.|
-|SlotType|Determines which slots should be reserved. Can be either:<ul><li>`PLAYABLE` - reserves non-spectator slots only.</li><li>`ALL` - reserves both player and spectator slots, starting from spectator slots.</li></ul>
+|SlotType|Determines which slots should be reserved. Can be either:<ul><li>`PLAYABLE` - reserves non-spectator slots only.</li><li>`ALL` - reserves both player and spectator slots, starting from spectator slots.<br>**NOTE:** the server browser only shows reserved player slots. If you reserve only spectator slots, the browser will still show them as available.</li></ul>
 
 ## Commands
 
