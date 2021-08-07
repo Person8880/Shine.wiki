@@ -1,4 +1,12 @@
 ## Workshop addon changelog
+### Revision 337 - 07/08/21
+#### Bans
+* Improved handling of vanilla ban data to ensure values have the expected type.
+
+#### Misc
+* Improved HTTP request error handling to provide a more informative reason for failed requests.
+* Fixed dropdown menus getting stuck on the screen when closing the client config menu or chatbox with the escape button while a menu is open.
+
 ### Revision 336 - 25/04/21
 #### Bans
 * Added the `sh_ban_family_share_immune` permission, which can be used to make certain users immune to family sharing checks.
