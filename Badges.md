@@ -98,6 +98,45 @@ If you want to always have certain badges live on certain columns, you can set a
 ```
 In this example, `ExampleGroup1` will have `badge1` on their first column, and `badge2` on their second, while `ExampleGroup2` will have `badge1` on their first column and `badge3` on their third column.
 
+#### Named Badge Lists
+
+**NOTE:** This feature will be in the next update.
+
+You can also use the master table to create named badge lists. Each list defined under `Badges` can be referenced in a user or group's badges using an object with a `BadgeList` field.
+
+For example:
+
+```js
+{
+    "Badges": {
+        "ExampleBadges": [
+            // Lists can refer to other lists, which will expand to include all badges in the referenced list.
+            "badge1", "badge1b", { "BadgeList": "ExtraBadges" } 
+        ],
+        "ExtraBadges": [
+            "badge2", "badge2b"
+        ]
+    },
+    "Groups": {
+        "ExampleGroup1": {
+            // This list will contain everything in the "ExampleBadges" list above.
+            "Badges": [ { "BadgeList": "ExampleBadges" } ],
+            ...
+        },
+        "ExampleGroup2": {
+            "Badges": {
+                "1": [ "badge3" ],
+                // Badge list references can also be used per-column.
+                "2": [ { "BadgeList": "ExampleBadges" } ]
+            }
+            ...
+        },
+        ...
+    },
+    ...
+}
+```
+
 ### Forcing Badges
 
 To force members of a group or individual users to have specific badges, add a `ForcedBadges` table to the user/group entry. Each key corresponds to a badge column.
