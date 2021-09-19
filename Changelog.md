@@ -1,4 +1,12 @@
 ## Workshop addon changelog
+### Revision 338 - 19/09/21
+#### Badges
+* Named badge lists can now be defined once in the `Badges` section of the user config and then re-used elsewhere in the file. This avoids needing to repeat the same badge list multiple times. See [the wiki for details](https://github.com/Person8880/Shine/wiki/Badges#named-badge-lists).
+* Reduced performance impact when handling a large number of badges across multiple columns for users where user data is not reloaded after startup.
+
+#### Misc
+* User data is no longer reloaded and saved when user data loaded remotely does not differ from the locally cached data.
+
 ### Revision 337 - 07/08/21
 #### Bans
 * Improved handling of vanilla ban data to ensure values have the expected type.
