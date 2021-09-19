@@ -100,8 +100,6 @@ In this example, `ExampleGroup1` will have `badge1` on their first column, and `
 
 #### Named Badge Lists
 
-**NOTE:** This feature will be in the next update.
-
 You can also use the master table to create named badge lists. Each list defined under `Badges` can be referenced in a user or group's badges using an object with a `BadgeList` field.
 
 For example:
