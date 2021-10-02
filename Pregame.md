@@ -14,6 +14,7 @@ The default config looks something like this:
 ```json
 {
     "AbortIfNoCom": false,
+    "AbortIfTeamsEmpty": [ 1, 2 ],
     "AllowAttackPreGame": true,
     "AutoAddCommanderBots": true,
     "CountdownTimeInSeconds": 15,
@@ -23,7 +24,7 @@ The default config looks something like this:
     "PreGameTimeInSeconds": 45,
     "ShowCountdown": true,
     "StartDelayInSeconds": 30,
-    "__Version": "1.8"
+    "__Version": "1.9"
 }
 ```
 
@@ -32,6 +33,7 @@ The file should be called "PreGame.json" and should be placed in the directory d
 |Option|Description|
 |------|-----------|
 |AbortIfNoCom|If you are using the `ONE_COMMANDER_COUNTDOWN` or `MAX_WAIT_TIME` mode, then the countdown to start will be aborted if a commander leaves the chair and this is set to true.|
+|AbortIfTeamsEmpty|Sets which team numbers to abort the round start for if they are empty. This is mainly intended for gamemode mods which do not need both teams to start a round.|
 |AllowAttackPreGame|If set to false, then attacking is denied for the entire pre-game.|
 |AutoAddCommanderBots|Determines whether to add commander bots when starting a round for teams that do not have a commander.|
 |CountdownTimeInSeconds|Time to wait when both teams have a commander before starting the game.|
