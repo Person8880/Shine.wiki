@@ -1,4 +1,10 @@
 ## Workshop addon changelog
+### Revision 339 - 03/10/21
+#### Map Vote
+* Players are no longer blocked from entering spectator mode during the end of map vote and cycling delay.
+* The special `infest_` map prefix is now properly identified as the current map if there is a map cycle entry for it, the current map is the `ns2_` equivalent, and the currently loaded mods include the infested marines mod. In addition, the map vote menu now displays the appropriate map preview with an infested overlay (contributed by ailmanki).
+* Fixed the map vote notification being left on screen after a vote has completed if the map vote menu is closed right as the vote ends.
+
 ### Revision 338 - 19/09/21
 #### Badges
 * Named badge lists can now be defined once in the `Badges` section of the user config and then re-used elsewhere in the file. This avoids needing to repeat the same badge list multiple times. See [the wiki for details](https://github.com/Person8880/Shine/wiki/Badges#named-badge-lists).
