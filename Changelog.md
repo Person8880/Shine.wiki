@@ -1,4 +1,11 @@
 ## Workshop addon changelog
+### Revision 340 - 01/11/21
+#### Vote Shuffle
+* Fixed script errors if friend groups contained bots on the previous map and those groups attempt to restore themselves.
+
+#### Welcome Messages
+* Generic welcome messages are no longer repeated every map change, only players that have not previously connected will be displayed.
+
 ### Revision 339 - 03/10/21
 #### Map Vote
 * Players are no longer blocked from entering spectator mode during the end of map vote and cycling delay.
