@@ -1,4 +1,8 @@
 ## Workshop addon changelog
+### Revision 341 - 20/12/21
+#### Map Vote
+* Added support for the new number format for mod IDs in the map cycle file when detecting mods for maps.
+
 ### Revision 340 - 01/11/21
 #### Vote Shuffle
 * Fixed script errors if friend groups contained bots on the previous map and those groups attempt to restore themselves.
