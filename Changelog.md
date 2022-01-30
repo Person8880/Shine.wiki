@@ -1,4 +1,12 @@
 ## Workshop addon changelog
+### Revision 342 - 30/01/22
+#### Chatbox
+* Improved text overflow handling on checkbox labels.
+
+#### General
+* Updated Russian translations (contributed by Blueberryy).
+* Dropdowns with large options now expand their menu to display the entire text if it exceeds the size of the dropdown itself.
+
 ### Revision 341 - 20/12/21
 #### Map Vote
 * Added support for the new number format for mod IDs in the map cycle file when detecting mods for maps.
