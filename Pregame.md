@@ -19,12 +19,13 @@ The default config looks something like this:
     "AutoAddCommanderBots": true,
     "CountdownTimeInSeconds": 15,
     "LogLevel": "INFO",
+    "MaxPlayers": 0,
     "MinPlayers": 0,
     "Mode": "ONE_COMMANDER_COUNTDOWN",
     "PreGameTimeInSeconds": 45,
     "ShowCountdown": true,
     "StartDelayInSeconds": 30,
-    "__Version": "1.9"
+    "__Version": "1.10"
 }
 ```
 
@@ -37,6 +38,7 @@ The file should be called "PreGame.json" and should be placed in the directory d
 |AllowAttackPreGame|If set to false, then attacking is denied for the entire pre-game.|
 |AutoAddCommanderBots|Determines whether to add commander bots when starting a round for teams that do not have a commander.|
 |CountdownTimeInSeconds|Time to wait when both teams have a commander before starting the game.|
+|MaxPlayers|When not using the `MIN_PLAYER_COUNT` mode, this sets an upper limit on the number of players that can be present on playing teams before reverting to the vanilla starting rules (and thus requiring two commanders to start the game). A value of `0` disables this check.
 |MinPlayers|When using the `MIN_PLAYER_COUNT` mode, this determines how many human players must be present before the game is allowed to start.|
 |Mode|Defines the mode of operation. Should be one of the modes listed above.|
 |PreGameTimeInSeconds|See the above descriptions of the modes.|
