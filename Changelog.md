@@ -1,4 +1,14 @@
 ## Workshop addon changelog
+### Revision 343 - 04/07/22
+#### Base Commands
+* Fixed the `sh_stopvote` command not detecting a running vote since the last game update.
+
+#### Improved Chat
+* Fixed a script error if a user has been configured with no group when assigning a chat tag.
+
+#### Pregame
+* Added the `MaxPlayers` configuration option. If the number of players exceeds this value, the vanilla starting rules will be used instead of the configured mode, enforcing two commanders to start.
+
 ### Revision 342 - 30/01/22
 #### Chatbox
 * Improved text overflow handling on checkbox labels.
