@@ -1,4 +1,11 @@
 ## Workshop addon changelog
+### Revision 344 - 24/07/22
+#### Pregame
+* The `MaxPlayers` option now applies to the number of players on the server that are not in spectate, rather than the number of players on playing teams.
+
+#### Vote Shuffle
+* Fixed bots sometimes preventing human players from being assigned to teams when `ApplyToBots` is `true`.
+
 ### Revision 343 - 04/07/22
 #### Base Commands
 * Fixed the `sh_stopvote` command not detecting a running vote since the last game update.
