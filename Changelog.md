@@ -1,4 +1,9 @@
 ## Workshop addon changelog
+### Revision 345 - 15/10/22
+#### General
+* Fixed a rare client script error on startup.
+* Fixed a script error on lists when clicking a column to sort by if the list data contains unexpected non-numeric values.
+
 ### Revision 344 - 24/07/22
 #### Pregame
 * The `MaxPlayers` option now applies to the number of players on the server that are not in spectate, rather than the number of players on playing teams.
