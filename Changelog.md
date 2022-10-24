@@ -1,4 +1,8 @@
 ## Workshop addon changelog
+### Revision 346 - 24/10/22
+#### General
+* Pre-emptively fixed compatibility with upcoming Lua sandbox changes in the next game update.
+
 ### Revision 345 - 15/10/22
 #### General
 * Fixed a rare client script error on startup.
