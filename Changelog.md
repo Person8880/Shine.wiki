@@ -1,4 +1,11 @@
 ## Workshop addon changelog
+### Revision 347 - 29/07/23
+#### Bans
+* Fixed error when converting NS2 ban format from remote ban data.
+
+#### Vote Shuffle
+* Fixed historic team preferences not being recorded as expected, resulting in team preferences not being weighted properly.
+
 ### Revision 346 - 24/10/22
 #### General
 * Pre-emptively fixed compatibility with upcoming Lua sandbox changes in the next game update.
