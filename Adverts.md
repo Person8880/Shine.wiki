@@ -106,6 +106,7 @@ Message | The message to display. Some triggers will also provide placeholder va
 Colour | The (RGB) colour to give the message (not applicable if `Message` is rich text). | `"Colour": [ 255, 255, 255 ]`
 Prefix | An optional prefix to display (not applicable if `Message` is rich text). | `"Prefix": "[Info]"`
 PrefixColour | The colour to give the prefix (not applicable if `Message` is rich text). | `"PrefixColour": [ 0, 200, 255 ]`
+ParseEmoji | Whether to parse emoji in the given message (only applicable if `Message` is rich text). | `"ParseEmoji": true`
 Type | `chat` or `csay`. Only `chat` messages can use a prefix or be rich text. | `"Type": "chat"`
 Position | If `Type` is `csay`, then one of `bottom` or `top` to control where on the screen the message displays. | `"Position": "top"`
 Maps | A whitelist of maps that the advert can be displayed on. | `"Maps": { "ns2_docking": true }`
@@ -167,3 +168,24 @@ If using a template, you can define a `Message` list in the template, and all of
     }
 }
 ```
+
+To add emoji in messages, specify the `ParseEmoji` flag:
+
+```json
+{
+    "Message": [
+        [ 255, 255, 255 ],
+        "Welcome to our ",
+        [ 0, 255, 0 ],
+        "awesome",
+        [ 255, 255, 255 ],
+        "server! :waving_hand:"
+    ],
+    "ParseEmoji": true
+}
+```
+
+This does **not** require `ParseEmojiInChat` to be enabled on the improved chat plugin.
+
+> [!WARNING]
+> Placeholders such as player names are applied _before_ emoji is parsed. Be careful when enabling emoji on such messages as a player's name may contain text that will be parsed into an emoji.

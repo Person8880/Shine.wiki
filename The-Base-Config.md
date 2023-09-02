@@ -4,25 +4,33 @@ The base config file will be stored in **config://shine/BaseConfig.json** or **c
 ```json
 {
     "ActiveExtensions": {
-      "serverswitch": false,
-      "basecommands": true,
-      "funcommands": false,
-      "motd": true,
-      "welcomemessages": false,
-      "ban": true,
-      "votesurrender": true,
       "adverts": false,
-      "logging": false,
-      "unstuck": true,
-      "mapvote": true,
       "afkkick": false,
-      "voterandom": false,
       "badges": false,
+      "ban": true,
+      "basecommands": true,
+      "commbans": false,
+      "funcommands": false,
+      "improvedchat": true,
+      "logging": false,
+      "mapvote": true,
+      "motd": true,
+      "namefilter": false,
+      "pingtracker": false,
       "pregame": false,
       "readyroom": false,
-      "pingtracker": false,
-      "namefilter": false,
-      "tournamentmode": false
+      "reservedslots": false,
+      "roundlimiter": false,
+      "serverswitch": false,
+      "tournamentmode": false,
+      "unstuck": true,
+      "usermanagement": true,
+      "votealltalk": false,
+      "votedraw": false,
+      "voterandom": false,
+      "votesurrender": true,
+      "welcomemessages": false,
+      "workshopupdater": false
     },
 
     "APIKeys": {
@@ -48,7 +56,7 @@ The base config file will be stored in **config://shine/BaseConfig.json** or **c
     "ExtensionDir": "config://shine/plugins/",
 
     "GetUsersFromWeb": false,
-    "UsersURL": "http://www.yoursite.com/users.json",
+    "UsersURL": "https://www.yoursite.com/users.json",
     "RefreshUsers": false,
     "RefreshInterval": 60,
     "GetUsersWithPOST": false,
@@ -63,7 +71,9 @@ The base config file will be stored in **config://shine/BaseConfig.json** or **c
     "ConsoleName": "Admin",
 
     "AddTag": true,
-    "ReportErrors": true
+    "ReportErrors": true,
+
+    "__Version": "1.0"
 }
 ```
 
@@ -98,3 +108,6 @@ ChatName | Determines the name applied to all notifications from Shine that use 
 ConsoleName | Determines the name to use for when the server console is used to run a command or speak.
 AddTag | Determines whether to automatically apply the server tag "shine" to your server. This helps me see which servers are running it. You can disable it by setting it to false if you want to.
 ReportErrors | Determines whether errors in the mod will be reported to my web server at the end of a round. This helps me track and fix errors.
+
+> [!NOTE]
+> The `__Version` field is an internal value used to track whether the configuration needs updating. Do not edit or remove this value.

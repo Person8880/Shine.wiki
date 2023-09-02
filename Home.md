@@ -42,7 +42,7 @@ These are all the plugins that are shipped with Shine.
 * [Base Commands](https://github.com/Person8880/Shine/wiki/Base-Commands)
 * [Commander Bans (NS2 only)](https://github.com/Person8880/Shine/wiki/Commander-Bans)
 * [Fun Commands](https://github.com/Person8880/Shine/wiki/Fun-Commands)
-* [Improved Chat (beta)](https://github.com/Person8880/Shine/wiki/Improved-Chat)
+* [Improved Chat](https://github.com/Person8880/Shine/wiki/Improved-Chat)
 * [Logging](https://github.com/Person8880/Shine/wiki/Logging)
 * [Map Vote](https://github.com/Person8880/Shine/wiki/Map-Vote)
 * [Message of the Day](https://github.com/Person8880/Shine/wiki/Message-of-the-Day)

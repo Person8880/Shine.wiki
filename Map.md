@@ -10,6 +10,15 @@ To get a new map, use:
 local Map = Shine.Map()
 ```
 
+In cases where keys are likely to be added and removed regularly and the order of iteration is not important, an
+unordered variant also exists which removes keys in constant time:
+
+```lua
+local Map = Shine.UnorderedMap()
+```
+
+Its methods are identical to `Shine.Map`, except it does not guarantee a stable insertion-based key order.
+
 ## Methods
 
 ### Map:Add()
@@ -63,4 +72,54 @@ If insertion-order is important to you, and you want to go backwards from most r
 for Food, Opinion in FoodOpinionMap:IterateBackwards() do
     print( Food, Opinion )
 end
+```
+
+### Map:Filter()
+
+Provides an efficient way to filter the map's key-values in-place.
+
+```lua
+-- Filter function receives key-value pairs, and whatever context value was passed. Use the context to avoid needing
+-- closures.
+local function FilterOpinions( Key, Value, AcceptableOpinions )
+    return AcceptableOpinions[ Key ] == Value
+end
+
+FoodOpinionMap:Add( "Cake", "Delicious" )
+FoodOpinionMap:Add( "Cookies", "Even Better" )
+
+-- The map is modified in-place, though it is also returned for method chaining.
+FoodOpinionMap:Filter( FilterOpinions, {
+    Cake = "Delicious"
+} )
+--> Map( { Cake = "Delicious" } )
+```
+
+### Map:SortKeys()
+
+Sorts the keys of the map in-place using `table.sort` and an optional comparator function.
+
+```lua
+-- Sort using the default sorting order.
+FoodOpinionMap:SortKeys()
+
+-- Or sort using a comparator.
+FoodOpinionMap:SortKeys( function( Left, Right ) return Left > Right end )
+```
+
+### Map:StableSortKeys()
+
+Sorts the keys of the map in-place using `table.MergeSort` and an optional comparator function.
+
+```lua
+-- Sort using the default sorting order.
+FoodOpinionMap:StableSortKeys()
+
+-- Or sort using a comparator.
+FoodOpinionMap:StableSortKeys( function( Left, Right )
+    if Left:StartsWith( "C" ) and Right:StartsWith( "C" ) then
+        return 0
+    end
+    return Left < Right and -1 or 1
+end )
 ```

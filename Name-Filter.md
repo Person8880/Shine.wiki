@@ -28,10 +28,49 @@ The file should be called “NameFilter.json” and should be placed in the dire
 
 |Option|Description|
 |------|-----------|
-|Filters|A list of patterns to check for in player names. The "Excluded" part should be the NS2ID of the player that owns the name. This player will not be checked against this pattern.|
+|Filters|A list of patterns to check for in player names (see below).|
 |FilterAction|There are 3 available actions: <ul><li>`RENAME` will rename the player to a variant of `NSPlayerYYYY`.</li><li>`KICK` will kick the player.</li><li>`BAN` will ban the player.</li></ul>|
 |BanLength|If FilterAction is set to `BAN`, then this is the time in minutes the player will be banned for a filtered name match. Set to 0 for permanent.|
 |ForcedNames|Any player whose NS2 ID is contained in this table will have their name forced to the name provided.|
+
+### Filters
+
+Filters have the following fields:
+
+|Field|Description|Example|
+|-----|-----------|-------|
+|Pattern|The pattern to check for in player names.|`"Pattern": "person(8+)0"`|
+|Excluded|An optional NS2ID or set of NS2 IDs to exclude from this pattern (i.e. the player(s) that own the name).|`"Excluded": "123456"`|
+|PlainText|An optional flag indicating whether the pattern should be matched as plain text. Setting to `true` will disable the use of Lua pattern matching and match only if a player name contains the exact string provided.|`"PlainText": true`|
+
+#### Exclusions
+
+Exclusions can be either a single NS2 ID, or a set of NS2 IDs. For example:
+
+```json
+{
+    "Filters": [
+        {
+            "Pattern": "example-1",
+            // This excludes just the player with NS2 ID "123456".
+            "Excluded": "123456"
+        },
+        {
+            "Pattern": "example-2",
+            // This excludes both "123456" and "987654".
+            "Excluded": [ "123456", "987654" ]
+        },
+        {
+            "Pattern": "example-3",
+            // This is equivalent to the previous filter's exclusions.
+            "Excluded": {
+                "123456": true,
+                "987654": true
+            }
+        }
+    ]
+}
+```
 
 ## Console commands
 

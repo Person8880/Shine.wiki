@@ -1,6 +1,9 @@
 ## Overview
 Plugin timers provide a self contained timer system where you do not need to worry about removing timers when the plugin is disabled.
 
+> [!NOTE]
+> Timers are not available in the prediction VM.
+
 ## Creating a plugin timer
 To create a normal plugin timer, use:
 ```

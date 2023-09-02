@@ -1,4 +1,121 @@
 ## Workshop addon changelog
+### Revision 348 - ??
+
+This is the final major update to Shine after over 10 years of development and the end of the game's active development.
+There's quite a few notable new features and refinements that hopefully end things on a high note. Obviously, if there's
+any bug fixes required from these changes then there may be some follow up hotfixes, but this is the end of feature
+development (unless I feel nostalgic one day and there's still people playing).
+
+The mod has lasted a lot longer and grown a lot bigger than I anticipated when I first started working on it back in
+December 2012. I initially started it just to explore the NS2 Lua API and see if I could build something like the admin
+mods I'd used in Garry's Mod (another game with a Lua API). I wasn't expecting it to become the de-facto standard mod on
+every server.
+
+I want to thank all of the server admins past and present that have used it and provided feedback over the years.
+Many things have gone well, but there's also been some mistakes that I've learnt from, both technically and in terms of
+what constitutes a good player/admin experience. Sadly, with the modern trend of games no longer having dedicated
+servers, mods like this are likely relegated to the past, so there's unlikely to be another game I build something like
+this for.
+
+Most people will probably only remember Shine for its shuffle system and the endless debates around it. It's always
+generated a lot of comments and a fair amount of criticism, but I'd like to think it did the job that was needed. As the
+old adage goes:
+
+> A good compromise makes everyone equally unhappy.
+
+With that, I'll sign off! Here's a summary of the changes in this update, anyone still building on top of Shine may want
+to check [the pull request](https://github.com/Person8880/Shine/pull/889) for more technical details on API
+changes/improvements (there's a fairly large amount of improvements under the hood, especially in SGUI).
+
+#### General
+
+- The standard webpage window now shows the URL and a security indicator (tied to the browser's notion of a "secure
+context") as well as back, forward and refresh buttons. Mouse buttons 4 and 5 (usually side buttons) can also now be
+used for back/forward navigation.
+![webpage_controls](https://github.com/Person8880/Shine/assets/2347788/a606ebfb-8535-4569-8bde-2935cb905b36)
+- The client config plugins tab has been redesigned, with a much more readable list, switches for enabled/disabled
+state, and the ability for plugins to define a translated name and description. Official plugins (i.e. those in the
+official mod) are highlighted with a blue tick.
+![client_plugins_tab](https://github.com/Person8880/Shine/assets/2347788/e5419450-979f-44f3-ad62-9ed7cd37a38a)
+- Removed the beta extensions concept. Plugins can now avoid being added to the base config by omitting the
+`DefaultState` key. This accomplishes the same goal as the beta system, but without needing extra config and complexity
+in the code. Any plugins under `ActiveBetaExtensions` will be migrated automatically to live under `ActiveExtensions`.
+- Numerous visual changes have been made across the UI, including improved tabs on the config and admin menus,
+background shadows being rendered on windows, modal dialogs darkening their parent window and various other refinements.
+
+#### Admin Menu
+
+- Redesigned the plugins tab.
+  - Instead of a list, it now shows cards for each plugin with controls to enable/disable, as well as seeing whether the current state has been saved.
+  - Official plugins (i.e. those in the official mod) are marked with a blue tick.
+  - A search box has been added to find plugins by name.
+![admin_menu_plugins_tab](https://github.com/Person8880/Shine/assets/2347788/bdca6326-c9c2-4ffa-94c1-ef341332f98c)
+- Redesigned the maps tab.
+  - The list now has a preview section on the right showing the map's loading page/workshop preview image (same as the map vote menu).
+  - Human readable names are displayed in the map list if the map vote plugin is enabled.
+  - If the map has mods assigned to it, they are listed and can be viewed in the workshop by clicking on the name.
+  - A search box has been added to search over maps by name.
+![admin_menu_maps_tab](https://github.com/Person8880/Shine/assets/2347788/dfc59cb0-4df8-4a71-8c98-0268640f7635)
+
+#### Fun Commands
+- Added the following new commands:
+  - `sh_goto_location` - teleports to the given location name.
+  - `sh_sendto` - sends the given player to another player's position.
+  - `sh_sendto_location`  - sends the given player to the given location name.
+
+#### Improved Chat
+- Shadows are now rendered on chat text when using the improved chat plugin (most noticeable when the background opacity is 0).
+- Emoji support has been added to the chat, including rich text editing in the chatbox, auto-completion, and an emoji picker that remembers frequently used emoji.
+  - The default emoji set covers the basic unicode emoji smilies, emotes and hand gestures.
+  - Additional emoji can be added by server operators, just have to declare a simple JSON file describing where to find the texture file(s) for them.
+  - Emoji can be restricted per group.
+  - Each emoji is internally encoded in chat messages to have a fixed length, so the length of an emoji's name does not affect how many can be in a chat message.
+  - Adverts and welcome messages can include emoji by specifying `"ParseEmoji": true` in the advert/welcome message definition.
+  - See [the wiki page](Improved-Chat#emoji) for more details.
+
+#### Map Vote
+- Added the `GroupCycleMode` config option:
+  - `SEQUENTIAL` retains the current group cycle behaviour, advancing through groups at every map change, with the current group limiting the vote options.
+  - `WEIGHTED_CHOICE` allows using groups as buckets to select maps from. Specify a `select` value on each group to control how many maps are selected from the group (if omitted, all maps from the group are included).
+  - See [the wiki page](Map-Vote#group-based-voting) for more details.
+
+#### Name Filter
+- Filters can now define a set of excluded NS2 IDs in addition to just a single NS2 ID by providing an array or object
+to the `Excluded` field.
+- Improved config validation.
+
+#### Pregame
+- Fixed client-side prediction issues when the `AllowAttackPreGame` option is set to `false`. Weapons will no longer
+appear to fire momentarily, nor will it be possible to trigger a reload by spamming the button.
+
+#### Tweaks Plugin
+- Added a new plugin that provides small tweaks on the client.
+- Currently this consists of minimap location highlighting, which works on all maps by generating highlighted minimap
+segment textures dynamically using the location trigger bounds for each location. No additional work is required by
+mappers.
+- Colours can be configured in the config menu.
+
+![minimap_highlight_marine_glow](https://github.com/Person8880/Shine/assets/2347788/ac81ca69-c04b-4757-b294-c746a11624d8)
+![minimap_highlight_alien_glow](https://github.com/Person8880/Shine/assets/2347788/5879a2ff-7e6a-4ebd-bf28-f036e9c1d4fb)
+![minimap_highlight_hostile_glow](https://github.com/Person8880/Shine/assets/2347788/da96564d-2171-453e-b513-feaf9738d3d1)
+
+#### API
+
+- Plugins can now load within the prediction VM, subject to
+[various restrictions](Developing-a-Shine-plugin.md#prediction-vm).
+- Many improvements have been made to SGUI to improve performance and add new features. Highlights include:
+  - Significantly improved layout performance, reducing 60+ms spikes down to sub 10ms.
+  - 50% faster word wrapping performance on plain text.
+  - Automatic handling of alpha inheritance down an entire tree of elements, making fading in/out entire windows easy.
+  - Support for rounded corners on elements with a shader (currently used to round off radio checkboxes and switches).
+  - Various new controls have been added, including a colour picker, modal dialog, switch, vertical sliders and a
+  virtual scrolling panel for near-infinite vertical scrolling.
+  - The [wiki docs for SGUI](Shine's-GUI-System.md) have also been updated to cover the more modern approach to using
+  it, though the codebase itself provides plenty of examples too.
+- Added a flexible render pipeline system to render various shader effects over GUIView textures in a declarative
+format. This is used by the tweaks plugin to render the minimap highlighting, and to render window shadows.
+- See [the pull request](https://github.com/Person8880/Shine/pull/889) for this update for more details.
+
 ### Revision 347 - 29/07/23
 #### Bans
 * Fixed error when converting NS2 ban format from remote ban data.

@@ -22,6 +22,13 @@ local MultimapFromTable = Shine.Multimap{
 local MultimapFromMultimap = Shine.Multimap( MultimapFromTable )
 ```
 
+As with maps, an unordered variant exists which does not preserve key-value insertion order but has constant-time
+element removal:
+
+```lua
+local Multimap = Shine.UnorderedMultimap()
+```
+
 ## Methods
 A lot of methods are shared with the `Map` object, with a few small differences in behaviour.
 
@@ -33,6 +40,19 @@ Adds a new key-value pair, providing the given key does not already have the giv
 Multimap:Add( "Cake", "Delicious" )
 Multimap:Add( "Cake", "I would like more." )
 ```
+
+The secondary value associated with the key-value pair is the value itself, and thus is effectively unused.
+
+### Multimap:AddPair()
+
+Adds a new pair of values under a given key, replacing any existing value pair.
+
+```lua
+Multimap:AddPair( "Cake", "Delicious", 100 )
+Multimap:AddPair( "Cake", "I would like more.", 200 )
+```
+
+This can be useful to store things such as weightings against values in the multimap.
 
 ### Multimap:AsTable()
 Returns the multimap as a more standard table structure of keys to table of values.
@@ -49,12 +69,32 @@ PrintTable( Multimap:AsTable() )
 ]]
 ```
 
+Note that this omits any secondary values associated with keys.
+
 ### Multimap:Get()
 Returns a table containing all values mapped against the given key. Avoid modifying this table.
 
 ```lua
 local Values = Multimap:Get( "Cake" )
 --> { "Delicious", "I would like more." }
+```
+
+### Multimap:GetPairs()
+
+Returns a map of pairs under the given key. Avoid modifying this map.
+
+```lua
+local Pairs = Multimap:GetPairs( "Cake" )
+--> Map( { [ "Delicious" ] = 100, [ "I would like more." ] = 200 } )
+```
+
+### Multimap:GetPairValue()
+
+Returns the value associated with the given key-value pair.
+
+```lua
+local Weighting = Multimap:GetPairValue( "Cake", "Delicious" )
+--> 100
 ```
 
 ### Multimap:GetCount()

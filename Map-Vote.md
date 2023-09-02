@@ -52,6 +52,7 @@ The default config looks something like this:
         "Max": 0,
         "UseStrictMatching": true
     },
+    "GroupCycleMode": "SEQUENTIAL",
 
     "AllowExtend": true,
     "ExtendTimeInMinutes": 15,
@@ -130,7 +131,7 @@ The default config looks something like this:
       "ConsiderSpectatorsDuringActiveRound": true,
       "ConsiderSpectatorsInVotes": true
     },
-    "__Version": "1.13"
+    "__Version": "1.14"
 }
 ```
 
@@ -147,6 +148,7 @@ ForcedMaps|These maps will always be an option in a map vote.
 DontExtend|Maps in this table ignore the AlwaysExtend setting and are never allowed to be extended.
 IgnoreAutoCycle|These maps will not be cycled to unless they were voted as the next map.
 ExcludeLastMaps|Sets how many previous maps to exclude from map votes.<ul><li>`Min` - the minimum number of previous maps to exclude.</li><li>`Max` - the maximum number of previous maps to exclude.</li><li>`UseStrictMatching` - whether to treat maps with the same base name as equal when removing previous maps (e.g. `ns2_veil` and `ns2_veil_five`).</ul>At least `Min` will always be excluded, even if it brings the total below the desired number of choices. However, the `Max` may not always be removed if there are not enough choices remaining.
+GroupCycleMode|Sets how map groups are cycled (if `GetMapsFromMapCycle` is `true`).<ul><li>`SEQUENTIAL` - advances through the list of map groups every map change.</li><li>`WEIGHTED_CHOICE` - Picks maps from each group based on their selection weight.</ul> 
 
 ### Voting options
 
@@ -321,7 +323,21 @@ This "chance" value should be a number between 0 and 1. The default value for a 
 This file would set the chance for veil to be picked to 0.5, and the chance for descent to be 0.1. All other maps would have a chance of 1.
 
 ## Group based voting
-If you want to set a cycle of vote options, then add the following to your MapCycle.json file:
+
+Maps can be sorted into named groups which are used to determine the maps available in a given vote. There are two
+modes available for grouping:
+
+1. `SEQUENTIAL` - advances one-by-one through the groups every map change, with the map vote using maps from the current
+group.
+2. `WEIGHTED_CHOICE` - picks random maps from all of the available groups based on their selection weighting.
+
+Note that when using groups, other rules such as player counts, chances, number of map choices etc. will all still
+affect the final map choice set. Also, **groups require the setting `"GetMapsFromMapCycle"` to be set to `true`.**
+
+### Sequential Mode
+
+If you want to set a cycle of vote options, set `GroupCycleMode` to `SEQUENTIAL` and add the following to your
+`MapCycle.json` file:
 
 ```json
 {
@@ -348,11 +364,61 @@ If you want to set a cycle of vote options, then add the following to your MapCy
   "mods": [ "706d242" ]
 }
 ```
-Every map vote will then choose from only those maps in the current group. The group cycles forward after each map change, and starts on the first group in the `"groups"` list.
 
-For example, starting on the group "Classic Maps", the only options available will be "ns2_docking", "ns2_tram", "ns2_summit" and "ns2_veil". Once the map changes, the group will change to "Update Maps". Now the only options will be "ns2_descent", "ns2_kodiak", "ns2_eclipse", "ns2_biodome" and "ns2_derelict".
+Every map vote will then choose from only those maps in the current group. The group cycles forward after each map
+change, and starts on the first group in the `"groups"` list.
 
-Note that other rules, such as player counts, chances, number of map choices etc. will all still affect the final map choice set. Also, **this requires the setting `"GetMapsFromMapCycle"` to be set to `true`.**
+For example, starting on the group "Classic Maps", the only options available will be "ns2_docking", "ns2_tram",
+"ns2_summit" and "ns2_veil". Once the map changes, the group will change to "Update Maps". Now the only options will
+be "ns2_descent", "ns2_kodiak", "ns2_eclipse", "ns2_biodome" and "ns2_derelict".
+
+### Weighted Choice Mode
+
+Alternatively, if you want to pick a certain number of maps from different groups, set `GroupCycleMode` to
+`WEIGHTED_CHOICE` and add the following to your `MapCycle.json` file:
+
+```json
+{
+  "mode": "order",
+  "maps": [
+    "ns2_biodome",
+    "ns2_docking",
+    "ns2_mineshaft",
+    "ns2_refinery",
+    "ns2_summit",
+    "ns2_tram",
+    "ns2_veil",
+    "ns2_descent",
+    "ns2_derelict",
+    "ns2_kodiak",
+    "ns2_eclipse"
+  ],
+  "groups": [
+    {
+      "name": "Classic Maps",
+      "maps": [ "ns2_docking", "ns2_tram", "ns2_summit", "ns2_veil", "ns2_mineshaft", "ns2_refinery" ],
+      "select": 3
+    },
+    {
+      "name": "Update Maps",
+      "maps": [
+        "ns2_descent", "ns2_kodiak", "ns2_eclipse", "ns2_biodome", "ns2_derelict", "ns2_tanith", "ns2_ayumi",
+        "ns2_metro"
+      ],
+      "select": 5
+    }
+  ],
+  "time": 30,
+  "mods": [ "706d242" ]
+}
+```
+
+In this example, map votes will pick 3 random maps from the "Classic Maps" group, and 5 random maps from the
+"Update Maps" group. This is done for every map vote, no cycling occurs.
+
+You can specify as many map groups as you like, but note that the total number of vote options will be constrained by
+your configured maximum, excluded maps, forced maps, nominations etc. You should ensure the sum of the `select` weights
+equals your `MaxOptions` setting, otherwise less maps will be available.
 
 ## Map mod detection
 

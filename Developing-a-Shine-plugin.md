@@ -23,6 +23,28 @@ Shared/client side:
 
 You do not need all three of those files, but at least one of `shared.lua` and `client.lua` must be present to load on the client.
 
+### Prediction VM
+
+In addition to loading on the client, plugins can add logic into the prediction VM. To do this, create a `predict.lua`
+file in the plugin folder, e.g.
+
+```
+extensions/pluginname/predict.lua
+```
+
+Only plugins that define a `predict.lua` file will be loaded within the prediction VM. Note the following limitations:
+
+* Timers and the `Think` event are not available, as no update loop exists in the prediction VM. Use the `OnProcessMove`
+hook if you need to perform think-like logic (or to directly influence the predicted move command).
+* Network messages cannot be received by the prediction VM (despite the game confusingly having a
+`Predict.HookNetworkMessage` function). Thus, only datatable values can be used by plugins in the prediction VM.
+* Any configuration used by the plugin should be shared with the client VM. The prediction VM cannot save configuration
+values.
+
+Generally, most plugins will have no need to run in the prediction VM and thus should not create a `predict.lua` file.
+The main use of running plugins in the prediction VM is to override game code that runs within it already (e.g. player
+move command processing).
+
 ## Plugin loading
 How a plugin is loaded depends on which state(s) it is using.
 
@@ -92,6 +114,9 @@ Plugin.Conflicts = {
     }
 }
 ```
+
+> [!IMPORTANT]
+> For shared plugins, define these conflicts in `shared.lua` to ensure they are identical on the server and the client/prediction VM. Otherwise, the plugin may be disabled inconsistently between client and server, causing clients to be disconnected.
 
 ## Entry Points
 Once you have the variables above set, you can define a few entry point functions. **You do not have to define these functions.** If you have nothing to initialise or cleanup in your plugin, you can leave them out and the base plugin's versions will be run for you.

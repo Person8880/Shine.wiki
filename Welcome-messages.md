@@ -11,25 +11,25 @@ The default config should look something like this:
 ```json
 {
     "Users": {
-      "90000001": {
-        "Leave": "Bob is off to fight more important battles.",
-        "Welcome": {
-          "Prefix": "[Oh noes!]",
-          "PrefixColour": [ 255, 0, 0 ],
-          "Message": "Bob has joined the party!",
-          "Colour": [ 255, 255, 255 ],
+        "90000001": {
+            "Leave": "Bob is off to fight more important battles.",
+            "Welcome": {
+                "Prefix": "[Oh noes!]",
+                "PrefixColour": [ 255, 0, 0 ],
+                "Message": "Bob has joined the party!",
+                "Colour": [ 255, 255, 255 ]
+            }
+        },
+        "123456": {
+            "Leave": "Joe says goodbye!",
+            "Welcome": "Have no fear, Joe is here!"
         }
-      },
-      "123456": {
-        "Leave": "Joe says goodbye!",
-        "Welcome": "Have no fear, Joe is here!"
-      },
     },
     "MessageDelay": 5,
     "ShowGeneric": false,
     "ShowForBots": false,
     "__Version": "1.4"
-  }
+}
 ```
 
 The file should be called "WelcomeMessages.json" and should be placed in the directory defined as your plugin config directory (default is config://shine/plugins).
@@ -50,6 +50,7 @@ Prefix | The prefix text to display (ignored if the message is rich text).
 PrefixColour | The colour to give the prefix text (ignored if the message is rich text).
 Message | The main message to display. This can either be a string, or a list of colour/string pairs to define a rich text message.
 Colour | The colour to give the main message text (ignored if the message is rich text).
+ParseEmoji | Whether to parse emoji in the message (only applicable if the message is rich text).
 
 #### Rich Text Messages
 When the [improved chat](https://github.com/Person8880/Shine/wiki/Improved-Chat) plugin is enabled, messages can be defined as a list with more than 2 colours.
@@ -67,3 +68,21 @@ For example, the following would show the player's name in yellow with the rest 
     ]
 }
 ```
+
+To add emoji in messages, specify the `ParseEmoji` flag:
+
+```json
+"Welcome": {
+    "Message": [
+        [ 255, 255, 255 ],
+        "Oh noes! ",
+        [ 255, 255, 0 ],
+        "PlayerName",
+        [ 255, 255, 255 ],
+        " has joined. :anguished_face:"
+    ],
+    "ParseEmoji": true
+}
+```
+
+This does **not** require `ParseEmojiInChat` to be enabled on the improved chat plugin.
