@@ -83,7 +83,7 @@ gestures. However, the system is fully extensible and can be augmented with cust
 
 To add additional emoji, create a JSON file under `ui/shine/emoji/` with the following structure:
 
-```json
+```js
 {
     // Define categories for your emoji to group them in the emoji picker.
     "Categories": [
@@ -152,7 +152,7 @@ by defining an `AllowedEmoji` list on a given group.
 
 For example:
 
-```json
+```js
 {
     "Groups": {
         "Example": {
@@ -179,7 +179,7 @@ that allows it. Use `*` for wildcard matches of 0 or more characters on emoji na
 
 To set the default set of allowed emoji, add a restriction to the default group:
 
-```json
+```js
 {
     "DefaultGroup": {
         // Allow all of the default categories for all users.
@@ -196,7 +196,7 @@ When inheriting, the allowed emoji lists are merged to apply the inherited group
 
 For example, inheriting from the default group example above, and specifying:
 
-```json
+```js
 {
     "Groups": {
         "Example": {
@@ -211,7 +211,7 @@ For example, inheriting from the default group example above, and specifying:
 
 would allow all of the default emoji except `thinking_face`, essentially equivalent to specifying:
 
-```json
+```js
 [
     "c:Smilies",
     "c:Emoticons",
