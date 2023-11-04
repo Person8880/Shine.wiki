@@ -117,6 +117,7 @@ To add additional emoji, create a JSON file under `ui/shine/emoji/` with the fol
             "Category": "Example"
         },
         // Add an entire folder of emoji, with each file name being the emoji's name.
+        // Note that all files matching the given folder pattern will be consistency checked automatically to avoid client and server mismatches.
         {
             "Folder": "ui/shine/emoji/example/folder/*.tga",
             // Optionally, files may be excluded if some are unsuitable for use as emoji.
@@ -143,7 +144,7 @@ ui/shine/emoji/my-emoji-pack/my-emoji-pack.json
 ```
 
 > [!NOTE]
-> Emoji definition files are consistency checked automatically to ensure client and server declare the exact same set of emoji (as networking logic relies on this). This means that clients cannot add their own emoji, the server must install them.
+> Emoji definition files (and any folders of emoji specified in a definition file) are consistency checked automatically to ensure client and server declare the exact same set of emoji (as networking logic relies on this). This means that clients cannot add their own emoji, the server must install them.
 
 ### Restricting Emoji
 
