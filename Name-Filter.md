@@ -47,7 +47,7 @@ Filters have the following fields:
 
 Exclusions can be either a single NS2 ID, or a set of NS2 IDs. For example:
 
-```json
+```js
 {
     "Filters": [
         {
