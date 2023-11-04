@@ -1,20 +1,20 @@
 ## Workshop addon changelog
-### Revision 348 - ??
+### Revision 348 - 04/11/23
 
-This is the final major update to Shine after over 10 years of development and the end of the game's active development.
-There's quite a few notable new features and refinements that hopefully end things on a high note. Obviously, if there's
-any bug fixes required from these changes then there may be some follow up hotfixes, but this is the end of feature
-development (unless I feel nostalgic one day and there's still people playing).
+This is the final major update to Shine after nearly 11 years of development and the end of the game's active
+development. There's quite a few notable new features and refinements that hopefully end things on a high note.
+Obviously, if there's any bug fixes required from these changes then there may be some follow up hotfixes, but this is
+the end of feature development (unless I feel nostalgic one day and there's still people playing).
 
 The mod has lasted a lot longer and grown a lot bigger than I anticipated when I first started working on it back in
 December 2012. I initially started it just to explore the NS2 Lua API and see if I could build something like the admin
 mods I'd used in Garry's Mod (another game with a Lua API). I wasn't expecting it to become the de-facto standard mod on
 every server.
 
-I want to thank all of the server admins past and present that have used it and provided feedback over the years.
+I want to thank all the server admins past and present that have used it and provided feedback over the years.
 Many things have gone well, but there's also been some mistakes that I've learnt from, both technically and in terms of
 what constitutes a good player/admin experience. Sadly, with the modern trend of games no longer having dedicated
-servers, mods like this are likely relegated to the past, so there's unlikely to be another game I build something like
+servers, mods like this are mostly relegated to the past, so there's unlikely to be another game I build something like
 this for.
 
 Most people will probably only remember Shine for its shuffle system and the endless debates around it. It's always
@@ -23,9 +23,9 @@ old adage goes:
 
 > A good compromise makes everyone equally unhappy.
 
-With that, I'll sign off! Here's a summary of the changes in this update, anyone still building on top of Shine may want
-to check [the pull request](https://github.com/Person8880/Shine/pull/889) for more technical details on API
-changes/improvements (there's a fairly large amount of improvements under the hood, especially in SGUI).
+With that, I'll sign off! Below is a summary of the changes in this update. Anyone still building on top of Shine may
+want to check [the pull request for this update](https://github.com/Person8880/Shine/pull/889) for more technical
+details on API changes/improvements (there's a fairly large amount of improvements under the hood, especially in SGUI).
 
 #### General
 
