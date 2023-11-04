@@ -102,7 +102,7 @@ mappers.
 #### API
 
 - Plugins can now load within the prediction VM, subject to
-[various restrictions](Developing-a-Shine-plugin.md#prediction-vm).
+[various restrictions](Developing-a-Shine-plugin#prediction-vm).
 - Many improvements have been made to SGUI to improve performance and add new features. Highlights include:
   - Significantly improved layout performance, reducing 60+ms spikes down to sub 10ms.
   - 50% faster word wrapping performance on plain text.
@@ -110,7 +110,7 @@ mappers.
   - Support for rounded corners on elements with a shader (currently used to round off radio checkboxes and switches).
   - Various new controls have been added, including a colour picker, modal dialog, switch, vertical sliders and a
   virtual scrolling panel for near-infinite vertical scrolling.
-  - The [wiki docs for SGUI](Shine's-GUI-System.md) have also been updated to cover the more modern approach to using
+  - The [wiki docs for SGUI](Shine's-GUI-System) have also been updated to cover the more modern approach to using
   it, though the codebase itself provides plenty of examples too.
 - Added a flexible render pipeline system to render various shader effects over GUIView textures in a declarative
 format. This is used by the tweaks plugin to render the minimap highlighting, and to render window shadows.
