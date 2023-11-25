@@ -1,4 +1,11 @@
 ## Workshop addon changelog
+### Revision 349 - 25/11/23
+#### Improved Chat
+* Added an option to control whether a sound is played when a chat message is displayed.
+
+#### Misc
+* Fixed various minor bugs.
+
 ### Revision 348 - 04/11/23
 
 This is the final major update to Shine after nearly 11 years of development and the end of the game's active
