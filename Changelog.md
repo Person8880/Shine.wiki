@@ -1,4 +1,11 @@
 ## Workshop addon changelog
+### Revision 350 - 02/12/23
+#### Chatbox
+* Fixed errors/layout issues in the emoji picker when rapidly scrolling.
+
+#### Tweaks
+* Fixed minimap highlighting script error when running on a map with missing/invalid location data.
+
 ### Revision 349 - 25/11/23
 #### Improved Chat
 * Added an option to control whether a sound is played when a chat message is displayed.
