@@ -115,13 +115,13 @@ StartChat( TeamOnly )
 Think( DeltaTime )
 ```
 
-## Adding and Removing Hooks
+## Adding and Removing Hook Listeners
 
 ### Shine.Hook.Add
 
     Shine.Hook.Add( string HookName, string UniqueID, function HookFunction [, int Priority ] )
 
-Registers a function under the given unique ID to the given hook. This function will be run when this hook is called and passed any arguments that were passed to Call. Priority is an optional value between -20 and 20 expressing where in the list of listeners the function should be placed relative to other listeners (default value is 0). The hook with the lowest priority value (i.e. sorted to the front of the list) is run first.
+Registers a function under the given unique ID to the given hook. This function will be run when this hook is called and passed any arguments that were passed to Call. Priority is an optional value between -20 and 20 expressing where in the list of listeners the function should be placed relative to other listeners (default value is 0). The hook listener with the lowest priority value (i.e. sorted to the front of the list) is run first.
 
 #### Example:
 
