@@ -41,9 +41,11 @@ hook if you need to perform think-like logic (or to directly influence the predi
 * Any configuration used by the plugin should be shared with the client VM. The prediction VM cannot save configuration
 values.
 
-Generally, most plugins will have no need to run in the prediction VM and thus should not create a `predict.lua` file.
-The main use of running plugins in the prediction VM is to override game code that runs within it already (e.g. player
-move command processing).
+> [!CAUTION]
+> Generally, most plugins will have no need to run in the prediction VM and thus should not create a `predict.lua` file.
+> The main use of running plugins in the prediction VM is to override game code that runs within it already (e.g. player
+> move command processing). If you define a `predict.lua` file, `shared.lua` will also be executed within the prediction
+> VM.
 
 ## Plugin loading
 How a plugin is loaded depends on which state(s) it is using.
@@ -170,18 +172,28 @@ return Plugin
 
 This approach has the advantage of never having to refer to the plugin's name in the code. It will be entirely determined by the file/folder path, which is also what the loader uses to determine what files to load for a given plugin name.
 
-**NOTE:** For a shared plugin, do this only in the `shared.lua` file. When `server.lua` and `client.lua` are invoked, they will be passed the plugin table from `shared.lua` as an argument.
+> [!IMPORTANT]
+> For a shared plugin, do this only in the `shared.lua` file. When `server.lua`, `client.lua` and `predict.lua` are invoked, they will be passed the plugin table from `shared.lua` as an argument:
+> ```lua
+> -- As shared.lua already registered the plugin, it's injected in the other files.
+> local Plugin = ...
+> -- Thus fields and methods should be set on the injected plugin table.
+> function Plugin:Initialise()
+>     -- Realm-specific initialisation logic...
+>     return true
+> end
+> ```
 
 ### Manually calling Shine:RegisterExtension
 
-Alternatively, at the very bottom of the file after defining everything, you can register the extension. This used to be the only way to register, but is now superseded by the above approach. Older plugins may still use this approach and it will continue to be supported.
+Older versions of Shine required manually registering plugins at the very bottom of the plugin file (`shared.lua` for shared plugins):
 
 ```lua
 -- Registers the plugin "example" with the Plugin table.
 Shine:RegisterExtension( "example", Plugin )
 ```
 
-If you are making a **shared** plugin with a `shared.lua` file, you **must** register the plugin in the `shared.lua` file. It will then pass the table you've registered here to the `client.lua` and `server.lua` files as the global `Plugin` value (and as the first argument).
+This is still supported, but should be considered deprecated. Using `Shine.Plugin()` and returning the table is the recommended approach for new plugins.
 
 ## Hooking with plugins
 Although you can use `Shine.Hook.Add()` to hook, there's a much nicer way to hook with plugins. Simply take the Shine hook name you want to hook into, and make a method with the same name on the plugin's table.
@@ -192,7 +204,7 @@ function Plugin:Think( DeltaTime )
 end
 ```
 
-This will automatically be hooked to Shine's 'Think' hook, which is NS2's 'UpdateServer' hook on the server, and the 'UpdateClient' hook on the client. When the plugin is defined as enabled, this hook is ran. When the plugin is defined as disabled, it is not. There's no need to remove or add hooks in `Initialise` or `Cleanup`, it's all handled for you.
+This will automatically be hooked to Shine's `Think` hook, which is NS2's `UpdateServer` hook on the server, and the `UpdateClient` hook on the client. When the plugin is defined as enabled, this hook is ran. When the plugin is defined as disabled, it is not. There's no need to remove or add hooks in `Initialise` or `Cleanup`, it's all handled for you.
 
 Plugin hooks take priority over hooks registered with `Shine.Hook.Add()`, apart from certain key hooks.
 
