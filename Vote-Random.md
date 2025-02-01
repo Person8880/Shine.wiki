@@ -153,7 +153,7 @@ The file should be called “VoteRandom.json” and should be placed in the dire
 |BlockAfterRoundTimeInMinutes|If set to a value greater than 0, it will block votes for shuffling teams after this many minutes into a round.|
 |BlockBotsAfterShuffle|Sets whether to block bots from being added after a shuffle has occurred until a round has completed (if `ApplyToBots` is `false`).|
 |BlockUntilSecondsIntoMap|If set to a value greater than 0, it will block votes for shuffling teams until this many seconds have passed after a map change.|
-|DisplayStandardDeviations|If set to true and the sorting mode is Hive skill, then the standard deviation of Hive skill values for Marines and Aliens will be displayed on the scoreboard.|
+|DisplayStandardDeviations|If set to true and the sorting mode is Hive skill with per-team and commander skills _disabled_, then the standard deviation of Hive skill values for Marines and Aliens will be displayed on the scoreboard. This is a legacy option, the scoreboard does not track commander skills and thus the standard deviation cannot be displayed correctly if commander skills are enabled.|
 |EndOfRoundShuffleDelayInSeconds|Sets how long to wait after the end of a round before applying a queued shuffle (from an `END_OF_PERIOD` shuffle during a round, or an ongoing time-based enforcement of teams).|
 |FallbackMode|If you are using Hive skill rank sorting, this method will be used to sort those with a 0 skill rank (can be any mode except `HIVE`).|
 |HighlightTeamSwaps|If set to true, players that switch teams will have a pulsing background on the scoreboard for 10 seconds after the team change.|
