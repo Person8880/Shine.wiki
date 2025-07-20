@@ -1,4 +1,8 @@
 ## Workshop addon changelog
+### Revision 351 - 20/07/25
+#### Base Commands
+* Fixed `sh_kick` crashing the server if used on bots.
+
 ### Revision 350 - 02/12/23
 #### Chatbox
 * Fixed errors/layout issues in the emoji picker when rapidly scrolling.
