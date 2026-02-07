@@ -1,4 +1,8 @@
 ## Workshop addon changelog
+### Revision 352 - 07/02/26
+#### MOTD
+* Fixed webpages not loading after recent behaviour changes to the game's web browser in a Steam update.
+
 ### Revision 351 - 20/07/25
 #### Base Commands
 * Fixed `sh_kick` crashing the server if used on bots.
